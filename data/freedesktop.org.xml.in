@@ -1216,6 +1216,19 @@ command to generate the output files.
     <glob pattern="winmail.dat"/>
     <alias type="application/ms-tnef"/>
   </mime-type>
+  <mime-type type="application/vnd.ms-outlook">
+    <comment>Microsoft Outlook item</comment>
+    <icon name="mail-read-symbolic"/>
+    <sub-class-of type="application/x-ole-storage"/>
+    <magic priority="60">
+      <match type="string" value="\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" offset="0">
+        <!-- The UTF-16LE name of the MS-OXMSG property stream, including its terminator. -->
+        <match type="string" value="_\0_\0p\0r\0o\0p\0e\0r\0t\0i\0e\0s\0_\0v\0e\0r\0s\0i\0o\0n\0\x31\0.\0\x30\0\0\0" offset="512:8192"/>
+      </match>
+    </magic>
+    <glob pattern="*.oft"/>
+    <glob pattern="*.msg"/>
+  </mime-type>
   <mime-type type="application/x-starcalc">
     <comment>StarCalc 3-4 spreadsheet</comment>
     <sub-class-of type="application/x-ole-storage"/>
