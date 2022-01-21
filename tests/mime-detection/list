@@ -1198,6 +1198,8 @@ bluerect.mdi image/vnd.ms-modi
 # FictionBook eBook files
 Stallman_Richard_-_The_GNU_Manifesto.fb2 application/x-fictionbook+xml
 Stallman_Richard_-_The_GNU_Manifesto.fb2.zip application/x-zip-compressed-fb2
+dictionary.xdxf application/x-xdxf+xml
+xdxf-prefix.xml application/xml
 test.p7b application/x-pkcs7-certificates ox
 empty.cat application/vnd.ms-pki.seccat ox
 test.pkipath application/pkix-pkipath ox

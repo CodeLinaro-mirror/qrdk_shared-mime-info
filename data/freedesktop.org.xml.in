@@ -3130,6 +3130,20 @@ command to generate the output files.
       </match>
     </magic>
   </mime-type>
+  <mime-type type="application/x-xdxf+xml">
+    <comment>XDXF dictionary</comment>
+    <acronym>XDXF</acronym>
+    <expanded-acronym>XML Dictionary eXchange Format</expanded-acronym>
+    <sub-class-of type="application/xml"/>
+    <glob pattern="*.xdxf"/>
+    <root-XML namespaceURI="" localName="xdxf"/>
+    <magic priority="80">
+      <match type="string" value="&lt;xdxf " offset="0:256"/>
+      <match type="string" value="&lt;xdxf\t" offset="0:256"/>
+      <match type="string" value="&lt;xdxf\r" offset="0:256"/>
+      <match type="string" value="&lt;xdxf\n" offset="0:256"/>
+    </magic>
+  </mime-type>
   <mime-type type="application/x-dia-diagram">
     <comment>Dia diagram</comment>
     <generic-icon name="image-x-generic"/>
