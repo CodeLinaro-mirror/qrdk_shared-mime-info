@@ -875,6 +875,10 @@ foo-0.1-1.fc18.src.rpm application/x-source-rpm ox
 test.uue text/x-uuencode
 # From http://cdn.debian.net/debian/pool/main/d/debian-goodies/
 debian-goodies_0.63_all.deb application/vnd.debian.binary-package
+# See tests/fixture-generation/inary.md
+djbfft-devel-0.76-1-s19-x86_64.inary application/x-inary ox
+test-rfp-1.0-1-s19-x86_64.rfp.inary application/x-rfp-inary ox
+test-1-2-s19-x86_64.delta.inary application/x-inary ox
 # Created using qpress 1.1
 test.qp application/x-qpress
 # Created using pigz 2.3.1

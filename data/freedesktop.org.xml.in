@@ -3248,6 +3248,16 @@ command to generate the output files.
     <glob pattern="*.deb"/>
     <glob pattern="*.udeb"/>
   </mime-type>
+  <mime-type type="application/x-inary">
+    <comment>Inary package</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.inary"/>
+  </mime-type>
+  <mime-type type="application/x-rfp-inary">
+    <comment>Inary RFP package</comment>
+    <sub-class-of type="application/x-inary"/>
+    <glob pattern="*.rfp.inary"/>
+  </mime-type>
   <mime-type type="application/x-designer">
     <comment>Qt Designer interface document</comment>
     <generic-icon name="x-office-document"/>
