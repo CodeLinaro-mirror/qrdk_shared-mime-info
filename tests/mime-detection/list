@@ -1540,6 +1540,9 @@ id_rsa.pub text/x-ssh-public-key x
 # OpenSSH private keys (no extension, filename based lookup should fail)
 id_ed25519 text/x-ssh-private-key x
 
+# Hare source code
+hare.ha text/x-hare ox
+
 # PCB Fabrication data transfer formats
 # Both GIMP brush and Gerber files share the glob for .gbr, so we can't use filename-based
 # tests here because the files are identified as GIMP brushes using the glob.

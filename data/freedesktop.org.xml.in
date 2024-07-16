@@ -8855,6 +8855,10 @@ command to generate the output files.
     <alias type="text/x-rsrc"/>
     <alias type="text/x-r-source"/>
   </mime-type>
+  <mime-type type="text/x-hare">
+    <comment>Hare source code</comment>
+    <glob pattern="*.ha"/>
+  </mime-type>
   <mime-type type="text/x-scons">
     <comment>SCons configuration file</comment>
     <sub-class-of type="text/x-python"/>
