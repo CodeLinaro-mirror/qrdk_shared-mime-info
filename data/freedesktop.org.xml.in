@@ -5253,6 +5253,11 @@ command to generate the output files.
     </magic>
     <glob pattern="*.rs"/>
   </mime-type>
+  <mime-type type="text/gleam">
+    <comment>Rust source code</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.gleam"/>
+  </mime-type>
   <mime-type type="application/x-sc">
     <comment>SC/Xspread spreadsheet</comment>
     <generic-icon name="x-office-spreadsheet"/>
