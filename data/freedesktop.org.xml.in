@@ -2552,6 +2552,7 @@ command to generate the output files.
     <generic-icon name="drive-harddisk"/>
     <glob pattern="*.raw-disk-image"/>
     <glob pattern="*.img"/>
+    <glob pattern="*.raw" weight="40"/>
     <!-- The magic GPT partition table header is at sector 1, which might a different byte offsets, depending on the sector size. Let's cover the 4 most relevant sectors sizes -->
     <magic>
       <match type="string" value="EFI PART" offset="512"/>

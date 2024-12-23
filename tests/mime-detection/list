@@ -165,6 +165,10 @@ dia.shape application/x-dia-shape
 attachment.tif image/jpeg xox
 # First 512k of http://img.photographyblog.com/reviews/panasonic_lumix_dmc_fz38/sample_images/panasonic_lumix_dmc_fz38_05.rw2
 panasonic_lumix_dmc_fz38_05.rw2 image/x-panasonic-rw2
+# Synthetic magic header, not a photograph.
+# printf '\x49\x49\x55\x00\x08\x00\x00\x00' > panasonic.raw; cp panasonic.raw panasonicnoext
+panasonic.raw image/x-panasonic-rw
+panasonicnoext image/x-panasonic-rw x
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=39126
 bug39126-working.ppm image/x-portable-pixmap
 bug39126-broken.ppm image/x-portable-pixmap
@@ -803,6 +807,11 @@ comics.cbt application/x-cbt ox
 copying.cab application/vnd.ms-cab-compressed
 # XZ test case found in the test cases in the sources
 good-1-delta-lzma2.tiff.xz application/x-xz
+# Synthetic little-endian sensor readings, compressed with xz
+# printf '\x00\x0a\x10\x00\x00\x0b\x11\x00\x00\x0c\x13\x00\x00\x0d\x15\x00' | xz -T1 -c > sensor.raw.xz
+sensor.raw.xz application/x-xz
+# xz -T1 -c panasonic.raw > panasonic.raw.xz
+panasonic.raw.xz application/x-xz
 # https://bugs.freedesktop.org/show_bug.cgi?id=55254
 sample.png.lzma application/x-lzma
 # Created using xz "lzma"
@@ -989,11 +998,15 @@ iso-file.iso application/vnd.efi.iso oxo
 bug106330.iso application/vnd.efi.iso oxo
 # N+ for PSP truncated to 1Ko
 n-plus.cso application/x-compressed-iso
-disk.img application/vnd.efi.img oxo
+# GPT fixture generation: see ../fixture-generation/raw-disk-images.md
+disk.img application/vnd.efi.img
+# Same compressed GPT bytes; .img.xz identifies a disk image, but .raw.xz is ambiguous.
 disk.img.xz application/x-raw-disk-image-xz-compressed oxo
+disk.raw.xz application/x-xz
 disk.raw-disk-image application/vnd.efi.img oxo
 disk.raw-disk-image.xz application/x-raw-disk-image-xz-compressed oxo
 disk.gpt application/vnd.efi.img xoo
+disk.raw application/vnd.efi.img x
 # Disk 1 of the Agony Amiga game truncated to 1Ko
 adf-test.adf application/x-amiga-disk-format
 # AppImage
