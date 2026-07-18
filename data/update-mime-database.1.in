@@ -57,6 +57,25 @@ should rebuild the cache. Mandatory if none of the options is provided.
 Filip Van Raemdonck (mechanix@debian.org) wrote this manpage for the
 Debian GNU/Linux project, but it may be used by others.
 
+.SH BUGS
+If you find bugs in \fBupdate\-mime\-database\fR, please report them
+via our issue tracker, at
+.RI < https://gitlab.freedesktop.org/xdg/shared-mime-info/issues >
+
+.SH SEE ALSO
+.IP \(bu 2
+.RI < https://gitlab.freedesktop.org/xdg/shared-mime-info >
+.RS 2
+The Shared MIME-info project's code repository, where you can find
+source code for this program, and the database specification it
+implements.
+.RE
+.IP \(bu 2
+.RI < https://specifications.freedesktop.org/shared-mime-info/latest/ >
+.RS 2
+The latest version of the Shared MIME-info database spec from the XDG.
+.RE
+
 .SH LICENCE
 Copyright (C) 2002 Thomas Leonard.
 .br
