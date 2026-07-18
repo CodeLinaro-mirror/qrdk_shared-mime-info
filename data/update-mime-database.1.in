@@ -53,6 +53,39 @@ This is the directory for which
 .B update-mime-database
 should rebuild the cache. Mandatory if none of the options is provided.
 
+.SH ENVIRONMENT
+\fBupdate\-mime\-database\fR's runtime behavior is affected by the following
+environment variables:
+.TP 4
+\fBPKGSYSTEM_ENABLE_FSYNC\fR
+This variable controls whether \fBupdate\-mime\-database\fR synchronizes
+data to disk while it makes its atomic cache file updates.
+By default, synchronisation is enabled.
+Disabling synchronization can speed up operation on slow disks, at the
+cost of potential data loss if power is interrupted.
+.RS
+.PP
+This feature's implementation uses \fBatoi(3)\fR to parse the string
+as a decimal integer at first, followed by C++'s conversion to bool,
+with all of the consequent quirks.
+See the \fBstrtol(3)\fR manpage for fuller details of how numbers are
+parsed by this family of functions.
+Strings which are unparsable, or strings whose parsed numeric value is
+zero test as false, meaning synchronization will be disabled.
+Conversely, non-zero numeric values test as true, which keeps
+synchronization enabled.
+It is best to use either "\fB0\fR" or "\fB1\fR", and nothing else.
+.PP
+Instead of relying on this quirky environment variable, operating system
+distribution maintainers might consider using the \fB\-n\fR option to
+avoid unnecessary database updates.
+It is also a good idea to limit runs of \fBupdate\-mime\-database\fR
+to just once, at the end of the package manager transaction, in a
+post-installation hook or script.
+This approach ensures that the MIME database gets updated exactly once,
+after all mime-info package files have been installed for all packages.
+.RE
+
 .SH AUTHOR
 Filip Van Raemdonck (mechanix@debian.org) wrote this manpage for the
 Debian GNU/Linux project, but it may be used by others.
