@@ -1573,3 +1573,13 @@ test_odc.cpio application/x-cpio
 test_newc.cpio application/x-sv4cpio x
 test_crc.cpio application/x-sv4crc x
 test_not_cpio.sha1 text/plain x
+
+# Fidus Writer document formats (https://www.fiduswriter.org/spec/FORMAT.md)
+# IANA: application/vnd.fiduswriter+zip and friends; the legacy strings are
+# deprecated aliases and must be recognized too.
+fiduswriter-document.fidus application/vnd.fiduswriter+zip
+fiduswriter-document-legacy.fidus application/vnd.fiduswriter+zip
+fiduswriter-book.fidusbook application/vnd.fiduswriter.book+zip
+fiduswriter-book-legacy.fidusbook application/vnd.fiduswriter.book+zip
+fiduswriter-template.fidustemplate application/vnd.fiduswriter.template+zip
+fiduswriter-template-legacy.fidustemplate application/vnd.fiduswriter.template+zip

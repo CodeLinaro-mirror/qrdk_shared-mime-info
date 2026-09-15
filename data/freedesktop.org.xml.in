@@ -1684,6 +1684,51 @@ command to generate the output files.
     </magic>
     <glob pattern="*.odi"/>
   </mime-type>
+  <mime-type type="application/vnd.fiduswriter+zip">
+    <comment>Fidus Writer document</comment>
+    <sub-class-of type="application/zip"/>
+    <generic-icon name="x-office-document"/>
+    <magic priority="70">
+      <match type="string" value="PK\003\004" offset="0">
+        <match type="string" value="mimetype" offset="30">
+          <match type="string" value="application/vnd.fiduswriter+zip" offset="38"/>
+          <match type="string" value="application/fidus+zip" offset="38"/>
+        </match>
+      </match>
+    </magic>
+    <glob pattern="*.fidus"/>
+    <alias type="application/fidus+zip"/>
+  </mime-type>
+  <mime-type type="application/vnd.fiduswriter.book+zip">
+    <comment>Fidus Writer book</comment>
+    <sub-class-of type="application/zip"/>
+    <generic-icon name="x-office-document"/>
+    <magic priority="70">
+      <match type="string" value="PK\003\004" offset="0">
+        <match type="string" value="mimetype" offset="30">
+          <match type="string" value="application/vnd.fiduswriter.book+zip" offset="38"/>
+          <match type="string" value="application/fidusbook+zip" offset="38"/>
+        </match>
+      </match>
+    </magic>
+    <glob pattern="*.fidusbook"/>
+    <alias type="application/fidusbook+zip"/>
+  </mime-type>
+  <mime-type type="application/vnd.fiduswriter.template+zip">
+    <comment>Fidus Writer document template</comment>
+    <sub-class-of type="application/zip"/>
+    <generic-icon name="x-office-document"/>
+    <magic priority="70">
+      <match type="string" value="PK\003\004" offset="0">
+        <match type="string" value="mimetype" offset="30">
+          <match type="string" value="application/vnd.fiduswriter.template+zip" offset="38"/>
+          <match type="string" value="application/fidustemplate+zip" offset="38"/>
+        </match>
+      </match>
+    </magic>
+    <glob pattern="*.fidustemplate"/>
+    <alias type="application/fidustemplate+zip"/>
+  </mime-type>
   <mime-type type="application/vnd.openofficeorg.extension">
     <comment>LibreOffice extension</comment>
     <sub-class-of type="application/zip"/>
