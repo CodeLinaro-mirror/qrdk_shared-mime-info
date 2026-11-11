@@ -541,7 +541,6 @@ command to generate the output files.
     <comment>GEDCOM family history</comment>
     <acronym>GEDCOM</acronym>
     <expanded-acronym>GEnealogical Data COMmunication</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-document"/>
     <magic>
       <match type="string" value="0 HEAD" offset="0"/>
@@ -2975,7 +2974,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-qml">
     <comment>Qt Markup Language file</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="/bin/env qml" offset="2:16"/>
       <match type="string" value="import Qt" offset="0:3000">
@@ -3577,7 +3575,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-groovy">
     <comment>Groovy source code</comment>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <magic priority="10">
       <match type="string" value="//" offset="0"/>
@@ -4257,14 +4254,12 @@ command to generate the output files.
     <comment>OCL file</comment>
     <acronym>OCL</acronym>
     <expanded-acronym>Object Constraint Language</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.ocl"/>
   </mime-type>
   <mime-type type="text/x-cobol">
     <comment>COBOL source code</comment>
     <acronym>COBOL</acronym>
     <expanded-acronym>COmmon Business Oriented Language</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.cbl"/>
     <glob pattern="*.cob"/>
   </mime-type>
@@ -5121,7 +5116,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-reject">
     <comment>Rejected patch</comment>
-    <sub-class-of type="text/plain"/>
     <alias type="application/x-reject"/>
     <glob pattern="*.rej"/>
   </mime-type>
@@ -5166,7 +5160,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-crystal">
     <comment>Crystal source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.cr"/>
     <alias type="text/crystal"/>
     <magic priority="10">
@@ -5178,7 +5171,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/julia">
     <comment>Julia source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="function" offset="0"/>
       <match type="string" value="import" offset="0"/>
@@ -5190,7 +5182,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/rust">
     <comment>Rust source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="//" offset="0"/>
       <match type="string" value="/*" offset="0"/>
@@ -5390,7 +5381,6 @@ command to generate the output files.
     <comment>WebVTT subtitles</comment>
     <acronym>VTT</acronym>
     <expanded-acronym>Video Text Tracks</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="WEBVTT" offset="0"/>
     </magic>
@@ -5410,7 +5400,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-microdvd">
     <comment>MicroDVD subtitles</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="{1}" offset="0"/>
       <match type="string" value="{0}" offset="0"/>
@@ -5420,7 +5409,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-mpl2">
     <comment>MPL2 subtitles</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="[1]" offset="0"/>
       <match type="string" value="[0]" offset="0"/>
@@ -5430,7 +5418,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-mpsub">
     <comment>MPlayer subtitles</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="40">
       <match type="string" value="FORMAT=" offset="0:256"/>
     </magic>
@@ -5440,7 +5427,6 @@ command to generate the output files.
     <comment>SSA subtitles</comment>
     <acronym>SSA</acronym>
     <expanded-acronym>SubStation Alpha</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="[Script Info]" offset="0:256"/>
       <match type="string" value="Dialogue: " offset="0:256"/>
@@ -5450,7 +5436,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-lrc">
     <comment>Song lyrics</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="[00:00.00]" mask="0xff3030ff3030ff3030ff" offset="0:256"/>
       <match type="string" value="[00:00.000]" mask="0xff3030ff3030ff303030ff" offset="0:256"/>
@@ -5461,7 +5446,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-ssh-public-key">
     <comment>OpenSSH public key</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" offset="0" value="ssh-ed25519 "/>
     </magic>
@@ -5490,14 +5474,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-ssh-private-key">
     <comment>OpenSSH private key</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" offset="0" value="-----BEGIN OPENSSH PRIVATE KEY-----"/>
     </magic>
   </mime-type>
   <mime-type type="text/x-subviewer">
     <comment>SubViewer subtitles</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="[INFORMATION]" offset="0"/>
     </magic>
@@ -5505,7 +5487,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-iMelody">
     <comment>iMelody ringtone</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="BEGIN:IMELODY" offset="0"/>
     </magic>
@@ -5638,7 +5619,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/troff">
     <comment>Troff document</comment>
-    <sub-class-of type="text/plain"/>
     <alias type="application/x-troff"/>
     <alias type="text/x-troff"/>
     <magic>
@@ -6407,7 +6387,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/vnd.rn-realtext">
     <comment>RealText document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.rt"/>
   </mime-type>
   <mime-type type="application/x-riff">
@@ -7866,7 +7845,6 @@ command to generate the output files.
     <comment>VCS/ICS calendar</comment>
     <acronym>VCS/ICS</acronym>
     <expanded-acronym>vCalendar/iCalendar</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <alias type="text/x-vcalendar"/>
     <alias type="application/ics"/>
     <generic-icon name="x-office-calendar"/>
@@ -7883,14 +7861,12 @@ command to generate the output files.
     <comment>CSS stylesheet</comment>
     <acronym>CSS</acronym>
     <expanded-acronym>Cascading Style Sheets</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.css"/>
   </mime-type>
   <mime-type type="text/spdx">
     <comment>SPDX document</comment>
     <acronym>SPDX</acronym>
     <expanded-acronym>Software Package Data Exchange</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="SPDXVersion: SPDX-" offset="0"/>
     </magic>
@@ -7900,7 +7876,6 @@ command to generate the output files.
     <comment>Electronic business card</comment>
     <alias type="text/directory"/>
     <alias type="text/x-vcard"/>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="BEGIN:VCARD" offset="0"/>
       <match type="string" value="begin:vcard" offset="0"/>
@@ -7913,7 +7888,6 @@ command to generate the output files.
   <mime-type type="text/n3">
     <comment>Notation3 document</comment>
     <glob pattern="*.n3"/>
-    <sub-class-of type="text/plain"/>
   </mime-type>
   <mime-type type="text/turtle">
     <comment>Turtle document</comment>
@@ -7922,7 +7896,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-txt2tags">
     <comment>txt2tags document</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="60">
       <match type="string" value="%!postproc" offset="0"/>
       <match type="string" value="%!encoding" offset="0"/>
@@ -7931,7 +7904,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-verilog">
     <comment>Verilog source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="/*" offset="0"/>
       <match type="string" value="//" offset="0"/>
@@ -7953,13 +7925,11 @@ command to generate the output files.
     <comment>VHDL source code</comment>
     <acronym>VHDL</acronym>
     <expanded-acronym>Very-High-Speed Integrated Circuit Hardware Description Language</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.vhd"/>
     <glob pattern="*.vhdl"/>
   </mime-type>
   <mime-type type="text/enriched">
     <comment>Enriched text document</comment>
-    <sub-class-of type="text/plain"/>
   </mime-type>
   <mime-type type="text/plain">
     <comment>Plain text document</comment>
@@ -7984,7 +7954,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-rst">
     <comment>ReStructuredText document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.rst"/>
   </mime-type>
   <mime-type type="application/owl+xml">
@@ -8000,11 +7969,9 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/rfc822-headers">
     <comment>Email headers</comment>
-    <sub-class-of type="text/plain"/>
   </mime-type>
   <mime-type type="text/richtext">
     <comment>Rich text document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.rtx"/>
   </mime-type>
   <mime-type type="application/rss+xml">
@@ -8046,7 +8013,6 @@ command to generate the output files.
     <comment>SGML document</comment>
     <acronym>SGML</acronym>
     <expanded-acronym>Standard Generalized Markup Language</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.sgml"/>
     <glob pattern="*.sgm"/>
   </mime-type>
@@ -8065,13 +8031,11 @@ command to generate the output files.
     <comment>TSV document</comment>
     <acronym>TSV</acronym>
     <expanded-acronym>Tab Separated Values</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-spreadsheet"/>
     <glob pattern="*.tsv"/>
   </mime-type>
   <mime-type type="text/vnd.graphviz">
     <comment>Graphviz DOT graph</comment>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-document"/>
     <magic>
       <match type="string" value="digraph " offset="0"/>
@@ -8086,7 +8050,6 @@ command to generate the output files.
     <comment>JAD document</comment>
     <acronym>JAD</acronym>
     <expanded-acronym>Java Application Descriptor</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="MIDlet-" offset="0"/>
     </magic>
@@ -8101,13 +8064,11 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/vnd.wap.wmlscript">
     <comment>WMLScript program</comment>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.wmls"/>
   </mime-type>
   <mime-type type="text/vnd.senx.warpscript">
     <comment>WarpScript source code</comment>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.mc2"/>
     <magic priority="10">
@@ -8126,18 +8087,15 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-adasrc">
     <comment>Ada source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.adb"/>
     <glob pattern="*.ads"/>
   </mime-type>
   <mime-type type="text/x-authors">
     <comment>Author list</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="AUTHORS"/>
   </mime-type>
   <mime-type type="text/x-bibtex">
     <comment>BibTeX document</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="% This file was created with JabRef" offset="0"/>
     </magic>
@@ -8145,7 +8103,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-blueprint">
     <comment>Blueprint source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.blp"/>
     <magic priority="10">
       <match type="string" value="//" offset="0"/>
@@ -8173,7 +8130,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-changelog">
     <comment>ChangeLog document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="ChangeLog"/>
   </mime-type>
   <mime-type type="text/x-chdr">
@@ -8185,11 +8141,9 @@ command to generate the output files.
     <comment>CMake source code</comment>
     <glob pattern="*.cmake"/>
     <glob pattern="CMakeLists.txt"/>
-    <sub-class-of type="text/plain"/>
   </mime-type>
   <mime-type type="text/x-common-lisp">
     <comment>Common Lisp source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.asd"/>
     <glob pattern="*.fasl"/>
     <glob pattern="*.lisp"/>
@@ -8201,7 +8155,6 @@ command to generate the output files.
     <expanded-acronym>Comma Separated Values</expanded-acronym>
     <alias type="text/x-comma-separated-values"/>
     <alias type="text/x-csv"/>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-spreadsheet"/>
     <glob pattern="*.csv"/>
   </mime-type>
@@ -8209,17 +8162,14 @@ command to generate the output files.
     <comment>CSV Schema document</comment>
     <acronym>CSV</acronym>
     <expanded-acronym>Comma Separated Values</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.csvs"/>
   </mime-type>
   <mime-type type="text/x-copying">
     <comment>License terms</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="COPYING"/>
   </mime-type>
   <mime-type type="text/x-credits">
     <comment>Author credits</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="CREDITS"/>
   </mime-type>
   <mime-type type="text/x-csrc">
@@ -8231,7 +8181,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-dockerfile">
     <comment>Docker container build file</comment>
-    <sub-class-of type="text/plain"/>
     <!-- https://docs.docker.com/build/concepts/dockerfile/#filename -->
     <glob pattern="Dockerfile"/>
     <glob pattern="*.Dockerfile"/>
@@ -8244,7 +8193,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-asm">
     <comment>Assembly code</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="\t.asciiz" offset="0"/>
       <match type="string" value="\t.byte" offset="0"/>
@@ -8259,7 +8207,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-csharp">
     <comment>C# source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="/*" offset="0"/>
       <match type="string" value="//" offset="0"/>
@@ -8298,7 +8245,6 @@ command to generate the output files.
     <comment>OOC source code</comment>
     <acronym>OOC</acronym>
     <expanded-acronym>Out Of Class</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="//" offset="0"/>
       <match type="string" value="/*" offset="0"/>
@@ -8309,7 +8255,6 @@ command to generate the output files.
     <comment>DCL script</comment>
     <acronym>DCL</acronym>
     <expanded-acronym>Data Conversion Laboratory</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.dcl"/>
   </mime-type>
@@ -8317,12 +8262,10 @@ command to generate the output files.
     <comment>DSSSL document</comment>
     <acronym>DSSSL</acronym>
     <expanded-acronym>Document Style Semantics and Specification Language</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.dsl"/>
   </mime-type>
   <mime-type type="text/x-dsrc">
     <comment>D source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="//" offset="0"/>
       <match type="string" value="/*" offset="0"/>
@@ -8345,7 +8288,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-editorconfig">
     <comment>EditorConfig coding style</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="20">
       <match type="string" value="\n[" offset="0:1024">
         <match type="string" value="]\n" offset="3:1024">
@@ -8404,7 +8346,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-eiffel">
     <comment>Eiffel source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="class" offset="0"/>
     </magic>
@@ -8413,7 +8354,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-emacs-lisp">
     <comment>Emacs Lisp source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="\012(" offset="0"/>
       <match type="string" value=";ELC\023\000\000\000" offset="0"/>
@@ -8422,7 +8362,6 @@ command to generate the output files.
   </mime-type>
     <mime-type type="text/x-elixir">
     <comment>Elixir source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="def" offset="0"/>
     </magic>
@@ -8431,12 +8370,10 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-erlang">
     <comment>Erlang source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.erl"/>
   </mime-type>
   <mime-type type="text/x-fortran">
     <comment>Fortran source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.f"/>
     <glob pattern="*.f90"/>
     <glob pattern="*.f95"/>
@@ -8444,7 +8381,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-genie">
     <comment>Genie source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="/*" offset="0"/>
       <match type="string" value="//" offset="0"/>
@@ -8459,14 +8395,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-gettext-translation">
     <comment>Translation file</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.po"/>
     <alias type="text/x-po"/>
     <alias type="application/x-gettext"/>
   </mime-type>
   <mime-type type="text/x-gettext-translation-template">
     <comment>Translation template</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.pot"/>
     <alias type="text/x-pot"/>
     <magic>
@@ -8475,14 +8409,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-gherkin">
     <comment>Gherkin document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.feature"/>
   </mime-type>
   <mime-type type="text/html">
     <comment>HTML document</comment>
     <acronym>HTML</acronym>
     <expanded-acronym>HyperText Markup Language</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="&lt;!DOCTYPE HTML" offset="0:256"/>
       <match type="string" value="&lt;!doctype html" offset="0:256"/>
@@ -8530,7 +8462,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/cache-manifest">
     <comment>Web application cache file</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="CACHE MANIFEST" offset="0">
         <match type="string" value="\x20" offset="14"/>
@@ -8543,7 +8474,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-google-video-pointer">
     <comment>Google Video Pointer shortcut</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="#.download.the.free.Google.Video.Player" offset="0"/>
       <match type="string" value="# download the free Google Video Player" offset="0"/>
@@ -8553,24 +8483,20 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-haskell">
     <comment>Haskell source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.hs"/>
   </mime-type>
   <mime-type type="text/x-idl">
     <comment>IDL document</comment>
     <acronym>IDL</acronym>
     <expanded-acronym>Interface Definition Language</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.idl"/>
   </mime-type>
   <mime-type type="text/x-install">
     <comment>Installation instructions</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="INSTALL"/>
   </mime-type>
   <mime-type type="text/x-java">
     <comment>Java source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="/*" offset="0"/>
       <match type="string" value="//" offset="0"/>
@@ -8585,7 +8511,6 @@ command to generate the output files.
     <comment>LDIF address book</comment>
     <acronym>LDIF</acronym>
     <expanded-acronym>LDAP Data Interchange Format</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-address-book"/>
     <magic>
       <match type="string" value="dn: cn=" offset="0"/>
@@ -8596,23 +8521,19 @@ command to generate the output files.
   <mime-type type="text/x-lilypond">
     <comment>Lilypond music sheet</comment>
     <glob pattern="*.ly"/>
-    <sub-class-of type="text/plain"/>
   </mime-type>
   <mime-type type="text/x-literate-haskell">
     <comment>LHS source code</comment>
     <acronym>LHS</acronym>
     <expanded-acronym>Literate Haskell source code</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.lhs"/>
   </mime-type>
   <mime-type type="text/x-log">
     <comment>Application log</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.log"/>
   </mime-type>
   <mime-type type="text/x-makefile">
     <comment>Makefile build file</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="makefile"/>
     <glob pattern="GNUmakefile"/>
     <glob pattern="*.mk"/>
@@ -8625,7 +8546,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/markdown">
     <comment>Markdown document</comment>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-document"/>
     <glob pattern="*.md"/>
     <glob pattern="*.mkd"/>
@@ -8636,12 +8556,10 @@ command to generate the output files.
     <comment>Qt MOC file</comment>
     <acronym>Qt MOC</acronym>
     <expanded-acronym>Qt Meta Object Compiler</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.moc"/>
   </mime-type>
   <mime-type type="text/x-ms-regedit">
     <comment>Windows Registry extract</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="REGEDIT" offset="0"/>
       <match type="string" value="Windows Registry Editor Version 5.00" offset="0"/>
@@ -8651,7 +8569,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-ms-visualstudio.project">
     <comment>Visual Studio Project</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="# Microsoft Developer Studio Project File" offset="0"/>
     </magic>
@@ -8659,7 +8576,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-ms-visualstudio.workspace">
     <comment>Visual Studio Workspace</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="Microsoft Developer Studio Workspace File" offset="0"/>
     </magic>
@@ -8674,7 +8590,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-mup">
     <comment>Mup musical composition document</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="//!Mup" offset="0"/>
     </magic>
@@ -8683,7 +8598,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-nix">
     <comment>Nix source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.nix"/>
   </mime-type>
   <mime-type type="text/x-objcsrc">
@@ -8693,7 +8607,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-objc++src">
     <comment>Objective-C++ source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="#import " offset="0"/>
       <match type="string" value="#include " offset="0"/>
@@ -8709,7 +8622,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-ocaml">
     <comment>OCaml source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.ml"/>
     <glob pattern="*.mli"/>
     <magic priority="10">
@@ -8743,7 +8655,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-matlab">
     <comment>MATLAB file</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="%" offset="0"/>
       <match type="string" value="function" offset="0"/>
@@ -8756,11 +8667,9 @@ command to generate the output files.
     <glob pattern="meson.build"/>
     <glob pattern="meson.options"/>
     <glob pattern="meson_options.txt"/>
-    <sub-class-of type="text/plain"/>
   </mime-type>
   <mime-type type="text/x-modelica">
     <comment>Modelica model</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="//" offset="0"/>
       <match type="string" value="function" offset="0"/>
@@ -8772,14 +8681,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-pascal">
     <comment>Pascal source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.p"/>
     <glob pattern="*.pas"/>
   </mime-type>
   <mime-type type="text/x-patch">
     <comment>Differences between files</comment>
     <alias type="text/x-diff"/>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="diff\t" offset="0"/>
       <match type="string" value="diff " offset="0"/>
@@ -8809,7 +8716,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-nim">
     <comment>Nim source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="import" offset="0"/>
       <match type="string" value="proc" offset="0"/>
@@ -8825,7 +8731,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-go">
     <comment>Go source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="//" offset="0"/>
       <match type="string" value="/*" offset="0"/>
@@ -8838,7 +8743,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-go-mod">
     <comment>Go module file</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="30">
       <match type="string" value="module " offset="0">
         <match type="string" value="\ngo 1." offset="8:256"/>
@@ -8849,17 +8753,14 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-swift">
     <comment>Swift source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.swift"/>
   </mime-type>
   <mime-type type="text/x-zig">
     <comment>Zig source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.zig"/>
   </mime-type>
   <mime-type type="text/x-r">
     <comment>R script</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.r"/>
     <alias type="text/x-rsrc"/>
     <alias type="text/x-r-source"/>
@@ -8932,7 +8833,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-cython">
     <comment>Cython source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="cdef" offset="0"/>
       <match type="string" value="class" offset="0"/>
@@ -8978,7 +8878,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-readme">
     <comment>README document</comment>
-    <sub-class-of type="text/plain"/>
     <glob weight="10" pattern="README*"/>
   </mime-type>
   <mime-type type="text/x-nfo">
@@ -8990,7 +8889,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-todo-txt">
     <comment>Todo.txt file</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="(A) " offset="0"/>
       <match type="string" value="x " offset="0"/>
@@ -9001,7 +8899,6 @@ command to generate the output files.
     <comment>RPM spec file</comment>
     <acronym>RPM</acronym>
     <expanded-acronym>Red Hat Package Manager</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.spec"/>
     <magic>
       <match type="string" value="Summary: " offset="0"/>
@@ -9012,12 +8909,10 @@ command to generate the output files.
     <comment>Sass CSS pre-processor file</comment>
     <acronym>Sass</acronym>
     <expanded-acronym>Syntactically Awesome Style Sheets</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.sass"/>
   </mime-type>
   <mime-type type="text/x-scala">
     <comment>Scala source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="class" offset="0"/>
       <match type="string" value="def" offset="0"/>
@@ -9029,7 +8924,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-scheme">
     <comment>Scheme source code</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.scm"/>
     <glob pattern="*.ss"/>
   </mime-type>
@@ -9037,12 +8931,10 @@ command to generate the output files.
     <comment>SCSS pre-processor file</comment>
     <acronym>SCSS</acronym>
     <expanded-acronym>Sassy CSS</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.scss"/>
   </mime-type>
   <mime-type type="text/x-setext">
     <comment>Setext document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.etx"/>
   </mime-type>
   <mime-type type="application/sql">
@@ -9054,14 +8946,12 @@ command to generate the output files.
   <mime-type type="text/tcl">
     <comment>Tcl script</comment>
     <alias type="text/x-tcl"/>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.tcl"/>
     <glob pattern="*.tk"/>
   </mime-type>
   <mime-type type="text/x-tex">
     <comment>TeX document</comment>
-    <sub-class-of type="text/plain"/>
     <alias type="application/x-tex"/>
     <glob pattern="*.tex"/>
     <glob pattern="*.ltx"/>
@@ -9086,13 +8976,11 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/vnd.typst">
     <comment>Typst document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.typ"/>
     <alias type="text/x-typst"/>
   </mime-type>
   <mime-type type="text/x-troff-me">
     <comment>Troff ME input document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.me"/>
   </mime-type>
   <mime-type type="text/x-troff-mm">
@@ -9102,28 +8990,23 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-troff-ms">
     <comment>Troff MS input document</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.ms"/>
   </mime-type>
   <mime-type type="text/x-twig">
     <comment>Twig template</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.twig"/>
     <generic-icon name="text-x-generic-template"/>
   </mime-type>
   <mime-type type="text/x-uil">
     <comment>X-Motif UIL table</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.uil"/>
   </mime-type>
   <mime-type type="text/x-uri">
     <comment>Resource location</comment>
-    <sub-class-of type="text/plain"/>
     <!-- Note: text/uri-list is reserved by the XDND protocol! -->
   </mime-type>
   <mime-type type="text/x-uuencode">
     <comment>uuencoded file</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.uue"/>
     <magic>
       <match type="string" value="begin " offset="0"/>
@@ -9132,13 +9015,11 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-basic">
     <comment>BASIC program</comment>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.bas"/>
   </mime-type>
   <mime-type type="text/x-vb">
     <comment>Visual Basic .NET source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="40">
       <!-- Only look for typical VB.NET letter case -->
       <match type="string" value="Imports " offset="0"/>
@@ -9151,7 +9032,6 @@ command to generate the output files.
   <mime-type type="text/vbscript">
     <comment>VBScript program</comment>
     <alias type="text/vbs"/>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.vbs"/>
   </mime-type>
@@ -9185,7 +9065,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-iptables">
     <comment>iptables configuration file</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="/etc/sysconfig/iptables" offset="0:256"/>
       <match type="string" value="*filter" offset="0:256">
@@ -9210,7 +9089,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-dbus-service">
     <comment>D-Bus service file</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="\n[D-BUS Service]\n" offset="0:256"/>
       <match type="string" value="[D-BUS Service]\n" offset="0"/>
@@ -9219,7 +9097,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-systemd-unit">
     <comment>Systemd unit file</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <!-- Matches part-way through the file. -->
       <match type="string" value="\n[Unit]\n" offset="0:256"/>
@@ -9282,7 +9159,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/xmcd">
     <comment>XMCD CD database</comment>
-    <sub-class-of type="text/plain"/>
     <magic>
       <match type="string" value="# xmcd" offset="0"/>
     </magic>
@@ -10168,7 +10044,6 @@ command to generate the output files.
 
   <mime-type type="text/x.gcode">
     <comment>G-code file</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.gcode"/>
   </mime-type>
 
@@ -10316,7 +10191,6 @@ command to generate the output files.
 
   <mime-type type="text/x-kotlin">
     <comment>Kotlin source code</comment>
-    <sub-class-of type="text/plain"/>
     <magic priority="10">
       <match type="string" value="//" offset="0"/>
       <match type="string" value="/*" offset="0"/>
@@ -10334,7 +10208,6 @@ command to generate the output files.
     <comment>Devicetree source code</comment>
     <acronym>DTS</acronym>
     <expanded-acronym>Device Tree Source</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.dts"/>
     <glob pattern="*.dtsi"/>
     <magic>
@@ -10430,7 +10303,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/org">
     <comment>Org-mode file</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.org"/>
   </mime-type>
   <mime-type type="application/x-openzim">
@@ -10601,7 +10473,6 @@ command to generate the output files.
     <comment>NSIS Script</comment>
     <acronym>NSIS</acronym>
     <expanded-acronym>Nullsoft Scriptable Install System</expanded-acronym>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.nsi"/>
     <glob pattern="*.nsh"/>
   </mime-type>
@@ -10732,7 +10603,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/slint">
     <comment>Slint Language</comment>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.slint"/>
     <magic>
@@ -10742,7 +10612,6 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/vnd.plantuml">
     <comment>PlantUML Diagram</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.puml"/>
     <magic priority="30">
       <match value="@startuml" type="string" offset="0:128"/>
