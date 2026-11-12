@@ -1,6 +1,11 @@
 
 if build_machine.system() != 'windows'
-    install_man('update-mime-database.1')
+    manpage = configure_file(
+        input: 'update-mime-database.1.in',
+        output: 'update-mime-database.1',
+        configuration: config,
+    )
+    install_man(manpage)
 endif
 
 freedesktop_org_xml = i18n.merge_file(
