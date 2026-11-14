@@ -4645,6 +4645,18 @@ command to generate the output files.
     <glob pattern="*.o"/>
     <glob pattern="*.mod" weight="40"/>
   </mime-type>
+  <mime-type type="text/cmml">
+    <comment>CMML document</comment>
+    <acronym>CMML</acronym>
+    <expanded-acronym>Continuous Media Markup Language</expanded-acronym>
+    <sub-class-of type="application/xml"/>
+    <generic-icon name="text-html"/>
+    <magic>
+      <match type="string" value="&lt;cmml" offset="0:256"/>
+    </magic>
+    <glob pattern="*.cmml"/>
+    <alias type="text/x-cmml"/>
+  </mime-type>
   <mime-type type="application/annodex">
     <comment>Annodex exchange format</comment>
     <sub-class-of type="application/ogg"/>

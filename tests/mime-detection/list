@@ -442,6 +442,8 @@ test.dsf audio/x-dsf
 test.dff audio/x-dff
 # Created using http://thbeck.de/Download/TAK_2.3.1.zip (source input: ffmpeg -f lavfi -i anullsrc=r=44100:cl=mono -t 0.1 silence.wav)
 test.tak audio/x-tak
+# Copied from https://web.archive.org/web/20050701083844if_/http://media.annodex.net/sciweb/index.cmml
+index.cmml text/cmml
 
 # text
 text-iso8859-15.txt text/plain

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<cmml>
+
+<stream timebase="npt:0">
+  <import id="a1" contenttype="video/mpeg" src="index.mpg" start="npt:0">
+      <param name="video.bitrate" value="256000"/>
+      <param name="video.width" value="240"/>
+      <param name="video.height" value="192"/>
+      <param name="video.framerate" value="25"/>
+      <param name="audio.samplerate" value="16000"/>
+      <param name="audio.samplewidth" value="16"/>
+      <param name="audio.numchannels" value="2"/>
+  </import>
+</stream>
+
+<head>
+<title>The Research Hunter</title>
+<meta name="DC.audience" content="General"/>
+<meta name="DC.author" content="CSIRO Publishing"/>
+<meta name="DC.format" content="video"/>
+<meta name="DC.language" content="English"/>
+<meta name="DC.publisher" content="CSIRO Australia"/>
+</head>
+
+<clip id="intro" start="npt:0">
+<a href="http://www.csiro.au/">http://www.csiro.au/</a>
+<img src="images/index1.jpg"/>
+<desc>Welcome to CSIRO, the Commonwealth Scientific and Industrial Research Organisation of Australia.</desc>
+</clip>
+
+<clip id="astronomy" start="npt:33">
+<a href="00-4-5.anx#startspeech">The Tidbinbilla Honeysuckle space tracking station</a>
+<img src="images/index2.jpg"/>
+<desc>Our astronomers track the Galileo space probing station in Tidbinbilla.</desc>
+</clip>
+
+<clip id="atmospheric" start="npt:45">
+<a href="cleaner.anx#startspeech">An improved filter for making power stations cleaner.</a>
+<img src="images/index3.jpg"/>
+<desc>Atmospheric researchers look into ways of keeping the air clean.</desc>
+</clip>
+
+<clip id="landwater" start="npt:61">
+<a href="99-5-4.anx#startspeech">99-5-4.anx#startspeech</a>
+<img src="images/index4.jpg"/>
+<desc>Land and water research helps improve our environment.</desc>
+</clip>
+
+<clip id="outro" start="npt:79">
+<a href="http://www.csiro.au/">http://www.csiro.au/</a>
+<img src="images/index5.jpg"/>
+<desc>We hope you enjoy these interviews!</desc>
+</clip>
+
+<clip id="credits" start="npt:88">
+<a href="http://www.csiro.au/">http://www.csiro.au/</a>
+<img src="images/index6.jpg"/>
+<desc>Contact CSIRO for more information on our research.</desc>
+</clip>
+
+</cmml>
