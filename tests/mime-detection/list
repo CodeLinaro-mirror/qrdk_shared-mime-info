@@ -825,6 +825,8 @@ FluidR3_GS.sf2 audio/soundfont
 MuseScore_General.sf3 audio/x-sf3
 # Copied from http://modarchive.org/index.php?request=view_by_moduleid&query=155849
 hereyes_remake.mo3 audio/x-mo3
+# Copied from https://web.archive.org/web/20050701074415if_/http://media.annodex.net/sciweb/index.anx and truncated to 1 KiB
+index.anx application/annodex
 # Copied from http://media.annodex.net/cmmlwiki/CCFilm
 ccfilm.axv video/annodex oxo
 ccfilm.axv application/annodex xox
