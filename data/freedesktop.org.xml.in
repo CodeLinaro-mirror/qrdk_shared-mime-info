@@ -4214,7 +4214,7 @@ command to generate the output files.
   <mime-type type="video/matroska-3d">
     <comment>Matroska 3D video</comment>
     <glob pattern="*.mk3d"/>
-    <sub-class-of type="application/x-matroska"/>
+    <sub-class-of type="video/matroska"/>
     <alias type="video/x-matroska-3d"/>
   </mime-type>
   <mime-type type="audio/matroska">
