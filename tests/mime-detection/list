@@ -332,6 +332,8 @@ sample.ppsx application/vnd.openxmlformats-officedocument.presentationml.slidesh
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=20185
 pocket-word.psw application/x-pocket-word
 aportis.pdb application/x-aportisdoc x
+# Copied from https://palmdb.net/content/files/media-other/plucker/Plucker1.8Complete.zip and truncated to 1 KiB
+PluckerUserGuide.pdb application/prs.plucker x
 # Copied from https://artcontext.net/art/01/mime/docs/show.php?type=application%2Fandrew-inset&js=
 internet.ez application/andrew-inset ox
 # Copied from http://extensions.services.openoffice.org/project/anaphraseus

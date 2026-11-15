@@ -413,10 +413,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/prs.plucker">
     <comment>Plucker document</comment>
+    <sub-class-of type="application/vnd.palm"/>
     <generic-icon name="x-office-document"/>
     <magic priority="80">
       <match type="string" value="DataPlkr" offset="60"/>
     </magic>
+    <glob pattern="*.pdb" weight="30"/>
   </mime-type>
   <mime-type type="application/buildstream+yaml">
     <comment>BuildStream element</comment>
