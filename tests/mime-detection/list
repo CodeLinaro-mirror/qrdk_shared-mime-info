@@ -298,6 +298,10 @@ cdr152.cdr application/x-vnd.corel.zcf.draw.document+zip x
 cdr161.cdr application/x-vnd.corel.zcf.draw.document+zip x
 # Created with CorelDRAW 17.1.0.572, truncated to 512 bytes
 cdr171.cdr application/x-vnd.corel.zcf.draw.document+zip x
+# Copied from https://ftp.gnu.org/pub/gnu/oleo/oleo-1.99.16.tar.gz
+loop.oleo application/x-oleo
+# Created with neoleo 16.0
+neoleo160.oleo application/x-oleo
 # Created with Quattro Pro 6
 quattro6.wb2 application/x-quattropro ox
 # Created with Quattro Pro 9
