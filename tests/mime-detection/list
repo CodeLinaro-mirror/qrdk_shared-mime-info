@@ -1322,6 +1322,10 @@ bezel-v3-short-edge.amf application/x-amf oxo
 bezel-v3-short-edge-uncompressed.amf application/x-amf oxo
 # from https://dev.opencascade.org/doc/overview/html/specification__brep_format.html
 cascade.brep model/x-brep
+# Created with KPovModeler for KDE 3.5
+kde35.kpm application/x-kpovmodeler ox
+# Created with KPovModeler for Qt5 <https://github.com/eticre/kpovmodeler>
+qt5.kpm application/x-kpovmodeler
 
 # Virtualization disk images
 disk.qcow2 application/x-qemu-disk

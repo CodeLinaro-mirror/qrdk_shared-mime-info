@@ -1,0 +1,6 @@
+<!DOCTYPE KPOVMODELER>
+<scene minorFormat="0" visibility_level="10" majorFormat="1">
+ <extra_data>
+  <rendermode subsection="0" aa_threshold="0.29999999999999999" aa_depth="2" quality="9" description="Default" sampling_method="0" aa_jitter="0" start_row="1" alpha="0" width="640" end_row="480" antialiasing="0" end_column="640" aa_jitter_amount="1" radiosity="0" height="480" start_column="1"/>
+ </extra_data>
+</scene>
