@@ -4013,6 +4013,16 @@ command to generate the output files.
     <glob pattern="*.kud"/>
     <glob pattern="*.kdf"/>
   </mime-type>
+  <mime-type type="application/x-kudesigner">
+    <comment>Kugar report template</comment>
+    <sub-class-of type="application/xml"/>
+    <generic-icon name="x-office-document"/>
+    <magic>
+      <match type="string" value="&lt;KugarTemplate" offset="0:512"/>
+    </magic>
+    <glob pattern="*.kut"/>
+    <glob pattern="*.ktf"/>
+  </mime-type>
   <mime-type type="application/x-kword">
     <comment>KWord document</comment>
     <generic-icon name="x-office-document"/>

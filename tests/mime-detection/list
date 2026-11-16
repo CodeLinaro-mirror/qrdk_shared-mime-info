@@ -356,8 +356,12 @@ test-kounavail2.kwd application/x-kword
 white_640x480.kra application/x-krita
 # Copied from https://github.com/KDE/koffice/blob/koffice/1.4/kugar/samples/sample1.kud
 sample1.kud application/x-kugar
+# Copied from https://github.com/KDE/koffice/blob/koffice/1.4/kugar/samples/sample1.kut
+sample1.kut application/x-kudesigner
 # Copied from https://github.com/KDE/koffice/blob/koffice/1.5/kugar/samples/sample1.kdf
 sample1.kdf application/x-kugar
+# Copied from https://github.com/KDE/koffice/blob/koffice/1.5/kugar/samples/sample1.ktf
+sample1.ktf application/x-kudesigner
 test.mobi application/x-mobipocket-ebook
 test.lwp application/vnd.lotus-wordpro
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=64946
