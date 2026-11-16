@@ -4004,9 +4004,14 @@ command to generate the output files.
     </magic>
   </mime-type>
   <mime-type type="application/x-kugar">
-    <comment>Kugar document</comment>
-    <generic-icon name="x-office-document"/>
+    <comment>Kugar data file</comment>
+    <sub-class-of type="application/xml"/>
+    <generic-icon name="x-office-spreadsheet"/>
+    <magic>
+      <match type="string" value="&lt;KugarData" offset="0:512"/>
+    </magic>
     <glob pattern="*.kud"/>
+    <glob pattern="*.kdf"/>
   </mime-type>
   <mime-type type="application/x-kword">
     <comment>KWord document</comment>
