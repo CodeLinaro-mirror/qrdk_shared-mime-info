@@ -823,6 +823,8 @@ test.wav audio/vnd.wave
 test.avi video/vnd.avi
 # https://bugs.freedesktop.org/show_bug.cgi?id=55336
 test.avf video/vnd.avi
+# Created with Audacity
+440hz.voc audio/x-voc
 # Copied from https://sembiance.com/fileFormatSamples/audio/soundFont1/ and truncated to 1 KiB
 synthgm.sbk audio/x-sf1
 # Copied from https://salsa.debian.org/debian/fluid-soundfont and truncated to 1 KiB
