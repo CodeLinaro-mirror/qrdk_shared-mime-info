@@ -1126,6 +1126,12 @@ Makefile text/x-makefile ox
 Makefile.gnu text/x-makefile ox
 Dockerfile text/x-dockerfile
 test.Dockerfile text/x-dockerfile
+# Generated with Python, see ../fixture-generation/pmtiles.md
+pmtiles.pmtiles application/vnd.pmtiles
+pmtiles-no-extension application/vnd.pmtiles x
+pmtiles-invalid-header application/octet-stream
+pmtiles-wrong-offset application/octet-stream
+pmtiles-missing-version text/plain x
 googleearth.kml application/vnd.google-earth.kml+xml ox
 # Created using geojson.io
 test.geojson application/geo+json ox
