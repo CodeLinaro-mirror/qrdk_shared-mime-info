@@ -10747,6 +10747,13 @@ command to generate the output files.
       <match value="@startfiles" type="string" offset="0:128"/>
     </magic>
   </mime-type>
+  <mime-type type="application/vnd.mermaid">
+    <comment>Mermaid diagram</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.mmd"/>
+    <glob pattern="*.mermaid"/>
+    <alias type="text/vnd.mermaid"/>
+  </mime-type>
 
   <mime-type type="application/x-pwsafe3">
     <comment>Password Safe V3 database</comment>

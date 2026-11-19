@@ -1611,6 +1611,8 @@ test.wbs.puml text/vnd.plantuml
 test.chen.puml text/vnd.plantuml
 test.chart.puml text/vnd.plantuml
 test.files.puml text/vnd.plantuml
+registered-diagram.mmd application/vnd.mermaid ox
+registered-diagram.mermaid application/vnd.mermaid ox
 
 # Nix source files
 # https://gitlab.freedesktop.org/xdg/shared-mime-info/-/work_items/268
