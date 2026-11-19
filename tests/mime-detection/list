@@ -1168,6 +1168,11 @@ flatgeobuf-wrong-version application/octet-stream
 test.gpx application/gpx+xml ox
 # Copied from http://wiki.openstreetmap.org/wiki/GPX
 test10.gpx application/gpx+xml ox
+# Hand-written SOSI headers and a plain-text counterexample
+sosi.sos text/vnd.sosi
+sosi-no-extension text/vnd.sosi x
+sosi-comment.sos text/vnd.sosi
+sosi-not-map text/plain x
 # Hand-written OSM XML snapshots, history and negative examples
 openstreetmap.osm application/vnd.openstreetmap.data+xml
 openstreetmap.osm.xml application/vnd.openstreetmap.data+xml

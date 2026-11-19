@@ -9726,6 +9726,20 @@ command to generate the output files.
     </magic>
     <glob pattern="*.emp"/>
   </mime-type>
+  <mime-type type="text/vnd.sosi">
+    <comment>SOSI geographic data</comment>
+    <acronym>SOSI</acronym>
+    <expanded-acronym>Systematic Organization of Spatial Information</expanded-acronym>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.sos"/>
+    <magic>
+      <match type="string" value=".HODE" offset="0:256">
+        <match type="string" value="..TEGNSETT " offset="0:512">
+          <match type="string" value="..TRANSPAR" offset="0:1024"/>
+        </match>
+      </match>
+    </magic>
+  </mime-type>
   <mime-type type="application/vnd.google-earth.kml+xml">
     <comment>KML geographic data</comment>
     <acronym>KML</acronym>
