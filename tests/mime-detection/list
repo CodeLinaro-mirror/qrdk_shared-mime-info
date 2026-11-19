@@ -1139,6 +1139,8 @@ pmtiles-invalid-header application/octet-stream
 pmtiles-wrong-offset application/octet-stream
 pmtiles-missing-version text/plain x
 googleearth.kml application/vnd.google-earth.kml+xml ox
+# Synthetic protobuf tile with one empty layer
+registered-empty.mvt application/vnd.mapbox-vector-tile ox
 # Created using geojson.io
 test.geojson application/geo+json ox
 test.geo.json application/geo+json ox
