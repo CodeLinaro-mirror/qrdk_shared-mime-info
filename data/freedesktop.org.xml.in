@@ -847,6 +847,10 @@ command to generate the output files.
     <glob pattern="*.mdb" />
     <glob pattern="*.lmdb" />
   </mime-type>
+  <mime-type type="application/vnd.maxmind.maxmind-db">
+    <comment>MaxMind DB database</comment>
+    <glob pattern="*.mmdb"/>
+  </mime-type>
   <mime-type type="application/vnd.ms-access">
     <comment>JET database</comment>
     <acronym>JET</acronym>

@@ -1523,6 +1523,8 @@ lmdb/nosubdir_v1.0.x_x86_64-lock application/x-lmdb x
 
 # MS Access DB, copied from Qt5's qtbase/tests/auto/sql/kernel/qsqldatabase/testdata/qtest.mdb (LGPL)
 msaccess.mdb application/vnd.ms-access
+# Synthetic database, see ../fixture-generation/maxmind.md
+registered-empty.mmdb application/vnd.maxmind.maxmind-db ox
 # Apache Parquet file, created with pyarrow
 empty.parquet application/vnd.apache.parquet
 # Generated with PyArrow, see ../fixture-generation/arrow.md
