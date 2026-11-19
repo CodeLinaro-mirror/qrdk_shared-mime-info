@@ -1407,6 +1407,7 @@ binary.stl model/stl oxo
 ascii.stl model/stl
 # from https://www.nist.gov/document/nist-ftc-test-case-definitions
 nist_ftc_11_asme1_rb.stp model/step
+registered-model.stpz model/step+zip ox
 test.gcode text/x.gcode ox
 20mm_Box.gx text/x-gcode-gx
 # Converted from binary.stl with Blender
