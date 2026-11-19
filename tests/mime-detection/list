@@ -1152,6 +1152,17 @@ shapefile-header-only application/octet-stream
 test.gpx application/gpx+xml ox
 # Copied from http://wiki.openstreetmap.org/wiki/GPX
 test10.gpx application/gpx+xml ox
+# Hand-written OSM XML snapshots, history and negative examples
+openstreetmap.osm application/vnd.openstreetmap.data+xml
+openstreetmap.osm.xml application/vnd.openstreetmap.data+xml
+openstreetmap-no-extension application/vnd.openstreetmap.data+xml x
+openstreetmap-multiline.osm application/vnd.openstreetmap.data+xml
+openstreetmap-history.osh application/vnd.openstreetmap.data+xml
+openstreetmap-history-no-extension application/vnd.openstreetmap.data+xml x
+openstreetmap-comment.osm application/vnd.openstreetmap.data+xml
+openstreetmap-bare application/vnd.openstreetmap.data+xml x
+openstreetmap-not-osm.xml application/xml
+openstreetmap-tag-in-comment.xml application/xml ox
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=15260
 test.gnd application/gnunet-directory
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=27441

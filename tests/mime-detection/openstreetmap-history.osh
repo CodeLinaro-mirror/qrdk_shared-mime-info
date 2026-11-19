@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic history: two versions of one node. -->
+<osm version="0.6" generator="shared-mime-info">
+  <node id="1" version="1" visible="true" lat="2" lon="1" timestamp="2020-01-01T00:00:00Z"/>
+  <node id="1" version="2" visible="false" timestamp="2020-01-02T00:00:00Z"/>
+</osm>

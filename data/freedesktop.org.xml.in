@@ -1104,6 +1104,24 @@ command to generate the output files.
     <root-XML namespaceURI="http://www.opengis.net/gml/3.2" localName="gml"/>
     <sub-class-of type="application/xml"/>
   </mime-type>
+  <mime-type type="application/vnd.openstreetmap.data+xml">
+    <comment>OpenStreetMap geographic data</comment>
+    <acronym>OSM</acronym>
+    <expanded-acronym>OpenStreetMap</expanded-acronym>
+    <alias type="application/x-osm+xml"/>
+    <sub-class-of type="application/xml"/>
+    <glob pattern="*.osm"/>
+    <glob pattern="*.osm.xml"/>
+    <glob pattern="*.osh"/>
+    <root-XML namespaceURI="" localName="osm"/>
+    <magic>
+      <match type="string" value="&lt;osm " offset="0:256"/>
+      <match type="string" value="&lt;osm&gt;" offset="0:256"/>
+      <match type="string" value="&lt;osm\n" offset="0:256"/>
+      <match type="string" value="&lt;osm\r" offset="0:256"/>
+      <match type="string" value="&lt;osm\t" offset="0:256"/>
+    </magic>
+  </mime-type>
   <mime-type type="application/gnunet-directory">
     <comment>GNUnet search file</comment>
     <magic>
