@@ -1148,6 +1148,13 @@ shapefile-empty-no-extension application/octet-stream
 shapefile-invalid-header application/octet-stream
 shapefile-invalid-version application/octet-stream
 shapefile-header-only application/octet-stream
+# Generated with GDAL, see ../fixture-generation/flatgeobuf.md
+flatgeobuf.fgb application/vnd.fgb
+flatgeobuf-other-patch.fgb application/vnd.fgb
+flatgeobuf-no-extension application/vnd.fgb x
+flatgeobuf-invalid-header application/octet-stream
+flatgeobuf-wrong-offset application/octet-stream
+flatgeobuf-wrong-version application/octet-stream
 # Copied from https://en.wikipedia.org/wiki/GPS_Exchange_Format
 test.gpx application/gpx+xml ox
 # Copied from http://wiki.openstreetmap.org/wiki/GPX

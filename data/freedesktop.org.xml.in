@@ -9708,6 +9708,17 @@ command to generate the output files.
     <glob pattern="*.geo.json"/>
     <alias type="application/vnd.geo+json"/>
   </mime-type>
+  <mime-type type="application/vnd.fgb">
+    <comment>FlatGeobuf geographic data</comment>
+    <glob pattern="*.fgb"/>
+    <alias type="application/flatgeobuf"/>
+    <alias type="application/vnd.flatgeobuf"/>
+    <!-- https://github.com/flatgeobuf/flatgeobuf#specification
+         The final byte is a backwards-compatible patch level. -->
+    <magic>
+      <match type="string" value="fgb\003fgb" offset="0"/>
+    </magic>
+  </mime-type>
   <mime-type type="application/gpx+xml">
     <comment>GPX geographic data</comment>
     <acronym>GPX</acronym>
