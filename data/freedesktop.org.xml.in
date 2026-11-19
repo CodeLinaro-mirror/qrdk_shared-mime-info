@@ -7919,6 +7919,13 @@ command to generate the output files.
     <generic-icon name="emblem-mail"/>
     <glob pattern="RMAIL"/>
   </mime-type>
+  <mime-type type="model/e57">
+    <comment>E57 3D imaging data</comment>
+    <glob pattern="*.e57"/>
+    <magic>
+      <match type="string" value="ASTM-E57" offset="0"/>
+    </magic>
+  </mime-type>
   <mime-type type="model/iges">
     <comment>IGES document</comment>
     <acronym>IGES</acronym>

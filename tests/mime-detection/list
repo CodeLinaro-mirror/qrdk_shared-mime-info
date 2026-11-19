@@ -1112,6 +1112,11 @@ cube.wrl model/vrml
 test.glb model/gltf-binary
 # Copied from https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/TriangleWithoutIndices/glTF/TriangleWithoutIndices.gltf
 test.gltf model/gltf+json ox
+# Synthetic E57 headers, see ../fixture-generation/e57.md
+e57.e57 model/e57
+e57-no-extension model/e57 x
+e57-invalid-header application/octet-stream
+e57-wrong-offset application/octet-stream
 
 # other
 text.pdf application/pdf
