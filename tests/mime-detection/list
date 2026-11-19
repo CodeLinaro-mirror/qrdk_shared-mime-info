@@ -1580,6 +1580,8 @@ test.spdx text/spdx
 test.cdx.json application/vnd.cyclonedx+json ox
 # https://raw.githubusercontent.com/CycloneDX/bom-examples/refs/heads/master/SBOM/cern-lhc-vdm-editor-e564943/bom.xml
 test.cdx.xml application/vnd.cyclonedx+xml ox
+registered-report.sarif application/sarif+json ox
+registered-report.sarif.json application/sarif+json ox
 
 # SF3 files
 # https://shirakumo.org/projects/sf3/tree/master/samples

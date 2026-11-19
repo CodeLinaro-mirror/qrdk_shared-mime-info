@@ -766,6 +766,14 @@ command to generate the output files.
     <root-XML namespaceURI="http://cyclonedx.org/schema/bom/1.5" localName="bom"/>
     <root-XML namespaceURI="http://cyclonedx.org/schema/bom/1.6" localName="bom"/>
   </mime-type>
+  <mime-type type="application/sarif+json">
+    <comment>SARIF report</comment>
+    <acronym>SARIF</acronym>
+    <expanded-acronym>Static Analysis Results Interchange Format</expanded-acronym>
+    <sub-class-of type="application/json"/>
+    <glob pattern="*.sarif"/>
+    <glob pattern="*.sarif.json"/>
+  </mime-type>
   <mime-type type="application/vnd.lotus-1-2-3">
     <comment>Lotus 1-2-3 spreadsheet</comment>
     <generic-icon name="x-office-spreadsheet"/>
