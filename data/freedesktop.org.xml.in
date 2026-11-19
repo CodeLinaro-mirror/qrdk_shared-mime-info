@@ -8557,6 +8557,11 @@ command to generate the output files.
     </magic>
     <glob pattern="*.manifest"/>
   </mime-type>
+  <mime-type type="application/manifest+json">
+    <comment>Web application manifest</comment>
+    <sub-class-of type="application/json"/>
+    <glob pattern="*.webmanifest"/>
+  </mime-type>
   <mime-type type="text/x-google-video-pointer">
     <comment>Google Video Pointer shortcut</comment>
     <magic>
