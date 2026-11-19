@@ -1130,6 +1130,17 @@ googleearth.kml application/vnd.google-earth.kml+xml ox
 # Created using geojson.io
 test.geojson application/geo+json ox
 test.geo.json application/geo+json ox
+# Generated, see ../fixture-generation/shapefile.md
+shapefile-point.shp application/vnd.shp
+shapefile-point.shx application/vnd.shx
+shapefile-geometry-no-extension application/vnd.shp x
+shapefile-index-no-extension application/vnd.shx x
+shapefile-empty.shp application/vnd.shp ox
+shapefile-empty.shx application/vnd.shx ox
+shapefile-empty-no-extension application/octet-stream
+shapefile-invalid-header application/octet-stream
+shapefile-invalid-version application/octet-stream
+shapefile-header-only application/octet-stream
 # Copied from https://en.wikipedia.org/wiki/GPS_Exchange_Format
 test.gpx application/gpx+xml ox
 # Copied from http://wiki.openstreetmap.org/wiki/GPX

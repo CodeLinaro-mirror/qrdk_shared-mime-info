@@ -2488,6 +2488,35 @@ command to generate the output files.
     </magic>
     <glob pattern="*.csh"/>
   </mime-type>
+  <mime-type type="application/vnd.shp">
+    <comment>ESRI Shapefile geometry</comment>
+    <glob pattern="*.shp"/>
+    <!-- https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf -->
+    <magic>
+      <match type="big32" value="9994" offset="0">
+        <match type="little32" value="1000" offset="28">
+          <!-- Nonempty SHP files start with record number 1. -->
+          <match type="big32" value="1" offset="100"/>
+        </match>
+      </match>
+    </magic>
+    <alias type="application/x-shapefile"/>
+    <alias type="application/x-esri-shape"/>
+  </mime-type>
+  <mime-type type="application/vnd.shx">
+    <comment>ESRI Shapefile index</comment>
+    <glob pattern="*.shx"/>
+    <magic>
+      <match type="big32" value="9994" offset="0">
+        <match type="little32" value="1000" offset="28">
+          <!-- The first SHX entry points past the 100-byte shared header,
+               measured in 16-bit words. Empty SHP/SHX files need a filename. -->
+          <match type="big32" value="50" offset="100"/>
+        </match>
+      </match>
+    </magic>
+    <alias type="application/x-esri-shape-index"/>
+  </mime-type>
   <mime-type type="application/vnd.dbf">
     <comment>Xbase document</comment>
     <generic-icon name="x-office-document"/>
