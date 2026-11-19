@@ -1520,6 +1520,10 @@ lmdb/nosubdir_v1.0.x_x86_64-lock application/x-lmdb x
 msaccess.mdb application/vnd.ms-access
 # Apache Parquet file, created with pyarrow
 empty.parquet application/vnd.apache.parquet
+# Generated with PyArrow, see ../fixture-generation/arrow.md
+registered-table.arrow application/vnd.apache.arrow.file
+registered-table.arrows application/vnd.apache.arrow.stream ox
+registered-arrow-prefix.bin application/octet-stream
 
 1EO8.pdb chemical/x-pdb
 
