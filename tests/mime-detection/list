@@ -1384,6 +1384,8 @@ lmdb/data.mdb application/x-lmdb x
 # Magic position and byte order is architecture-sensitive.
 lmdb/v0.9.x_i686/data.mdb application/x-lmdb x
 lmdb/v0.9.x_i686/lock.mdb application/x-lmdb x
+lmdb/v0.9.x_ppc/data.mdb application/x-lmdb x
+lmdb/v0.9.x_ppc/lock.mdb application/x-lmdb x
 lmdb/v0.9.x_ppc64le/data.mdb application/x-lmdb x
 lmdb/v0.9.x_ppc64le/lock.mdb application/x-lmdb x
 lmdb/v0.9.x_s390x/data.mdb application/x-lmdb x
@@ -1392,6 +1394,8 @@ lmdb/v0.9.x_x86_64/data.mdb application/x-lmdb x
 lmdb/v0.9.x_x86_64/lock.mdb application/x-lmdb x
 lmdb/v1.0.x_i686/data.mdb application/x-lmdb x
 lmdb/v1.0.x_i686/lock.mdb application/x-lmdb x
+lmdb/v1.0.x_ppc/data.mdb application/x-lmdb x
+lmdb/v1.0.x_ppc/lock.mdb application/x-lmdb x
 lmdb/v1.0.x_ppc64le/data.mdb application/x-lmdb x
 lmdb/v1.0.x_ppc64le/lock.mdb application/x-lmdb x
 lmdb/v1.0.x_s390x/data.mdb application/x-lmdb x

@@ -801,8 +801,8 @@ command to generate the output files.
       <match offset="24" type="little32" value="0xBEEFC0DE"/> <!-- data 1.0 on x86_64 and ppc64le -->
       <!-- big endian architectures -->
       <match offset="0" type="big32" value="0xBEEFC0DE"/> <!-- all lock files -->
-      <match offset="12" type="big32" value="0xBEEFC0DE"/> <!-- inferred 32 bit arch -->
-      <match offset="16" type="big32" value="0xBEEFC0DE"/> <!-- data 0.9 on s390x -->
+      <match offset="12" type="big32" value="0xBEEFC0DE"/> <!-- data 0.9 on ppc -->
+      <match offset="16" type="big32" value="0xBEEFC0DE"/> <!-- data 1.0 on ppc; 0.9 on s390x -->
       <match offset="24" type="big32" value="0xBEEFC0DE"/> <!-- data 1.0 on s390x -->
     </magic>
     <glob pattern="*.mdb" />
