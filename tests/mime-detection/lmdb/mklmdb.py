@@ -21,7 +21,7 @@ machine = platform.machine()
 for vstr, vcode in version_code_map:
     print(f"writing version {vstr} files and subdirs...")
     env = lmdb.open(
-        f"v{vstr}_subdir_{machine}",
+        f"v{vstr}_{machine}",
         lib_version=vcode,
         subdir=True,
     )
