@@ -794,7 +794,16 @@ command to generate the output files.
     <expanded-acronym>Lightning Memory-Mapped Database</expanded-acronym>
     <generic-icon name="x-office-document"/>
     <magic>
-      <match offset="16" type="little32" value="0xBEEFC0DE" />
+      <!-- little endian architectures -->
+      <match offset="0" type="little32" value="0xBEEFC0DE"/> <!-- all lock files -->
+      <match offset="12" type="little32" value="0xBEEFC0DE"/> <!-- data 0.9 on i686 -->
+      <match offset="16" type="little32" value="0xBEEFC0DE"/> <!-- data 1.0 on i686; 0.9 on x86_64 and ppc64le -->
+      <match offset="24" type="little32" value="0xBEEFC0DE"/> <!-- data 1.0 on x86_64 and ppc64le -->
+      <!-- big endian architectures -->
+      <match offset="0" type="big32" value="0xBEEFC0DE"/> <!-- all lock files -->
+      <match offset="12" type="big32" value="0xBEEFC0DE"/> <!-- inferred 32 bit arch -->
+      <match offset="16" type="big32" value="0xBEEFC0DE"/> <!-- data 0.9 on s390x -->
+      <match offset="24" type="big32" value="0xBEEFC0DE"/> <!-- data 1.0 on s390x -->
     </magic>
     <glob pattern="*.mdb" />
     <glob pattern="*.lmdb" />
