@@ -1164,6 +1164,8 @@ test001_be.pcapng application/x-pcapng
 curl_google.scap application/x-pcapng
 # Created using Shalom Help Maker
 test.hlp application/winhlp
+# Copied from https://gitlab.winehq.org/wine/wine/-/blob/master/dlls/itss/tests/data.chm and truncated to 1 KiB
+data.chm application/vnd.ms-htmlhelp
 # Case-insensitive glob
 testcompress.z application/x-compress
 one-file.tnef application/vnd.ms-tnef
