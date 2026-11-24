@@ -6432,7 +6432,11 @@ command to generate the output files.
       <match type="big16" value="0xfff2" offset="0"/>
       <match type="big16" value="0xffe3" offset="0"/>
       <match type="big16" value="0xffe2" offset="0"/>
-      <match type="string" value="ID3" offset="0"/>
+      <match type="string" value="ID3" offset="0">
+        <match type="string" value="\x02\x00" offset="3"/><!-- ID3v2.2.0 -->
+        <match type="string" value="\x03\x00" offset="3"/><!-- ID3v2.3.0 -->
+        <match type="string" value="\x04\x00" offset="3"/><!-- ID3v2.4.0 -->
+      </match>
     </magic>
     <glob pattern="*.mp3"/>
     <glob pattern="*.mpga"/>
