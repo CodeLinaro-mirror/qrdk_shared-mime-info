@@ -6640,7 +6640,7 @@ command to generate the output files.
     <glob pattern="*.mjpeg"/>
     <glob pattern="*.mjpg"/>
   </mime-type>
-  <mime-type type="image/x-jp2-codestream">
+  <mime-type type="image/j2c">
     <comment>JPEG-2000 codestream</comment>
     <magic>
       <match type="big32" value="0xff4fff51" offset="0"/>
@@ -6648,6 +6648,7 @@ command to generate the output files.
     <glob pattern="*.j2c"/>
     <glob pattern="*.j2k"/>
     <glob pattern="*.jpc"/>
+    <alias type="image/x-jp2-codestream"/>
   </mime-type>
   <mime-type type="image/jp2">
     <comment>JPEG-2000 JP2 image</comment>

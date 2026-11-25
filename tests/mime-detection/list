@@ -46,7 +46,7 @@ img_5304.jpg image/jpeg
 # convert -extent 1x1 cover.jpg jpg:- | exiftool "-PhotoshopThumbnail<=" - >test-with-plist-xml.jpg
 test-with-plist-xml.jpg image/jpeg
 # From https://github.com/bitsgalore/jp2kMagic
-balloon.j2c image/x-jp2-codestream
+balloon.j2c image/j2c
 balloon.jp2 image/jp2
 balloon.jpf image/jpx
 balloon.jpm image/jpm
