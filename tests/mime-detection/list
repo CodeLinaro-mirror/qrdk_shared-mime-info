@@ -359,6 +359,7 @@ sqlite3.kexi application/x-kexiproject-sqlite3 xx
 # Created with KOffice 1.6.3 for KDE 3.5.10 and truncated to 512 bytes
 kde35.kfo application/vnd.kde.kformula x
 kde35.kpr application/vnd.kde.kpresenter x
+kde35.ksp application/vnd.kde.kspread x
 # Copied from KOffice 2.1.1 source tarball
 combined.karbon application/vnd.kde.karbon x
 Empty.chrt application/vnd.kde.kchart x

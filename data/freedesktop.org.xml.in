@@ -4292,6 +4292,15 @@ command to generate the output files.
           <match type="string" value="application/x-kspread\004\006" offset="18"/>
         </match>
       </match>
+    </magic>
+    <glob pattern="*.ksp" weight="60"/>
+  </mime-type>
+  <mime-type type="application/vnd.kde.kspread">
+    <comment>KSpread 1.2+ spreadsheet</comment>
+    <sub-class-of type="application/x-kspread"/>
+    <sub-class-of type="application/zip"/>
+    <generic-icon name="x-office-spreadsheet"/>
+    <magic priority="60">
       <match type="string" value="PK\003\004" offset="0">
         <match type="string" value="mimetype" offset="30">
           <match type="string" value="application/x-kspread" offset="38"/>
