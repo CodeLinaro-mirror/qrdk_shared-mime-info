@@ -361,7 +361,7 @@ kde35.kfo application/vnd.kde.kformula x
 # Copied from KOffice 2.1.1 source tarball
 combined.karbon application/vnd.kde.karbon x
 Empty.chrt application/vnd.kde.kchart x
-layersupdatesignals.flw application/x-kivio
+layersupdatesignals.flw application/vnd.kde.kivio x
 Presentation.kpt application/x-kpresenter
 testcases.ksp application/x-kspread
 test-kounavail2.kwd application/x-kword
