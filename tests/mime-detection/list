@@ -358,7 +358,7 @@ sqlite2.kexi application/x-kexiproject-sqlite2 ox
 sqlite3.kexi application/x-kexiproject-sqlite3 xx
 # Copied from KOffice 2.1.1 source tarball
 combined.karbon application/vnd.kde.karbon x
-Empty.chrt application/x-kchart
+Empty.chrt application/vnd.kde.kchart x
 layersupdatesignals.flw application/x-kivio
 Presentation.kpt application/x-kpresenter
 testcases.ksp application/x-kspread
