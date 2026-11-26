@@ -4354,6 +4354,16 @@ command to generate the output files.
           <match type="string" value="application/x-kword\004\006" offset="18"/>
         </match>
       </match>
+    </magic>
+    <glob pattern="*.kwd" weight="60"/>
+    <glob pattern="*.kwt" weight="60"/>
+  </mime-type>
+  <mime-type type="application/vnd.kde.kword">
+    <comment>KWord 1.2+ document</comment>
+    <sub-class-of type="application/x-kword"/>
+    <sub-class-of type="application/zip"/>
+    <generic-icon name="x-office-document"/>
+    <magic priority="60">
       <match type="string" value="PK\003\004" offset="0">
         <match type="string" value="mimetype" offset="30">
           <match type="string" value="application/x-kword" offset="38"/>

@@ -360,6 +360,7 @@ sqlite3.kexi application/x-kexiproject-sqlite3 xx
 kde35.kfo application/vnd.kde.kformula x
 kde35.kpr application/vnd.kde.kpresenter x
 kde35.ksp application/vnd.kde.kspread x
+kde35.kwd application/vnd.kde.kword x
 # Copied from KOffice 2.1.1 source tarball
 combined.karbon application/vnd.kde.karbon x
 Empty.chrt application/vnd.kde.kchart x
