@@ -356,6 +356,8 @@ Anaphraseus-1.21-beta.oxt application/vnd.openofficeorg.extension ox
 petite-ouverture-a-danser.ly text/x-lilypond ox
 sqlite2.kexi application/x-kexiproject-sqlite2 ox
 sqlite3.kexi application/x-kexiproject-sqlite3 xx
+# Created with KOffice 1.6.3 for KDE 3.5.10 and truncated to 512 bytes
+kde35.kfo application/vnd.kde.kformula x
 # Copied from KOffice 2.1.1 source tarball
 combined.karbon application/vnd.kde.karbon x
 Empty.chrt application/vnd.kde.kchart x
