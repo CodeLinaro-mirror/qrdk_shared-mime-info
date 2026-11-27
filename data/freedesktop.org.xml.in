@@ -10446,8 +10446,8 @@ command to generate the output files.
       <match type="string" value="G75*" offset="0"/>
     </magic>
     <generic-icon name="text-x-generic"/>
-    <!--Already being used as the MIME identifier by some programs-->
     <alias type="application/x-gerber"/>
+    <alias type="application/vnd.rs-274x"/>
   </mime-type>
   <mime-type type="application/x-gerber-job">
     <comment>Gerber job file</comment>
