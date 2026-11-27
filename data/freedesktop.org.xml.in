@@ -163,6 +163,7 @@ command to generate the output files.
              type="string" offset="10:256" />
     </magic>
     <alias type="application/x-mathematica"/>
+    <alias type="application/vnd.wolfram.mathematica"/>
   </mime-type>
   <mime-type type="application/mathml+xml">
     <comment>MathML document</comment>
