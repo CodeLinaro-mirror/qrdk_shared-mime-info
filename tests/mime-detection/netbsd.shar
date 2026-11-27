@@ -1,0 +1,14 @@
+# This is a shell archive.  Save it in a file, remove anything before
+# this line, and then unpack it by entering "sh file".  Note, it may
+# create directories; files and directories will be owned by you and
+# have default permissions.
+#
+# This archive contains:
+#
+#	disk.img
+#
+echo x - 'disk.img'
+sed 's/^X//' >'disk.img' << 'END-of-disk.img'
+END-of-disk.img
+exit
+

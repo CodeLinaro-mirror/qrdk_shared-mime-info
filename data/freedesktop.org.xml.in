@@ -5239,7 +5239,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-shar">
     <comment>Shell archive</comment>
+    <sub-class-of type="text/x-shellscript"/>
     <generic-icon name="package-x-generic"/>
+    <magic priority="60">
+      <match type="string" value="#!/bin/sh\n# This is a shell archive" offset="0"/><!-- GNU -->
+      <match type="string" value="# This is a shell archive" offset="0"/><!-- NetBSD -->
+    </magic>
     <glob pattern="*.shar"/>
   </mime-type>
   <mime-type type="application/x-shared-library-la">
@@ -5265,7 +5270,6 @@ command to generate the output files.
     <alias type="text/x-sh"/>
     <generic-icon name="text-x-script"/>
     <magic>
-      <match type="string" value="# This is a shell archive" offset="10"/>
       <match type="string" value="#!" offset="0">
         <match type="string" value="/bin/bash" offset="2:16"/>
         <match type="string" value="/bin/zsh" offset="2:16"/>

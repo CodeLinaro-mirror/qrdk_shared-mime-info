@@ -1470,6 +1470,8 @@ swapfile-test application/x-linux-swap x
 shscript.sh text/x-shellscript
 bashscript.sh text/x-shellscript
 zshscript.sh text/x-shellscript
+gnu.shar application/x-shar
+netbsd.shar application/x-shar
 
 # Other, non-Bourne shells
 # file/libmagic calls this text/x-shellscript too, but we've always made a
