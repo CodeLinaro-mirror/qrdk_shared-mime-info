@@ -7926,6 +7926,7 @@ command to generate the output files.
     <comment>Electronic business card</comment>
     <alias type="text/directory"/>
     <alias type="text/x-vcard"/>
+    <generic-icon name="x-office-address-book"/>
     <magic>
       <match type="string" value="BEGIN:VCARD" offset="0"/>
       <match type="string" value="begin:vcard" offset="0"/>
