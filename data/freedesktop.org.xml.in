@@ -7417,7 +7417,9 @@ command to generate the output files.
     <comment>PCD image</comment>
     <acronym>PCD</acronym>
     <expanded-acronym>PhotoCD</expanded-acronym>
-    <generic-icon name="media-optical"/>
+    <magic>
+      <match type="string" value="PCD_IPI" offset="2048"/>
+    </magic>
     <glob pattern="*.pcd"/>
   </mime-type>
   <mime-type type="image/x-portable-anymap">
