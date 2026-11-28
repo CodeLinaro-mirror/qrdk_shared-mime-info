@@ -1938,7 +1938,7 @@ command to generate the output files.
   <mime-type type="application/vnd.openofficeorg.extension">
     <comment>LibreOffice extension</comment>
     <sub-class-of type="application/zip"/>
-    <generic-icon name="x-office-document"/>
+    <generic-icon name="package-x-generic"/>
     <glob pattern="*.oxt" />
   </mime-type>
   <mime-type type="application/vnd.drawoble.drawing+zip">
@@ -1977,11 +1977,13 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/vnd.android.app-bundle">
     <comment>Android App Bundle</comment>
+    <generic-icon name="package-x-generic"/>
     <sub-class-of type="application/java-archive"/>
     <glob pattern="*.aab"/>
   </mime-type>
   <mime-type type="application/vnd.android.package-archive">
     <comment>Android package</comment>
+    <generic-icon name="package-x-generic"/>
     <sub-class-of type="application/java-archive"/>
     <glob pattern="*.apk"/>
   </mime-type>
@@ -2221,6 +2223,7 @@ command to generate the output files.
     <comment>Electron Archive (ASAR)</comment>
     <acronym>ASAR</acronym>
     <expanded-acronym>Atom Shell Archive Format</expanded-acronym>
+    <generic-icon name="package-x-generic"/>
     <magic>
       <match type="string" value="\004\000\000\000" offset="0">
         <match type="string" value="{&quot;files&quot;:" offset="16"/>
@@ -2868,7 +2871,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-wii-wad">
     <comment>WiiWare bundle</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="package-x-generic"/>
     <magic>
       <match type="string" value="Is\0\0" offset="4"/>
       <match type="string" value="ib\0\0" offset="4"/>
@@ -3336,6 +3339,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-e-theme">
     <comment>Enlightenment theme</comment>
+    <generic-icon name="package-x-generic"/>
     <glob pattern="*.etheme"/>
   </mime-type>
   <mime-type type="application/x-egon">
@@ -10139,6 +10143,7 @@ command to generate the output files.
   <mime-type type="application/x-xpinstall">
     <comment>XPInstall installer module</comment>
     <sub-class-of type="application/zip"/>
+    <generic-icon name="package-x-generic"/>
     <glob pattern="*.xpi"/>
   </mime-type>
   <mime-type type="application/vnd.openxmlformats-officedocument.wordprocessingml.document">
@@ -10580,6 +10585,7 @@ command to generate the output files.
 
   <mime-type type="application/vnd.snap">
     <comment>Snap package</comment>
+    <generic-icon name="package-x-generic"/>
     <glob pattern="*.snap"/>
     <sub-class-of type="application/vnd.squashfs"/>
   </mime-type>
@@ -11124,6 +11130,7 @@ command to generate the output files.
     <comment>SF3 Archive</comment>
     <acronym>SF3</acronym>
     <expanded-acronym>Simple File Format Family</expanded-acronym>
+    <generic-icon name="package-x-generic"/>
     <glob pattern="*.ar.sf3"/>
     <glob pattern="*.sf3"/>
     <magic>
