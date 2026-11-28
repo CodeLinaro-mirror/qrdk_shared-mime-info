@@ -8004,8 +8004,9 @@ command to generate the output files.
     <glob pattern="*.owl"/>
     <root-XML namespaceURI="http://www.w3.org/1999/02/22-rdf-syntax-ns#" localName="RDF"/>
   </mime-type>
-  <mime-type type="text/x-rst">
-    <comment>ReStructuredText document</comment>
+  <mime-type type="text/prs.fallenstein.rst">
+    <comment>reStructuredText document</comment>
+    <alias type="text/x-rst"/>
     <glob pattern="*.rst"/>
   </mime-type>
   <mime-type type="application/owl+xml">

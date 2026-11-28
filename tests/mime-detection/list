@@ -1122,7 +1122,7 @@ markdown.md text/markdown oxo
 # Copied from https://gitlab.freedesktop.org/xdg/shared-mime-info/-/issues/138
 README-pandoc-flavored-markdown.md text/markdown ox
 # Manually assembled from formatting examples at https://en.wikipedia.org/wiki/ReStructuredText
-reStructuredText.rst text/x-rst ox
+reStructuredText.rst text/prs.fallenstein.rst ox
 text.ps application/postscript
 text.ps.gz application/x-gzpostscript ox
 text1.PS.gz application/x-gzpostscript oxo
