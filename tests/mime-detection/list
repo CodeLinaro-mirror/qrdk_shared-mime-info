@@ -61,6 +61,8 @@ test.pgm image/x-portable-graymap
 test.pix image/x-pix xxx
 test.png image/png
 test.ppm image/x-portable-pixmap
+# Created with `magick -size 1x1 xc:white pixel.jng`
+pixel.jng image/x-jng
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=19811
 test2.ppm image/x-portable-pixmap
 test-p6.ppm image/x-portable-pixmap
