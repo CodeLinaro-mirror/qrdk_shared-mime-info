@@ -4304,6 +4304,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-mif">
     <comment>Adobe FrameMaker MIF document</comment>
+    <generic-icon name="x-office-document"/>
     <glob pattern="*.mif"/>
   </mime-type>
   <mime-type type="application/x-mozilla-bookmarks">
