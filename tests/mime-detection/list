@@ -612,6 +612,9 @@ test.go text/x-go oxo
 go.mod text/x-go-mod
 test.swift text/x-swift ox
 test.zig text/x-zig ox
+hare.ha text/x-hare
+hare-no-extension text/x-hare x
+hare-not-zig text/plain x
 test.r text/x-r ox
 script.R text/x-r ox
 # Qt Quick (QML) file
@@ -1539,9 +1542,6 @@ id_rsa.pub text/x-ssh-public-key x
 
 # OpenSSH private keys (no extension, filename based lookup should fail)
 id_ed25519 text/x-ssh-private-key x
-
-# Hare source code
-hare.ha text/x-hare ox
 
 # PCB Fabrication data transfer formats
 # Both GIMP brush and Gerber files share the glob for .gbr, so we can't use filename-based

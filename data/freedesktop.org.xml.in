@@ -8857,6 +8857,10 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-hare">
     <comment>Hare source code</comment>
+    <magic priority="20">
+      <match type="string" value="export fn main() void = {" offset="0"/>
+      <match type="string" value="\nexport fn main() void = {" offset="0:512"/>
+    </magic>
     <glob pattern="*.ha"/>
   </mime-type>
   <mime-type type="text/x-scons">
