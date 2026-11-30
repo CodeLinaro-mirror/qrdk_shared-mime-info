@@ -871,6 +871,8 @@ test.ts video/mp2t x
 # Bastien's hard drive
 bbc.ram application/ram oxo
 bbc.ram application/vnd.rn-realmedia xox
+# Copied from https://samples.ffmpeg.org/vivo/coap.viv and truncated to 1 KiB
+coap.viv video/vnd.vivo
 # Converted from test.wav
 # http://www.datavoyage.com/mpgscript/mpeghdr.htm
 # lame --add-id3v2 test.wav test-id3.mp3
