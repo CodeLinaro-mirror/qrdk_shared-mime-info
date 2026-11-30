@@ -670,7 +670,7 @@ test.twig text/x-twig ox
 test.cr text/x-crystal ox
 test.jl text/julia ox
 test.rs text/rust
-test.gleam text/gleam ox
+test.gleam text/x-gleam ox
 # Copied from http://digital-preservation.github.io/csv-schema/csv-schema-1.0.html#basics
 test.csvs text/csv-schema ox
 # Copied from http://coffeescript.org/#overview
