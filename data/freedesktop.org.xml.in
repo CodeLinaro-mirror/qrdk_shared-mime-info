@@ -22,7 +22,7 @@
   <!-- a generic icon name as per the Icon Naming Specification, only required if computing
   it from the mime-type would not work, See "generic-icon" in the Shared Mime Specification -->
   <!ELEMENT generic-icon EMPTY>
-  <!ATTLIST generic-icon name (application-x-executable|audio-x-generic|emblem-mail|emblem-symbolic-link|folder|font-x-generic|image-x-generic|media-flash|media-floppy|media-optical|media-tape|package-x-generic|text-html|text-x-generic|text-x-generic-template|text-x-script|video-x-generic|x-office-address-book|x-office-calendar|x-office-document|x-office-presentation|x-office-spreadsheet) #REQUIRED>
+  <!ATTLIST generic-icon name (application-x-executable|audio-x-generic|drive-harddisk|emblem-mail|emblem-symbolic-link|folder|font-x-generic|image-x-generic|media-flash|media-floppy|media-optical|media-tape|package-x-generic|text-html|text-x-generic|text-x-generic-template|text-x-script|video-x-generic|x-office-address-book|x-office-calendar|x-office-document|x-office-presentation|x-office-spreadsheet) #REQUIRED>
 
   <!ELEMENT glob EMPTY>
   <!ATTLIST glob pattern CDATA #REQUIRED>
@@ -2504,11 +2504,13 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-apple-diskimage">
     <comment>Apple disk image</comment>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.dmg"/>
   </mime-type>
   <mime-type type="application/vnd.efi.img">
     <comment>Raw disk image</comment>
     <alias type="application/x-raw-disk-image"/>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.raw-disk-image"/>
     <glob pattern="*.img"/>
     <!-- The magic GPT partition table header is at sector 1, which might a different byte offsets, depending on the sector size. Let's cover the 4 most relevant sectors sizes -->
@@ -2530,6 +2532,7 @@ command to generate the output files.
   <mime-type type="application/x-raw-disk-image-xz-compressed">
     <comment>Raw disk image (XZ-compressed)</comment>
     <sub-class-of type="application/x-xz"/>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.raw-disk-image.xz"/>
     <glob pattern="*.img.xz"/>
   </mime-type>
@@ -2751,7 +2754,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-mame-chd">
     <comment>MAME compressed hard disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="drive-harddisk"/>
     <magic>
       <match type="string" value="MComprHD" offset="0"/>
     </magic>
@@ -3039,7 +3042,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-commodore-d90-disk">
     <comment>Commodore D9090/D9060 hard disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="drive-harddisk"/>
     <magic>
       <match type="string" offset="0" value="\x00\x01\x00\xff"/>
     </magic>
@@ -3169,6 +3172,7 @@ command to generate the output files.
   <!-- Spectrum hard disks -->
   <mime-type type="application/x-spectrum-hdf">
     <comment>ZX Spectrum HDF hard disk image</comment>
+    <generic-icon name="drive-harddisk"/>
     <magic>
       <match type="string" offset="0" value="RS-IDE\x1a"/>
     </magic>
@@ -6245,6 +6249,7 @@ command to generate the output files.
     <comment>WIM disk image</comment>
     <acronym>WIM</acronym>
     <expanded-acronym>Windows Imaging Format</expanded-acronym>
+    <generic-icon name="drive-harddisk"/>
     <magic>
       <match type="string" value="MSWIM\000\000\000" offset="0"/>
     </magic>
@@ -10586,6 +10591,7 @@ command to generate the output files.
   <mime-type type="application/vnd.squashfs">
     <comment>Squashfs filesystem image</comment>
     <sub-class-of type="application/vnd.efi.img"/>
+    <generic-icon name="drive-harddisk"/>
     <magic>
       <match type="string" value="hsqs" offset="0"/>
     </magic>
@@ -10724,6 +10730,7 @@ command to generate the output files.
     <comment>QEMU QED disk image</comment>
     <acronym>QED</acronym>
     <expanded-acronym>QEMU Enhanced Disk</expanded-acronym>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.qed"/>
     <magic>
       <match type="string" value="QED\0" offset="0"/>
@@ -10733,6 +10740,7 @@ command to generate the output files.
     <comment>QEMU QCOW disk image</comment>
     <acronym>QCOW</acronym>
     <expanded-acronym>QEMU Copy On Write</expanded-acronym>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.qcow2"/>
     <glob pattern="*.qcow"/>
     <magic>
@@ -10745,6 +10753,7 @@ command to generate the output files.
     <comment>VHD disk image</comment>
     <acronym>VHD</acronym>
     <expanded-acronym>Virtual Hard Disk</expanded-acronym>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.vhd"/>
     <glob pattern="*.vpc"/>
     <magic>
@@ -10756,6 +10765,7 @@ command to generate the output files.
     <comment>VHDX disk image</comment>
     <acronym>VHDX</acronym>
     <expanded-acronym>Virtual Hard Disk v2</expanded-acronym>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.vhdx"/>
     <magic>
       <match type="string" value="vhdxfile" offset="0"/>
@@ -10766,6 +10776,7 @@ command to generate the output files.
     <comment>VMDK disk image</comment>
     <acronym>VMDK</acronym>
     <expanded-acronym>Virtual Machine Disk</expanded-acronym>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.vmdk"/>
     <magic>
       <match type="string" value="KDMV\x01\x00\x00\x00" offset="0"/>
@@ -10777,6 +10788,7 @@ command to generate the output files.
     <comment>VDI disk image</comment>
     <acronym>VDI</acronym>
     <expanded-acronym>Virtual Disk Image</expanded-acronym>
+    <generic-icon name="drive-harddisk"/>
     <glob pattern="*.vdi"/>
     <magic>
       <match type="string" value="&lt;&lt;&lt; QEMU VM Virtual Disk Image >>>\n" offset="0"/>
