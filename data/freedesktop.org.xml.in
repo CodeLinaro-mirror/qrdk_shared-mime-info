@@ -2928,7 +2928,7 @@ command to generate the output files.
     <comment>HFE floppy disk image</comment>
     <acronym>HFE</acronym>
     <expanded-acronym>HxC Floppy Emulator</expanded-acronym>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <glob pattern="*.hfe"/>
     <magic>
       <match offset="0" type="string" value="HXCPICFE"/>
@@ -2939,7 +2939,7 @@ command to generate the output files.
     <comment>SAP Thomson floppy disk image</comment>
     <acronym>SAP</acronym>
     <expanded-acronym>Système d'Archivage Pukall</expanded-acronym>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <glob pattern="*.sap"/>
     <magic>
       <match offset="1" type="string" value="SYSTEME D'ARCHIVAGE PUKALL S.A.P. (c) Alexandre PUKALL Avril 1998"/>
@@ -2964,7 +2964,7 @@ command to generate the output files.
 
   <mime-type type="application/x-commodore-g64-disk">
     <comment>Commodore 1541 floppy disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <magic>
       <match type="string" offset="0" value="GCR-1541"/>
     </magic>
@@ -2972,7 +2972,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-commodore-g71-disk">
     <comment>Commodore 1571 floppy disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <magic>
       <match type="string" offset="0" value="GCR-1571"/>
     </magic>
@@ -2980,7 +2980,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-commodore-d64-disk">
     <comment>Commodore 1571 floppy disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <!-- Disabled, the magic would be too far into the file
     <magic>
       <match type="string" offset="91392" value="\x12\x01\x41\x00"/>
@@ -2990,7 +2990,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-commodore-x64-disk">
     <comment>Commodore C64 headered disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <magic>
       <match type="string" offset="0" value="\x43\x15\x41\x64"/>
     </magic>
@@ -2998,7 +2998,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-commodore-d71-disk">
     <comment>Commodore 1571 floppy disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <!-- Disabled, the magic would be too far into the file
     <magic>
       <match type="string" offset="91392" value="\x12\x01\x41\x80"/>
@@ -3008,7 +3008,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-commodore-d81-disk">
     <comment>Commodore 1581 floppy disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <!-- Disabled, the magic would be too far into the file
     <magic>
       <match type="string" offset="399360" value="\x28\x03\x44\x00"/>
@@ -3018,7 +3018,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-commodore-d80-disk">
     <comment>Commodore 8050 floppy disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <!-- Disabled, the magic would be too far into the file
     <magic>
       <match type="string" offset="282112" value="\x26\x00\x43\x00"/>
@@ -3028,7 +3028,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-commodore-d82-disk">
     <comment>Commodore 8250 floppy disk image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-floppy"/>
     <!-- Disabled, the magic would be too far into the file
     <magic>
       <match type="string" offset="282112" value="\x26\x00\x43\x00"/>
@@ -3130,6 +3130,7 @@ command to generate the output files.
   <!-- Spectrum floppy disks -->
   <mime-type type="application/x-spectrum-dsk">
     <comment>Amstrad CPC/ZX Spectrum DSK floppy disk image</comment>
+    <generic-icon name="media-floppy"/>
     <magic>
       <match type="string" offset="0" value="MV - CPCEMU Disk-File\x0d\x0aDisk-Info\x0d\x0a"/>
       <match type="string" offset="0" value="EXTENDED CPC DSK File\x0d\x0aDisk-Info\x0d\x0a"/>
@@ -3140,6 +3141,7 @@ command to generate the output files.
     <comment>ZX Spectrum/SAM Coupé MGT floppy disk image</comment>
     <acronym>MGT</acronym>
     <expanded-acronym>Miles Gordon Technology</expanded-acronym>
+    <generic-icon name="media-floppy"/>
     <magic>
       <!-- DISCiPLE -->
       <match type="string" offset="0" value="\04Sys 3a    "/>
@@ -3152,6 +3154,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-spectrum-d80">
     <comment>Didaktik D40/D80 floppy disk image</comment>
+    <generic-icon name="media-floppy"/>
     <magic>
       <match type="string" offset="204" value="SDOS"/>
     </magic>
@@ -10534,6 +10537,7 @@ command to generate the output files.
 
   <mime-type type="application/x-amiga-disk-format">
     <comment>Amiga disk image</comment>
+    <generic-icon name="media-floppy"/>
     <magic>
       <match type="string" value="DOS\x00" offset="0"/>
     </magic>
@@ -10687,6 +10691,7 @@ command to generate the output files.
     <comment>Nintendo FDS disk image</comment>
     <acronym>FDS</acronym>
     <expanded-acronym>Famicom Disk System</expanded-acronym>
+    <generic-icon name="media-floppy"/>
     <glob pattern="*.fds"/>
     <magic>
       <match type="string" value="*NINTENDO-HVC*" offset="1"/>
