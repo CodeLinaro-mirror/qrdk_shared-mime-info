@@ -531,6 +531,7 @@ schema.json application/schema+json x
 test.ipynb application/vnd.jupyter
 test-reordered.ipynb application/vnd.jupyter ox
 har_example.har application/har+json
+empty-map.cbor application/cbor
 test.cs text/x-csharp ox
 test.dot text/vnd.graphviz x
 test.vala text/x-vala ox

@@ -10547,6 +10547,9 @@ command to generate the output files.
     <acronym>CBOR</acronym>
     <expanded-acronym>Concise Binary Object Representation</expanded-acronym>
     <glob pattern="*.cbor"/>
+    <magic>
+      <match type="string" value="\xd9\xd9\xf7" offset="0"/>
+    </magic>
   </mime-type>
   <mime-type type="application/x-eris-link+cbor">
     <comment>ERIS Link</comment>
