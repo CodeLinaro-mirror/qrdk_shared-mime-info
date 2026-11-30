@@ -22,7 +22,7 @@
   <!-- a generic icon name as per the Icon Naming Specification, only required if computing
   it from the mime-type would not work, See "generic-icon" in the Shared Mime Specification -->
   <!ELEMENT generic-icon EMPTY>
-  <!ATTLIST generic-icon name (application-x-executable|audio-x-generic|emblem-mail|emblem-symbolic-link|folder|font-x-generic|image-x-generic|media-flash|media-floppy|media-optical|package-x-generic|text-html|text-x-generic|text-x-generic-template|text-x-script|video-x-generic|x-office-address-book|x-office-calendar|x-office-document|x-office-presentation|x-office-spreadsheet) #REQUIRED>
+  <!ATTLIST generic-icon name (application-x-executable|audio-x-generic|emblem-mail|emblem-symbolic-link|folder|font-x-generic|image-x-generic|media-flash|media-floppy|media-optical|media-tape|package-x-generic|text-html|text-x-generic|text-x-generic-template|text-x-script|video-x-generic|x-office-address-book|x-office-calendar|x-office-document|x-office-presentation|x-office-spreadsheet) #REQUIRED>
 
   <!ELEMENT glob EMPTY>
   <!ATTLIST glob pattern CDATA #REQUIRED>
@@ -2922,7 +2922,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-thomson-cassette">
     <comment>Thomson cassette</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-tape"/>
     <glob pattern="*.k7"/>
   </mime-type>
   <mime-type type="application/x-hfe-floppy-image">
@@ -2950,7 +2950,7 @@ command to generate the output files.
 
   <mime-type type="application/x-commodore-tape">
     <comment>Commodore tape image</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-tape"/>
     <magic>
       <match type="string" offset="0" value="C64-TAPE-RAW"/><!-- for .tap -->
       <match type="string" offset="0" value="C64"><!-- for .t64 -->
@@ -3102,6 +3102,7 @@ command to generate the output files.
   <!-- Spectrum tapes -->
   <mime-type type="application/x-spectrum-tzx">
     <comment>ZX Spectrum TZX tape image</comment>
+    <generic-icon name="media-tape"/>
     <magic>
       <match type="string" offset="0" value="ZXTape!\x1a"/>
     </magic>
@@ -3109,6 +3110,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-spectrum-tap">
     <comment>ZX Spectrum TAP tape image</comment>
+    <generic-icon name="media-tape"/>
     <magic>
       <match type="string" offset="0" value="\x13\x00\x00\x00"/><!-- program -->
       <match type="string" offset="0" value="\x13\x00\x00\x01"/><!-- number array -->
@@ -3119,6 +3121,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-spectrum-pzx">
     <comment>ZX Spectrum PZX tape archival image</comment>
+    <generic-icon name="media-tape"/>
     <magic>
       <match type="string" offset="0" value="PZXT"/>
     </magic>
@@ -3126,6 +3129,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-spectrum-mdr">
     <comment>Sinclair Microdrive tape cartridge image</comment>
+    <generic-icon name="media-tape"/>
     <glob pattern="*.mdr"/>
   </mime-type>
   <!-- Spectrum floppy disks -->
