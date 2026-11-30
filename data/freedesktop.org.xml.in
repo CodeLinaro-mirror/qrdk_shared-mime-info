@@ -22,7 +22,7 @@
   <!-- a generic icon name as per the Icon Naming Specification, only required if computing
   it from the mime-type would not work, See "generic-icon" in the Shared Mime Specification -->
   <!ELEMENT generic-icon EMPTY>
-  <!ATTLIST generic-icon name (application-x-executable|audio-x-generic|emblem-mail|emblem-symbolic-link|folder|font-x-generic|image-x-generic|media-floppy|media-optical|package-x-generic|text-html|text-x-generic|text-x-generic-template|text-x-script|video-x-generic|x-office-address-book|x-office-calendar|x-office-document|x-office-presentation|x-office-spreadsheet) #REQUIRED>
+  <!ATTLIST generic-icon name (application-x-executable|audio-x-generic|emblem-mail|emblem-symbolic-link|folder|font-x-generic|image-x-generic|media-flash|media-floppy|media-optical|package-x-generic|text-html|text-x-generic|text-x-generic-template|text-x-script|video-x-generic|x-office-address-book|x-office-calendar|x-office-document|x-office-presentation|x-office-spreadsheet) #REQUIRED>
 
   <!ELEMENT glob EMPTY>
   <!ATTLIST glob pattern CDATA #REQUIRED>
@@ -81,17 +81,17 @@ command to generate the output files.
 <mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
   <mime-type type="application/x-atari-2600-rom">
     <comment>Atari 2600 ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.a26"/>
   </mime-type>
   <mime-type type="application/x-atari-5200-rom">
     <comment>Atari 5200 ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.a52"/>
   </mime-type>
   <mime-type type="application/x-atari-7800-rom">
     <comment>Atari 7800 ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.a78"/>
     <magic>
       <match type="string" value="ATARI7800" offset="1"/>
@@ -99,7 +99,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-atari-lynx-rom">
     <comment>Atari Lynx ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.lnx"/>
     <magic>
       <match type="string" value="LYNX" offset="0"/>
@@ -2789,7 +2789,7 @@ command to generate the output files.
     <!-- Translate this to Kids Computer Pico if the console was known as such in your locale
          Should be Sega Pico in all but Japan: https://en.wikipedia.org/wiki/Sega_Pico -->
     <comment>Sega Pico ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic priority="60">
       <match type="string" offset="256" value="SEGA PICO"/>
       <match type="string" offset="256" value="SEGATOYS PICO"/>
@@ -2822,7 +2822,7 @@ command to generate the output files.
     <comment>Nintendo DS ROM</comment>
     <acronym>DS</acronym>
     <expanded-acronym>Dual Screen/Developers' System</expanded-acronym>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic>
       <match offset="192" type="string" value="\x24\xFF\xAE\x51\x69\x9A\xA2\x21"/>
     </magic>
@@ -2831,7 +2831,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-nintendo-3ds-rom">
     <comment>Nintendo 3DS ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.3ds"/>
     <glob pattern="*.cci"/>
     <magic>
@@ -2849,6 +2849,7 @@ command to generate the output files.
   <mime-type type="application/x-nintendo-switch-xci">
     <comment>Nintendo Switch encrypted ROM</comment>
     <alias type="application/x-nx-xci"/>
+    <generic-icon name="media-flash"/>
     <magic>
       <match offset="256" type="string" value="HEAD">
         <match offset="269" type="byte" value="0xFA"/>
@@ -2863,7 +2864,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-pc-engine-rom">
     <comment>PC Engine ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.pce"/>
   </mime-type>
   <mime-type type="application/x-wii-rom">
@@ -2916,7 +2917,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-thomson-cartridge-memo7">
     <comment>Thomson Mémo7 cartridge</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.m7"/>
   </mime-type>
   <mime-type type="application/x-thomson-cassette">
@@ -3047,7 +3048,7 @@ command to generate the output files.
 
   <mime-type type="application/x-commodore-crt">
     <comment>Commodore cartridge</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic>
       <match type="string" offset="0" value="C64 CARTRIDGE   "/>
       <match type="string" offset="0" value="C128 CARTRIDGE  "/>
@@ -3194,6 +3195,7 @@ command to generate the output files.
     <acronym>TIC</acronym>
     <expanded-acronym>TIny Computer</expanded-acronym>
     <sub-class-of type="application/x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.tic"/>
   </mime-type>
 
@@ -3211,6 +3213,7 @@ command to generate the output files.
   <mime-type type="application/x-pico8-rom">
     <comment>PICO-8 binary code</comment>
     <sub-class-of type="application/x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic>
       <!-- code-only "tiny" format -->
       <match type="string" offset="0" value=":c:\x00"/>
@@ -3632,7 +3635,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-gameboy-rom">
     <comment>Game Boy ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic>
       <match type="string" value="\xce\xed\x66\x66\xcc\x0d\x00\x0b\x03\x73\x00\x83\x00\x0c\x00\x0d\x00\x08\x11\x1f\x88\x89\x00\x0e" offset="260">
         <match type="byte" value="0x0" mask="0x80" offset="323"/>
@@ -3643,7 +3646,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-gameboy-color-rom">
     <comment>Game Boy Color ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic>
       <match type="string" value="\xce\xed\x66\x66\xcc\x0d\x00\x0b\x03\x73\x00\x83\x00\x0c\x00\x0d\x00\x08" offset="260">
         <match type="byte" value="0x80" mask="0x80" offset="323"/>
@@ -3654,7 +3657,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-gba-rom">
     <comment>Game Boy Advance ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic>
       <match offset="4" type="string" value="\x24\xFF\xAE\x51\x69\x9A\xA2\x21"/>
     </magic>
@@ -3663,7 +3666,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-virtual-boy-rom">
     <comment>Virtual Boy ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.vb"/>
   </mime-type>
   <mime-type type="application/x-gdbm">
@@ -3684,7 +3687,7 @@ command to generate the output files.
     <comment>Genesis ROM (SMD dump)</comment>
     <acronym>SMD</acronym>
     <expanded-acronym>Super Magic Drive</expanded-acronym>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic>
       <match type="byte" value="3" offset="1">
         <match type="string" value="\xAA\xBB\x06" offset="8"/>
@@ -3698,7 +3701,7 @@ command to generate the output files.
          Mexico and Canada:
          https://en.wikipedia.org/wiki/Sega_Genesis#History -->
     <comment>Genesis ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic priority="50">
       <!-- Intentionally using just the most generic form of the TMSS bytes.
            This type is a fallback for anything that looks like a Sega 16-bit
@@ -3719,7 +3722,7 @@ command to generate the output files.
          Should be "Super 32X" in Japan, "Mega Drive 32X" in PAL regions,
          and "Mega 32X" in Brazil: https://en.wikipedia.org/wiki/32X -->
     <comment>Genesis 32X ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <magic priority="60">
       <match type="string" offset="256" value="SEGA 32X"/>
       <match type="string" offset="256" value="SEGA SUPER 32X"/>
@@ -4947,7 +4950,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-msx-rom">
     <comment>MSX ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.msx"/>
   </mime-type>
   <mime-type type="application/x-m4">
@@ -4958,7 +4961,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-n64-rom">
     <comment>Nintendo64 ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.n64"/>
     <glob pattern="*.z64"/>
     <glob pattern="*.v64"/>
@@ -4981,7 +4984,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-neo-geo-pocket-rom">
     <comment>Neo-Geo Pocket ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.ngp"/>
     <magic>
       <match offset="35" type="byte" value="0x0">
@@ -4992,7 +4995,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-neo-geo-pocket-color-rom">
     <comment>Neo-Geo Pocket Color ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.ngc"/>
     <magic>
       <match offset="35" type="byte" value="0x10">
@@ -5004,7 +5007,7 @@ command to generate the output files.
   <mime-type type="application/x-nes-rom">
     <!-- Translate this to Famicom if the console was known as such in your locale -->
     <comment>NES ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.nes"/>
     <glob pattern="*.nez"/>
     <glob pattern="*.unf"/>
@@ -5761,13 +5764,13 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-sg1000-rom">
     <comment>SG-1000 ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.sg"/>
   </mime-type>
   <mime-type type="application/x-sms-rom">
     <!-- Translate this to "Master System/Mark III" if the console was known as such in your locale (probably only in Japan) -->
     <comment>Master System ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <!-- Disabled, the magic would be too far into the file
     <magic>
       <match type="string" value="TMR SEGA" offset="32752">
@@ -5779,7 +5782,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-gamegear-rom">
     <comment>Game Gear ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <!-- Disabled, the magic would be too far into the file
     <magic>
       <match type="string" value="TMR SEGA" offset="32752">
@@ -5793,7 +5796,7 @@ command to generate the output files.
   <mime-type type="application/vnd.nintendo.snes.rom">
     <!-- Translate this as Super Famicom (in Far East Asia) or Super Nintendo (in Europe) if the console was known as such in your locale -->
     <comment>Super NES ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <alias type="application/x-snes-rom"/>
     <glob pattern="*.sfc"/>
     <glob pattern="*.smc"/>
@@ -6171,12 +6174,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-wonderswan-rom">
     <comment>Bandai WonderSwan ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.ws"/>
   </mime-type>
   <mime-type type="application/x-wonderswan-color-rom">
     <comment>Bandai WonderSwan Color ROM</comment>
-    <generic-icon name="application-x-executable"/>
+    <generic-icon name="media-flash"/>
     <glob pattern="*.wsc"/>
   </mime-type>
   <mime-type type="application/x-x509-ca-cert">
