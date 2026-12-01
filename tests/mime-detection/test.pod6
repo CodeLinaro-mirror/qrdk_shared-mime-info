@@ -1,0 +1,5 @@
+=begin pod
+
+=head1 Example Raku documentation
+
+=end pod

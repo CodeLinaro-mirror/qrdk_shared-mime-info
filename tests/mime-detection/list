@@ -378,6 +378,8 @@ test.numbers application/vnd.apple.numbers ox
 # Created with Pages 5.5
 test.pages application/vnd.apple.pages
 test.pmd application/x-pagemaker oxo
+# The same PageMaker document with the extension shared by Raku modules.
+pagemaker.pm6 application/x-pagemaker xx
 sample.vsdx application/vnd.ms-visio.drawing.main+xml oxo
 # Created with Drawoble 0.5.0
 test.drawo application/vnd.drawoble.drawing+zip
@@ -662,6 +664,12 @@ example_mime.sage text/x-sagemath oxo
 test.pl application/x-perl
 test.pm application/x-perl
 test.t application/x-perl
+test.pl6 text/x-perl6 ox
+test.rakumod text/x-perl6 ox
+test.pm6 text/x-perl6 ox
+test.pod6 text/x-perl6 ox
+raku-script text/x-perl6 x
+perl6-script text/x-perl6 x
 # Not perl https://gitlab.freedesktop.org/xdg/shared-mime-info/-/issues/155
 shell-calls-awk text/x-shellscript x
 test.n3 text/n3 ox

@@ -5156,6 +5156,27 @@ command to generate the output files.
     <glob pattern="*.pod"/><!-- documentation -->
     <glob pattern="*.t" weight="10"/><!-- CPAN-style Perl test script -->
   </mime-type>
+  <mime-type type="text/x-perl6">
+    <comment>Raku source code</comment>
+    <generic-icon name="text-x-script"/>
+    <alias type="application/x-perl6"/>
+    <magic priority="60">
+      <match type="string" value="#!" offset="0">
+        <match type="string" value="/bin/raku" offset="2:16"/>
+        <match type="string" value="/bin/env raku" offset="2:16"/>
+        <match type="string" value="/bin/perl6" offset="2:16"/>
+        <match type="string" value="/bin/env perl6" offset="2:16"/>
+      </match>
+    </magic>
+    <glob pattern="*.raku"/>
+    <glob pattern="*.rakumod"/>
+    <glob pattern="*.rakutest"/>
+    <glob pattern="*.rakudoc"/>
+    <glob pattern="*.p6"/>
+    <glob pattern="*.pl6"/>
+    <glob pattern="*.pm6"/>
+    <glob pattern="*.pod6"/>
+  </mime-type>
   <mime-type type="application/x-php">
     <comment>PHP script</comment>
     <sub-class-of type="text/plain"/>
