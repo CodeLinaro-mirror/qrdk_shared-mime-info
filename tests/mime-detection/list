@@ -1329,6 +1329,8 @@ test.gcode text/x.gcode ox
 # Converted from binary.stl with Blender
 test.obj model/obj x
 test.mtl model/mtl
+# Created with Blender 2.49b
+blender249.lwo image/x-lwo
 # from https://www.printables.com/model/1283304-mac-classic-bezel/files
 bezel-v3-short-edge.amf application/x-amf oxo
 bezel-v3-short-edge-uncompressed.amf application/x-amf oxo

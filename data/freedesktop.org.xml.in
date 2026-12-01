@@ -7364,6 +7364,14 @@ command to generate the output files.
   </mime-type>
   <mime-type type="image/x-lwo">
     <comment>LightWave object</comment>
+    <sub-class-of type="application/x-iff"/>
+    <magic>
+      <match value="FORM" type="string" offset="0">
+        <match value="LWOB" type="string" offset="8"/><!-- Version 1 -->
+        <match value="LWO2" type="string" offset="8"/><!-- Version 2 -->
+        <match value="LWLO" type="string" offset="8"/><!-- layered object -->
+      </match>
+    </magic>
     <glob pattern="*.lwo"/>
     <glob pattern="*.lwob"/>
   </mime-type>
