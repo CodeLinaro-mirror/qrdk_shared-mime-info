@@ -9019,8 +9019,10 @@ command to generate the output files.
   <mime-type type="text/x-matlab">
     <comment>MATLAB file</comment>
     <magic priority="10">
-      <match type="string" value="%" offset="0"/>
-      <match type="string" value="function" offset="0"/>
+      <match type="string" value="function " offset="0"/>
+      <match type="string" value="%" offset="0">
+        <match type="string" value="\nfunction " offset="0:1024"/>
+      </match>
     </magic>
     <glob pattern="*.m"/>
     <alias type="text/x-octave"/>
@@ -9331,11 +9333,11 @@ command to generate the output files.
     <glob pattern="*.dtx"/>
     <glob pattern="*.ins"/>
     <glob pattern="*.latex"/>
-    <magic priority="10">
-      <match type="string" value="%" offset="0"/>
-    </magic>
     <magic>
-      <match type="string" value="documentclass" offset="1"/>
+      <match type="string" value="\x5cdocumentclass" offset="0"/>
+      <match type="string" value="%" offset="0">
+        <match type="string" value="\n\x5cdocumentclass" offset="0:1024"/>
+      </match>
     </magic>
   </mime-type>
   <mime-type type="application/texinfo">

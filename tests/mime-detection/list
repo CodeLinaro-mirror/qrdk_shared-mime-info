@@ -476,6 +476,8 @@ pacman.log text/x-log ox
 pacman.log.1 text/x-log ox
 test.tex text/x-tex
 test2.tex text/x-tex
+comment-first.tex text/x-tex
+percent-comment text/plain x
 # Generate from test2.tex with texi2dvi from Texinfo 6.5
 test2.dvi application/x-dvi
 # Copied from http://www.computerperformance.co.uk/vista/vista_reg_examples.htm
