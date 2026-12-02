@@ -8330,6 +8330,12 @@ command to generate the output files.
     <glob pattern="*.cc"/>
     <glob pattern="*.C" case-sensitive="true"/>
     <glob pattern="*.c++"/>
+    <glob pattern="*.cppm"/>
+    <glob pattern="*.ccm"/>
+    <glob pattern="*.cxxm"/>
+    <glob pattern="*.c++m"/>
+    <glob pattern="*.ixx"/>
+    <glob pattern="*.mxx"/>
   </mime-type>
   <mime-type type="text/x-changelog">
     <comment>ChangeLog document</comment>

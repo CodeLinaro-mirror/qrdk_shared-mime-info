@@ -1352,6 +1352,12 @@ SConscript.buildinfo text/x-scons oxo
 
 # Source code
 cplusplusfile.C text/x-c++src oxo
+hello-module.cppm text/x-c++src ox
+hello-module.ccm text/x-c++src ox
+hello-module.cxxm text/x-c++src ox
+hello-module.c++m text/x-c++src ox
+hello-module.ixx text/x-c++src ox
+hello-module.mxx text/x-c++src ox
 cfile.c text/x-csrc oxo
 test-gettext.c text/x-csrc ox
 helloworld.c text/x-csrc ox
