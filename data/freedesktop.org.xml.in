@@ -9744,6 +9744,32 @@ command to generate the output files.
       </match>
     </magic>
   </mime-type>
+  <mime-type type="application/x-gdal-vrt+xml">
+    <comment>GDAL virtual raster</comment>
+    <sub-class-of type="application/xml"/>
+    <glob pattern="*.vrt"/>
+    <root-XML namespaceURI="" localName="VRTDataset"/>
+    <magic>
+      <match type="string" value="&lt;VRTDataset " offset="0:256"/>
+      <match type="string" value="&lt;VRTDataset&gt;" offset="0:256"/>
+      <match type="string" value="&lt;VRTDataset\n" offset="0:256"/>
+      <match type="string" value="&lt;VRTDataset\r" offset="0:256"/>
+      <match type="string" value="&lt;VRTDataset\t" offset="0:256"/>
+    </magic>
+  </mime-type>
+  <mime-type type="application/x-ogr-vrt+xml">
+    <comment>OGR virtual vector dataset</comment>
+    <sub-class-of type="application/xml"/>
+    <glob pattern="*.vrt"/>
+    <root-XML namespaceURI="" localName="OGRVRTDataSource"/>
+    <magic>
+      <match type="string" value="&lt;OGRVRTDataSource " offset="0:256"/>
+      <match type="string" value="&lt;OGRVRTDataSource&gt;" offset="0:256"/>
+      <match type="string" value="&lt;OGRVRTDataSource\n" offset="0:256"/>
+      <match type="string" value="&lt;OGRVRTDataSource\r" offset="0:256"/>
+      <match type="string" value="&lt;OGRVRTDataSource\t" offset="0:256"/>
+    </magic>
+  </mime-type>
   <mime-type type="application/vnd.google-earth.kml+xml">
     <comment>KML geographic data</comment>
     <acronym>KML</acronym>

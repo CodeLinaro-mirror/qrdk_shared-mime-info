@@ -1164,6 +1164,13 @@ flatgeobuf-no-extension application/vnd.fgb x
 flatgeobuf-invalid-header application/octet-stream
 flatgeobuf-wrong-offset application/octet-stream
 flatgeobuf-wrong-version application/octet-stream
+# Hand-written GDAL raster and OGR vector VRT examples
+gdal-raster.vrt application/x-gdal-vrt+xml
+ogr-vector.vrt application/x-ogr-vrt+xml x
+gdal-raster-no-extension application/x-gdal-vrt+xml x
+ogr-vector-no-extension application/x-ogr-vrt+xml x
+gdal-multiline.vrt application/x-gdal-vrt+xml
+vrt-not-dataset.xml application/xml
 # Copied from https://en.wikipedia.org/wiki/GPS_Exchange_Format
 test.gpx application/gpx+xml ox
 # Copied from http://wiki.openstreetmap.org/wiki/GPX

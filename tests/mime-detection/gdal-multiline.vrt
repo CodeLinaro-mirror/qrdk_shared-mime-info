@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VRTDataset
+  rasterXSize="1" rasterYSize="1">
+  <VRTRasterBand dataType="Byte" band="1"/>
+</VRTDataset>
