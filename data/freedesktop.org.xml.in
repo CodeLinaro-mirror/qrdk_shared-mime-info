@@ -6435,12 +6435,13 @@ command to generate the output files.
       </match>
     </magic>
   </mime-type>
-  <mime-type type="audio/x-ms-asx">
+  <mime-type type="application/x-ms-asx">
     <comment>Microsoft ASX playlist</comment>
+    <alias type="audio/x-ms-asx"/>
     <alias type="video/x-ms-wvx"/>
     <alias type="video/x-ms-wax"/>
     <alias type="video/x-ms-wmx"/>
-    <alias type="application/x-ms-asx"/>
+    <generic-icon name="audio-x-generic"/>
     <glob pattern="*.asx"/>
     <glob pattern="*.wax"/>
     <glob pattern="*.wvx"/>

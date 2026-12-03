@@ -392,7 +392,7 @@ hancom.hwpx application/x-hwpx
 # Playlist, subtitle and audio formats
 stream.nsc application/x-netshow-channel
 stream.sdp application/sdp
-playlist.asx audio/x-ms-asx
+playlist.asx application/x-ms-asx
 feed.rss application/rss+xml
 feed2 application/rss+xml x
 # RSS tag is too far in the file
