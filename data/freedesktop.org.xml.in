@@ -6439,12 +6439,10 @@ command to generate the output files.
     <comment>Microsoft ASX playlist</comment>
     <alias type="audio/x-ms-asx"/>
     <alias type="video/x-ms-asx"/>
-    <alias type="video/x-ms-wvx"/>
     <alias type="video/x-ms-wmx"/>
     <sub-class-of type="application/xml"/>
     <generic-icon name="audio-x-generic"/>
     <glob pattern="*.asx"/>
-    <glob pattern="*.wvx"/>
     <glob pattern="*.wmx"/>
     <magic priority="51">
       <match type="string" value="&lt;ASX" offset="0:64"/>
@@ -6457,6 +6455,12 @@ command to generate the output files.
     <sub-class-of type="application/x-ms-asx"/>
     <glob pattern="*.wax"/>
     <alias type="video/x-ms-wax"/>
+  </mime-type>
+  <mime-type type="video/x-ms-wvx">
+    <comment>Microsoft WVX playlist</comment>
+    <sub-class-of type="application/x-ms-asx"/>
+    <glob pattern="*.wvx"/>
+    <alias type="audio/x-ms-wvx"/>
   </mime-type>
   <mime-type type="audio/x-psf">
     <comment>PSF audio</comment>

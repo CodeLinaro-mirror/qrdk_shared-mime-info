@@ -394,6 +394,7 @@ stream.nsc application/x-netshow-channel
 stream.sdp application/sdp
 playlist.asx application/x-ms-asx
 playlist.wax audio/x-ms-wax ox
+playlist.wvx video/x-ms-wvx ox
 feed.rss application/rss+xml
 feed2 application/rss+xml x
 # RSS tag is too far in the file
