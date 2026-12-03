@@ -6441,13 +6441,13 @@ command to generate the output files.
     <alias type="video/x-ms-wvx"/>
     <alias type="video/x-ms-wax"/>
     <alias type="video/x-ms-wmx"/>
+    <sub-class-of type="application/xml"/>
     <generic-icon name="audio-x-generic"/>
     <glob pattern="*.asx"/>
     <glob pattern="*.wax"/>
     <glob pattern="*.wvx"/>
     <glob pattern="*.wmx"/>
     <magic priority="51">
-      <match type="string" value="ASF " offset="0"/>
       <match type="string" value="&lt;ASX" offset="0:64"/>
       <match type="string" value="&lt;asx" offset="0:64"/>
       <match type="string" value="&lt;Asx" offset="0:64"/>
