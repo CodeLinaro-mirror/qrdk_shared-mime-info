@@ -6440,12 +6440,10 @@ command to generate the output files.
     <alias type="audio/x-ms-asx"/>
     <alias type="video/x-ms-asx"/>
     <alias type="video/x-ms-wvx"/>
-    <alias type="video/x-ms-wax"/>
     <alias type="video/x-ms-wmx"/>
     <sub-class-of type="application/xml"/>
     <generic-icon name="audio-x-generic"/>
     <glob pattern="*.asx"/>
-    <glob pattern="*.wax"/>
     <glob pattern="*.wvx"/>
     <glob pattern="*.wmx"/>
     <magic priority="51">
@@ -6453,6 +6451,12 @@ command to generate the output files.
       <match type="string" value="&lt;asx" offset="0:64"/>
       <match type="string" value="&lt;Asx" offset="0:64"/>
     </magic>
+  </mime-type>
+  <mime-type type="audio/x-ms-wax">
+    <comment>Microsoft WAX playlist</comment>
+    <sub-class-of type="application/x-ms-asx"/>
+    <glob pattern="*.wax"/>
+    <alias type="video/x-ms-wax"/>
   </mime-type>
   <mime-type type="audio/x-psf">
     <comment>PSF audio</comment>
