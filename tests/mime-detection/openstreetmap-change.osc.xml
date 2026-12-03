@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic changes with an explicit compound XML suffix. -->
+<osmChange version="0.6"><create><node id="-1" lat="2" lon="1"/></create></osmChange>

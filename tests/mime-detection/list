@@ -1191,6 +1191,16 @@ openstreetmap-comment.osm application/vnd.openstreetmap.data+xml
 openstreetmap-bare application/vnd.openstreetmap.data+xml x
 openstreetmap-not-osm.xml application/xml
 openstreetmap-tag-in-comment.xml application/xml ox
+# Synthetic OsmChange operations, distinct from snapshot/history data.
+# The x- MIME name is proposed, not IANA-registered.
+openstreetmap-change.osc application/x-openstreetmap-change+xml
+# Compound suffix used by mapbox/osm-mend; this fixture remains synthetic.
+openstreetmap-change.osc.xml application/x-openstreetmap-change+xml
+openstreetmap-change-no-extension application/x-openstreetmap-change+xml x
+openstreetmap-change-comment.osc application/x-openstreetmap-change+xml
+openstreetmap-change-bare application/x-openstreetmap-change+xml x
+openstreetmap-change-multiline.osc application/x-openstreetmap-change+xml
+openstreetmap-not-change.xml application/xml
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=15260
 test.gnd application/gnunet-directory
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=27441

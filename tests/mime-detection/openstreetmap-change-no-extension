@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="shared-mime-info">
+  <create><node id="-1" lat="2" lon="1"/></create>
+  <modify><node id="1" version="2" lat="3" lon="1"/></modify>
+  <delete><node id="2" version="1"/></delete>
+</osmChange>

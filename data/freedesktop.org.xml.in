@@ -1126,6 +1126,20 @@ command to generate the output files.
       <match type="string" value="&lt;osm\t" offset="0:256"/>
     </magic>
   </mime-type>
+  <mime-type type="application/x-openstreetmap-change+xml">
+    <comment>OpenStreetMap change data</comment>
+    <sub-class-of type="application/xml"/>
+    <glob pattern="*.osc"/>
+    <glob pattern="*.osc.xml"/>
+    <root-XML namespaceURI="" localName="osmChange"/>
+    <magic>
+      <match type="string" value="&lt;osmChange " offset="0:256"/>
+      <match type="string" value="&lt;osmChange&gt;" offset="0:256"/>
+      <match type="string" value="&lt;osmChange\n" offset="0:256"/>
+      <match type="string" value="&lt;osmChange\r" offset="0:256"/>
+      <match type="string" value="&lt;osmChange\t" offset="0:256"/>
+    </magic>
+  </mime-type>
   <mime-type type="application/gnunet-directory">
     <comment>GNUnet search file</comment>
     <magic>
