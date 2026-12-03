@@ -6438,6 +6438,7 @@ command to generate the output files.
   <mime-type type="application/x-ms-asx">
     <comment>Microsoft ASX playlist</comment>
     <alias type="audio/x-ms-asx"/>
+    <alias type="video/x-ms-asx"/>
     <alias type="video/x-ms-wvx"/>
     <alias type="video/x-ms-wax"/>
     <alias type="video/x-ms-wmx"/>
