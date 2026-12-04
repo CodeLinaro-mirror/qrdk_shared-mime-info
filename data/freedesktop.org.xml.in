@@ -740,6 +740,10 @@ command to generate the output files.
     </magic>
     <glob pattern="*.yaml"/>
     <glob pattern="*.yml"/>
+    <glob pattern=".clangd" case-sensitive="true"/>
+    <glob pattern=".clang-format" case-sensitive="true"/>
+    <glob pattern="_clang-format" case-sensitive="true"/>
+    <glob pattern=".clang-tidy" case-sensitive="true"/>
     <alias type="application/x-yaml"/>
     <alias type="text/yaml"/>
     <alias type="text/x-yaml"/>

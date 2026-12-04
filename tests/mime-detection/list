@@ -597,6 +597,10 @@ html5.css text/css ox
 test.manifest text/cache-manifest
 registered-app.webmanifest application/manifest+json ox
 test.yaml application/yaml
+.clangd application/yaml ox
+.clang-format application/yaml ox
+_clang-format application/yaml ox
+.clang-tidy application/yaml ox
 # Copied from https://toml.io/en/
 test.toml application/toml ox
 # hand-made
