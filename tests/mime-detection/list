@@ -693,6 +693,10 @@ test_vs_workspace.dsw text/x-ms-visualstudio.workspace
 test.ttx application/x-font-ttx
 gtk-builder.ui application/x-gtk-builder x
 project.glade application/x-glade
+javafx-layout.fxml text/x-fxml+xml
+javafx-layout-no-extension text/x-fxml+xml x
+javafx-layout-without-namespace.fxml text/x-fxml+xml ox
+fxml-namespace-lookalike.xml application/xml
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=14085
 ISOcyr1.ent application/xml-external-parsed-entity ox
 # Copied from http://www.metalinker.org/samples/abiword-setup-2.4.6.exe.metalink

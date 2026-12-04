@@ -3100,6 +3100,17 @@ command to generate the output files.
     </magic>
     <glob pattern="*.ui"/>
   </mime-type>
+  <mime-type type="text/x-fxml+xml">
+    <comment>JavaFX interface document</comment>
+    <sub-class-of type="application/xml"/>
+    <glob pattern="*.fxml"/>
+    <magic>
+      <match type="string" value="xmlns:fx=&quot;http://javafx.com/fxml&quot;" offset="0:3072"/>
+      <match type="string" value="xmlns:fx=&quot;http://javafx.com/fxml/1&quot;" offset="0:3072"/>
+      <match type="string" value="xmlns:fx='http://javafx.com/fxml'" offset="0:3072"/>
+      <match type="string" value="xmlns:fx='http://javafx.com/fxml/1'" offset="0:3072"/>
+    </magic>
+  </mime-type>
   <mime-type type="text/x-kaitai-struct">
     <comment>Kaitai Struct definition file</comment>
     <sub-class-of type="application/yaml"/>

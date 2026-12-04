@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- This file describes a simple layout. The imports list the JavaFX classes
+     used by the document. A layout editor can also write the JavaFX API version
+     in the default namespace. The separate fx namespace supplies FXML-specific
+     attributes such as fx:id. -->
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+
+<VBox spacing="8" xmlns="http://javafx.com/javafx/23"
+      xmlns:fx='http://javafx.com/fxml/1'>
+    <Rectangle fx:id="sample" width="32" height="16"/>
+</VBox>
