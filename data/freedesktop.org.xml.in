@@ -7253,6 +7253,18 @@ command to generate the output files.
     <glob pattern="*.png" weight="40"/>
     <alias type="image/vnd.mozilla.apng"/>
   </mime-type>
+  <mime-type type="image/pwg-raster">
+    <comment>PWG raster image</comment>
+    <acronym>PWG</acronym>
+    <expanded-acronym>Printer Working Group</expanded-acronym>
+    <generic-icon name="image-x-generic"/>
+    <magic>
+      <match type="string" value="RaS2" offset="0">
+          <match type="string" value="PwgRaster\0" offset="4"/>
+      </match>
+    </magic>
+    <glob pattern="*.pwg"/>
+  </mime-type>
   <mime-type type="image/rle">
     <comment>RLE bitmap image</comment>
     <acronym>RLE</acronym>

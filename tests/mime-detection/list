@@ -61,6 +61,8 @@ test.pgm image/x-portable-graymap
 test.pix image/x-pix xxx
 test.png image/png
 test.ppm image/x-portable-pixmap
+# Created with ghostscript v10.08.0
+test.pwg image/pwg-raster
 # Created with `magick -size 1x1 xc:white pixel.jng`
 pixel.jng image/x-jng
 # Created with `magick -size 1x1 xc:white pixel.pcd` and truncated to 4 KiB
