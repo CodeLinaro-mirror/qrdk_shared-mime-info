@@ -9567,9 +9567,6 @@ command to generate the output files.
     <glob pattern="*.viv"/>
     <glob pattern="*.vivo"/>
   </mime-type>
-  <mime-type type="video/wavelet">
-    <comment>Wavelet video</comment>
-  </mime-type>
   <mime-type type="video/x-anim">
     <comment>ANIM animation</comment>
     <glob pattern="*.anim[1-9j]"/>
