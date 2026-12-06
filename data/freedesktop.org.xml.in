@@ -9435,9 +9435,6 @@ command to generate the output files.
     </magic>
     <glob pattern="*.dv"/>
   </mime-type>
-  <mime-type type="video/isivideo">
-    <comment>ISI video</comment>
-  </mime-type>
   <mime-type type="video/mp2t">
     <comment>MPEG-2 transport stream</comment>
     <acronym>MPEG-2 TS</acronym>
