@@ -568,6 +568,8 @@ outlook-item.msg application/vnd.ms-outlook
 outlook-item.oft application/vnd.ms-outlook
 outlook-item-no-extension application/vnd.ms-outlook x
 outlook-unrelated-ole application/x-ole-storage x
+# Synthetic OLE: the Outlook stream name appears in stream data, not in the directory.
+outlook-ole-stream-text application/x-ole-storage x
 # Copied from http://www.cyanwerks.com/file-format-url.html
 test.url application/x-mswinurl
 # Copied from http://www.digitalmars.com/d/
