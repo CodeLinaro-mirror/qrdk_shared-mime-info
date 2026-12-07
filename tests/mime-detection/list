@@ -472,6 +472,8 @@ index.cmml text/cmml
 # text
 text-iso8859-15.txt text/plain
 text-utf8.txt text/plain
+pacman.log text/x-log ox
+pacman.log.1 text/x-log ox
 test.tex text/x-tex
 test2.tex text/x-tex
 # Generate from test2.tex with texi2dvi from Texinfo 6.5
