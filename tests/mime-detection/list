@@ -998,7 +998,7 @@ iso-file.iso application/vnd.efi.iso oxo
 bug106330.iso application/vnd.efi.iso oxo
 # N+ for PSP truncated to 1Ko
 n-plus.cso application/x-compressed-iso
-# GPT fixture generation: see ../fixture-generation/raw-disk-images.md
+# GPT and MBR fixture generation: see ../fixture-generation/raw-disk-images.md
 disk.img application/vnd.efi.img
 # Same compressed GPT bytes; .img.xz identifies a disk image, but .raw.xz is ambiguous.
 disk.img.xz application/x-raw-disk-image-xz-compressed oxo
@@ -1007,6 +1007,20 @@ disk.raw-disk-image application/vnd.efi.img oxo
 disk.raw-disk-image.xz application/x-raw-disk-image-xz-compressed oxo
 disk.gpt application/vnd.efi.img xoo
 disk.raw application/vnd.efi.img x
+disk.mbr application/x-mbr-diskimage x
+mbr.img application/vnd.efi.img ox
+mbr.raw application/x-mbr-diskimage x
+mbrNoExt application/x-mbr-diskimage x
+mbr-high-count.raw application/x-mbr-diskimage x
+boot-signature-only application/octet-stream
+# Exercise the same invalid sector with a disk-like filename.
+boot-signature-only.mbr application/octet-stream
+boot-signature-only.raw image/x-panasonic-rw ox
+non-table.raw image/x-panasonic-rw ox
+mbr-zero-count.raw image/x-panasonic-rw ox
+mbr-zero-start.raw image/x-panasonic-rw ox
+mbr-first-sector.mbr application/octet-stream
+mbr-4k-prefix application/octet-stream
 # Disk 1 of the Agony Amiga game truncated to 1Ko
 adf-test.adf application/x-amiga-disk-format
 # AppImage

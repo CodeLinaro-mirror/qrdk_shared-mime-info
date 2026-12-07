@@ -2561,6 +2561,352 @@ command to generate the output files.
       <match type="string" value="EFI PART" offset="4096"/>
     </magic>
   </mime-type>
+  <mime-type type="application/x-mbr-diskimage">
+    <comment>MBR disk image</comment>
+    <sub-class-of type="application/vnd.efi.img"/>
+    <glob pattern="*.raw" weight="40"/>
+    <magic priority="40">
+      <match type="big16" value="0x55aa" offset="510">
+        <!-- A byte past 4 KiB rejects saved sectors and short prefixes.
+             This is a minimum length check, not a partition extent check. -->
+        <match type="string" value="\x00" mask="0x00" offset="4096">
+          <!-- Require an inactive or bootable first entry of a common type.
+               Test for nonzero little-endian start LBA and sector count by
+               checking that each four-byte field has at least one set bit. -->
+          <match type="byte" value="0" mask="0x7f" offset="446">
+            <match type="byte" value="0x07" offset="450">
+              <match type="byte" value="0x01" mask="0x01" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x02" mask="0x02" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x04" mask="0x04" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x08" mask="0x08" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x10" mask="0x10" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x20" mask="0x20" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x40" mask="0x40" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x80" mask="0x80" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+            </match>
+            <match type="byte" value="0x0b" offset="450">
+              <match type="byte" value="0x01" mask="0x01" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x02" mask="0x02" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x04" mask="0x04" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x08" mask="0x08" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x10" mask="0x10" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x20" mask="0x20" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x40" mask="0x40" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x80" mask="0x80" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+            </match>
+            <match type="byte" value="0x0c" offset="450">
+              <match type="byte" value="0x01" mask="0x01" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x02" mask="0x02" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x04" mask="0x04" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x08" mask="0x08" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x10" mask="0x10" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x20" mask="0x20" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x40" mask="0x40" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x80" mask="0x80" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+            </match>
+            <match type="byte" value="0x83" offset="450">
+              <match type="byte" value="0x01" mask="0x01" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x02" mask="0x02" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x04" mask="0x04" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x08" mask="0x08" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x10" mask="0x10" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x20" mask="0x20" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x40" mask="0x40" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+              <match type="byte" value="0x80" mask="0x80" offset="454:457">
+                <match type="byte" value="0x01" mask="0x01" offset="458:461"/>
+                <match type="byte" value="0x02" mask="0x02" offset="458:461"/>
+                <match type="byte" value="0x04" mask="0x04" offset="458:461"/>
+                <match type="byte" value="0x08" mask="0x08" offset="458:461"/>
+                <match type="byte" value="0x10" mask="0x10" offset="458:461"/>
+                <match type="byte" value="0x20" mask="0x20" offset="458:461"/>
+                <match type="byte" value="0x40" mask="0x40" offset="458:461"/>
+                <match type="byte" value="0x80" mask="0x80" offset="458:461"/>
+              </match>
+            </match>
+          </match>
+        </match>
+      </match>
+    </magic>
+  </mime-type>
   <mime-type type="application/x-raw-floppy-disk-image">
     <comment>Floppy disk image</comment>
     <sub-class-of type="application/vnd.efi.img"/>
