@@ -8603,9 +8603,15 @@ command to generate the output files.
   <mime-type type="text/x-fortran">
     <comment>Fortran source code</comment>
     <glob pattern="*.f"/>
+    <glob pattern="*.f03"/>
+    <glob pattern="*.f08"/>
     <glob pattern="*.f90"/>
     <glob pattern="*.f95"/>
+    <glob pattern="*.fi"/>
+    <glob pattern="*.fii"/>
     <glob pattern="*.for"/>
+    <glob pattern="*.fpp"/>
+    <glob pattern="*.ftn"/>
   </mime-type>
   <mime-type type="text/x-genie">
     <comment>Genie source code</comment>
