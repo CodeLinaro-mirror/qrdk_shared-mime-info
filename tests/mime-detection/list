@@ -63,6 +63,8 @@ test.png image/png
 test.ppm image/x-portable-pixmap
 # Created with `magick -size 1x1 xc:white pixel.jng`
 pixel.jng image/x-jng
+# Created with `magick -size 1x1 xc:white little-endian.dpx` and truncated to 1 KiB
+little-endian.dpx image/dpx
 # Created with `magick -size 1x1 xc:white -endian MSB big-endian.dpx` and truncated to 1 KiB
 big-endian.dpx image/dpx
 # Created with `magick -size 1x1 xc:white pixel.pcd` and truncated to 4 KiB

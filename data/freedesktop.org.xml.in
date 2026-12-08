@@ -7525,7 +7525,8 @@ command to generate the output files.
     <acronym>DPX</acronym>
     <expanded-acronym>Digital Moving Picture Exchange</expanded-acronym>
     <magic>
-      <match type="big32" value="0x53445058" offset="0"/>
+      <match type="string" value="SDPX" offset="0"/><!-- big-endian -->
+      <match type="string" value="XPDS" offset="0"/><!-- little-endian -->
     </magic>
     <glob pattern="*.dpx"/>
   </mime-type>
