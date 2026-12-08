@@ -1409,6 +1409,8 @@ cfile.c text/x-csrc oxo
 test-gettext.c text/x-csrc ox
 helloworld.c text/x-csrc ox
 helloworld.s text/x-asm
+# Copied from https://github.com/llvm/llvm-project/blob/llvmorg-23.1.7/llvm/include/llvm/CodeGen/SDNodeProperties.td
+SDNodeProperties.td text/x-tablegen ox
 
 # Common Lisp source code
 common-lisp.asd text/x-common-lisp oxo
