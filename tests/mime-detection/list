@@ -1224,6 +1224,8 @@ openstreetmap-change-comment.osc application/x-openstreetmap-change+xml
 openstreetmap-change-bare application/x-openstreetmap-change+xml x
 openstreetmap-change-multiline.osc application/x-openstreetmap-change+xml
 openstreetmap-not-change.xml application/xml
+# Copied from https://www.gnu.org/software/toutdoux/source/ToutDoux-1.2.7.tar.gz
+pert.td application/x-toutdoux x
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=15260
 test.gnd application/gnunet-directory
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=27441

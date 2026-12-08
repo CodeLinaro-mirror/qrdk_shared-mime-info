@@ -5910,7 +5910,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-toutdoux">
     <comment>ToutDoux document</comment>
+    <sub-class-of type="application/xml"/>
     <generic-icon name="x-office-document"/>
+    <magic>
+      <match type="string" value="&lt;database xmlns:ToutDoux=" offset="0:256"/>
+    </magic>
+    <glob pattern="*.td" weight="40"/>
   </mime-type>
   <mime-type type="application/x-trash">
     <comment>Backup file</comment>
