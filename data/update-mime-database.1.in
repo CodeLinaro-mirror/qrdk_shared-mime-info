@@ -4,7 +4,7 @@
 .\"
 .\" This manpage is in the public domain.
 .\"
-.TH UPDATE\-MIME\-DATABASE 1 2026-11-12 @MANPAGE_LONG_PROJECT_VERSION@ "User Commands"
+.TH UPDATE\-MIME\-DATABASE 1 2026-12-08 @MANPAGE_LONG_PROJECT_VERSION@ "User Commands"
 .SH NAME
 update\-mime\-database \- a program to build the Shared MIME-Info database cache
 .SH SYNOPSIS
@@ -21,10 +21,13 @@ update\-mime\-database \- a program to build the Shared MIME-Info database cache
 .B update\-mime\-database
 is a program which is responsible for updating the shared mime-info cache
 according to the system described in the
-.UR https://specifications.freedesktop.org/shared-mime-info/latest/
+.UR https://\:specifications\:.freedesktop\:.org/\:shared\-mime\-info/\:latest/
 Shared MIME-Info Database specification
 .UE
 from the X Desktop Group.
+See the section titled
+.I SEE ALSO
+below for all relevant links.
 .SH OPTIONS
 .TP 4
 \fB\-h\fR
@@ -54,18 +57,22 @@ environment variables:
 \fBPKGSYSTEM_ENABLE_FSYNC\fR
 This variable controls whether \fBupdate\-mime\-database\fR synchronizes
 data to disk while it makes its atomic cache file updates.
-By default, synchronisation is enabled.
+By default, synchronization is enabled.
 Disabling synchronization can speed up operation on slow disks, at the
 cost of potential data loss if power is interrupted.
 .RS
 .PP
-This feature's implementation uses \fBatoi(3)\fR to parse the string
-as a decimal integer at first, followed by C++'s conversion to bool,
+This feature's implementation uses
+.MR atoi 3
+to parse the string as a decimal integer at first, followed by C++'s
+conversion to bool,
 with all of the consequent quirks.
-See the \fBstrtol(3)\fR manpage for fuller details of how numbers are
+See the
+.MR strtol 3
+manpage for fuller details of how numbers are
 parsed by this family of functions.
 Strings which are unparsable, or strings whose parsed numeric value is
-zero test as false, meaning synchronization will be disabled.
+zero, test as false, meaning synchronization will be disabled.
 Conversely, non-zero numeric values test as true, which keeps
 synchronization enabled.
 It is best to use either "\fB0\fR" or "\fB1\fR", and nothing else.
@@ -80,22 +87,33 @@ This approach ensures that the MIME database gets updated exactly once,
 after all mime-info package files have been installed for all packages.
 .RE
 .SH AUTHOR
-Filip Van Raemdonck (mechanix@debian.org) wrote this manpage for the
-Debian GNU/Linux project, but it may be used by others.
+Filip Van Raemdonck (\fI\c
+.MT mechanix@\:debian\:.org
+.ME \fR)
+wrote this manpage for the Debian GNU/Linux project, but it may be used
+by others.
 .SH BUGS
 If you find bugs in \fBupdate\-mime\-database\fR, please report them
-via our issue tracker, at
-.RI < https://gitlab.freedesktop.org/xdg/shared-mime-info/issues >
+via our issue tracker, which is linked below.
 .SH SEE ALSO
 .IP \(bu 2
-.RI < https://gitlab.freedesktop.org/xdg/shared-mime-info >
+.UR https://\:gitlab\:.freedesktop\:.org/\:xdg/\:shared\-mime\-info
+.UE
 .RS 2
 The Shared MIME-info project's code repository, where you can find
 source code for this program, and the database specification it
 implements.
 .RE
 .IP \(bu 2
-.RI < https://specifications.freedesktop.org/shared-mime-info/latest/ >
+.UR https://\:gitlab\:.freedesktop\:.org/\:xdg/\:shared\-mime\-info/\:issues
+.UE
+.RS 2
+Issue tracker for \fBupdate\-mime\-database\fR, and the project as a
+whole.
+.RE
+.IP \(bu 2
+.UR https://\:specifications\:.freedesktop\:.org/\:shared\-mime\-info/\:latest/
+.UE
 .RS 2
 The latest version of the Shared MIME-info database spec from the XDG.
 .RE
