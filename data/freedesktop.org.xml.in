@@ -827,6 +827,63 @@ command to generate the output files.
     </magic>
     <glob pattern="*.lwp"/>
   </mime-type>
+  <mime-type type="application/x-berkeley-db">
+    <comment>Berkeley DB file</comment>
+    <acronym>DB</acronym>
+    <expanded-acronym>DataBase</expanded-acronym>
+    <generic-icon name="x-office-document"/>
+    <alias type="application/x-dbm"/>
+    <magic>
+      <!--
+        The masked numbers are version codes. So far, no version with
+        a code greater than 0xff has been released.
+      -->
+      <!-- Hash 1.85/1.86: metadata in network byte order -->
+      <match offset="0" type="big32" value="0x00061561">
+        <match offset="8" type="big32" value="4321">
+          <match offset="4" type="big32" value="0" mask="0xffffff00"/>
+        </match>
+        <match offset="8" type="big32" value="1234">
+          <match offset="4" type="big32" value="0" mask="0xffffff00"/>
+        </match>
+      </match>
+      <!-- Btree 1.85/1.86: metadata in host byte order. -->
+      <match offset="0" type="big32" value="0x00053162">
+        <match offset="4" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="0" type="little32" value="0x00053162">
+        <match offset="4" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+      <!-- Hash 2.x and later: metadata in host byte order -->
+      <match offset="12" type="big32" value="0x00061561">
+        <match offset="16" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="12" type="little32" value="0x00061561">
+        <match offset="16" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+      <!-- Btree 2.x and later: metadata in host byte order -->
+      <match offset="12" type="big32" value="0x00053162">
+        <match offset="16" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="12" type="little32" value="0x00053162">
+        <match offset="16" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+      <!-- Queue -->
+      <match offset="12" type="big32" value="0x00042253">
+        <match offset="16" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="12" type="little32" value="0x00042253">
+        <match offset="16" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+      <!-- Log -->
+      <match offset="12" type="big32" value="0x00040988">
+        <match offset="16" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="12" type="little32" value="0x00040988">
+        <match offset="16" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+    </magic>
+  </mime-type>
   <mime-type type="application/x-lmdb">
     <comment>LMDB database</comment>
     <acronym>LMDB</acronym>
