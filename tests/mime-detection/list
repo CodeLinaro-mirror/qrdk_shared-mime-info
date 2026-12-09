@@ -1156,6 +1156,8 @@ README.pdf application/pdf
 # From https://bugs.freedesktop.org/show_bug.cgi?id=29083#c2
 testcase.is-really-a-pdf application/pdf xo
 pdf-not-matlab application/pdf x
+# Created with a patched (github.com/ib/ghostscript-pclm8-patch) ghostscript v10.08.0 (-sDEVICE=pclm8 -dStripHeight=128)
+test.pclm application/pclm
 # Created using lzip 1.18
 test.pdf.lz application/x-lzpdf ox
 test.pdf.xz application/x-xzpdf ox
