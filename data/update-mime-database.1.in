@@ -31,23 +31,23 @@ Shared MIME-Info Database specification
 from the X Desktop Group.
 
 .SH OPTIONS
-.TP
+.TP 4
 \fB\-h\fR
 Print out a command summary.
-.TP
+.TP 4
 \fB\-v\fR
 Print out the version information.
-.TP
+.TP 4
 \fB\-V\fR
 Be verbose.
-.TP
+.TP 4
 \fB\-n\fR
 Only update if \fBMIME-DIR\fR/packages/ or a file in that directory
 is newer than \fBMIME-DIR\fR/version. This is useful for package pre-
 and post-installation scripts.
 
 .SH ARGUMENTS
-.TP
+.TP 4
 \fBMIME-DIR\fR
 This is the directory for which
 .B update\-mime\-database
