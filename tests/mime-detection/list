@@ -1300,7 +1300,7 @@ libldap-2.4.so.2 application/x-sharedlib oxo
 boardingpass.pkpass application/vnd.apple.pkpass
 boardingpasses.pkpasses application/vnd.apple.pkpasses
 # Extracted from https://gigenet.dl.sourceforge.net/project/refind/0.14.2/refind-bin-0.14.2.zip and truncated to 1 KiB
-refind_aa64.efi application/vnd.microsoft.portable-executable
+refind_aa64.efi application/efi ox
 # Linux kernels built with `make tinyconfig` and CONFIG_EFI_STUB=n, truncated to 1 KiB
 vmlinux application/x-linux-kernel
 vmlinux-7.1.0-1-arm64 application/x-linux-kernel

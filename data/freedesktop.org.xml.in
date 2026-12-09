@@ -4537,9 +4537,7 @@ command to generate the output files.
     <glob pattern="*.scr" weight="20"/>
   </mime-type>
   <mime-type type="application/vnd.microsoft.portable-executable">
-    <comment>Windows or EFI program</comment>
-    <acronym>EFI</acronym>
-    <expanded-acronym>Extensible Firmware Interface</expanded-acronym>
+    <comment>Windows program</comment>
     <sub-class-of type="application/x-msdownload"/>
     <generic-icon name="application-x-executable"/>
     <magic priority="90">
@@ -4552,15 +4550,22 @@ command to generate the output files.
     <glob pattern="*.cpl" weight="40"/>
     <glob pattern="*.drv" weight="40"/>
     <glob pattern="*.scr" weight="40"/>
-    <glob pattern="*.efi"/>
     <glob pattern="*.ocx"/>
     <glob pattern="*.sys"/>
+  </mime-type>
+  <mime-type type="application/efi">
+    <comment>EFI program</comment>
+    <acronym>EFI</acronym>
+    <expanded-acronym>Extensible Firmware Interface</expanded-acronym>
+    <sub-class-of type="application/vnd.microsoft.portable-executable"/>
+    <generic-icon name="application-x-executable"/>
+    <glob pattern="*.efi"/>
   </mime-type>
   <mime-type type="application/x-efi-linux-kernel">
     <comment>Linux kernel with EFI stub</comment>
     <acronym>EFI</acronym>
     <expanded-acronym>Extensible Firmware Interface</expanded-acronym>
-    <sub-class-of type="application/vnd.microsoft.portable-executable"/>
+    <sub-class-of type="application/efi"/>
     <sub-class-of type="application/x-linux-kernel"/>
     <generic-icon name="application-x-executable"/>
     <magic priority="95">
