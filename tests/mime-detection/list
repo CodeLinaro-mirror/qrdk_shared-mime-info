@@ -65,6 +65,10 @@ test.ppm image/x-portable-pixmap
 test.pwg image/pwg-raster
 # Created with `magick -size 1x1 xc:white pixel.jng`
 pixel.jng image/x-jng
+# Created with `magick -size 1x1 xc:white little-endian.dpx` and truncated to 1 KiB
+little-endian.dpx image/dpx
+# Created with `magick -size 1x1 xc:white -endian MSB big-endian.dpx` and truncated to 1 KiB
+big-endian.dpx image/dpx
 # Created with `magick -size 1x1 xc:white pixel.pcd` and truncated to 4 KiB
 pixel.pcd image/x-photo-cd
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=19811
@@ -478,6 +482,7 @@ pacman.log text/x-log ox
 pacman.log.1 text/x-log ox
 test.tex text/x-tex
 test2.tex text/x-tex
+comment-first.tex text/x-tex
 # Generate from test2.tex with texi2dvi from Texinfo 6.5
 test2.dvi application/x-dvi
 # Copied from http://www.computerperformance.co.uk/vista/vista_reg_examples.htm
@@ -565,6 +570,13 @@ test.php application/x-php
 evolution.eml application/mbox xox
 tb-from-sentbox.eml message/rfc822
 tb-saved.eml message/rfc822
+# Minimal OLE fixtures with and without the Outlook property stream
+outlook-item.msg application/vnd.ms-outlook
+outlook-item.oft application/vnd.ms-outlook
+outlook-item-no-extension application/vnd.ms-outlook x
+outlook-unrelated-ole application/x-ole-storage x
+# Synthetic OLE: the Outlook stream name appears in stream data, not in the directory.
+outlook-ole-stream-text application/x-ole-storage x
 # Copied from http://www.cyanwerks.com/file-format-url.html
 test.url application/x-mswinurl
 # Copied from http://www.digitalmars.com/d/
@@ -584,6 +596,7 @@ test.yaml application/yaml
 test.toml application/toml ox
 # hand-made
 mysum.m text/x-matlab x
+comment-script.m text/x-matlab x
 # taken from Octave 3.2 sources
 isdir.m text/x-matlab x
 # hand-made
@@ -1217,6 +1230,8 @@ openstreetmap-change-comment.osc application/x-openstreetmap-change+xml
 openstreetmap-change-bare application/x-openstreetmap-change+xml x
 openstreetmap-change-multiline.osc application/x-openstreetmap-change+xml
 openstreetmap-not-change.xml application/xml
+# Copied from https://www.gnu.org/software/toutdoux/source/ToutDoux-1.2.7.tar.gz
+pert.td application/x-toutdoux x
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=15260
 test.gnd application/gnunet-directory
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=27441
@@ -1302,7 +1317,7 @@ libldap-2.4.so.2 application/x-sharedlib oxo
 boardingpass.pkpass application/vnd.apple.pkpass
 boardingpasses.pkpasses application/vnd.apple.pkpasses
 # Extracted from https://gigenet.dl.sourceforge.net/project/refind/0.14.2/refind-bin-0.14.2.zip and truncated to 1 KiB
-refind_aa64.efi application/vnd.microsoft.portable-executable
+refind_aa64.efi application/efi ox
 # Linux kernels built with `make tinyconfig` and CONFIG_EFI_STUB=n, truncated to 1 KiB
 vmlinux application/x-linux-kernel
 vmlinux-7.1.0-1-arm64 application/x-linux-kernel
@@ -1350,6 +1365,8 @@ example_42_all.snap application/vnd.snap ox
 test.bsdiff application/x-bsdiff
 # Generated with sqlite3 3.19.3
 test.sqlite3 application/vnd.sqlite3
+# Plain text that starts with the SQLite 3 magic string
+sqlite3-text text/plain x
 # Generated with SQLite, see ../fixture-generation/geopackage.md
 geopackage.gpkg application/geopackage+sqlite3
 geopackage-1.0.gpkg application/geopackage+sqlite3
@@ -1400,6 +1417,8 @@ cfile.c text/x-csrc oxo
 test-gettext.c text/x-csrc ox
 helloworld.c text/x-csrc ox
 helloworld.s text/x-asm
+# Copied from https://github.com/llvm/llvm-project/blob/llvmorg-23.1.7/llvm/include/llvm/CodeGen/SDNodeProperties.td
+SDNodeProperties.td text/x-tablegen ox
 
 # Common Lisp source code
 common-lisp.asd text/x-common-lisp oxo
@@ -1524,6 +1543,28 @@ test.hej2 image/hej2k
 # AVCI - AVC/H.264 compressed image in HEIF container
 # https://www.iana.org/assignments/media-types/image/avci
 test.avci image/avci
+
+# BerkeleyDB (#287), files generated from Perl in assorted Debian
+# chroots, all truncated to 512o.
+# Magic byte order depends on version and architecture.
+berkeleydb/btree_1.85_i386_debian_bo application/x-berkeley-db x
+berkeleydb/btree_6_i386_debian_potato application/x-berkeley-db x
+berkeleydb/btree_9_s390x_debian_trixie application/x-berkeley-db x
+berkeleydb/btree_9_amd64_debian_forky_testing_20261127 application/x-berkeley-db x
+berkeleydb/hash_1.85_i386_debian_bo application/x-berkeley-db x
+berkeleydb/hash_5_i386_debian_potato application/x-berkeley-db x
+berkeleydb/hash_9_s390x_debian_trixie application/x-berkeley-db x
+berkeleydb/hash_9_amd64_debian_forky_testing_20261127 application/x-berkeley-db x
+berkeleydb/queue_4_s390x_debian_trixie application/x-berkeley-db x
+berkeleydb/queue_4_amd64_debian_forky_testing_20261127 application/x-berkeley-db x
+berkeleydb/log_3_i386_debian_woody application/x-berkeley-db x
+berkeleydb/log_11_powerpc_debian_etch application/x-berkeley-db x
+berkeleydb/log_13_i386_debian_lenny application/x-berkeley-db x
+berkeleydb/log_13_powerpc_debian_lenny application/x-berkeley-db x
+berkeleydb/log_16_powerpc_debian_squeeze application/x-berkeley-db x
+berkeleydb/log_19_amd64_debian_forky_testing_20261208 application/x-berkeley-db x
+berkeleydb/log_19_powerpc_debian_sid_20261208 application/x-berkeley-db x
+berkeleydb/log_19_s390x_debian_trixie application/x-berkeley-db x
 
 # LMDB (#168), file generated by baloo's basicindexingjobtest (LGPL)
 lmdb/data.mdb application/x-lmdb x

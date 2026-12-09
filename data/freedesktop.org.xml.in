@@ -525,7 +525,7 @@ command to generate the output files.
     <comment>SQLite3 database</comment>
     <glob pattern="*.sqlite3"/>
     <magic>
-      <match type="string" value="SQLite format 3" offset="0"/>
+      <match type="string" value="SQLite format 3\0" offset="0"/>
     </magic>
     <alias type="application/x-sqlite3"/>
   </mime-type>
@@ -826,6 +826,63 @@ command to generate the output files.
       <match type="string" value="WordPro" offset="0"/>
     </magic>
     <glob pattern="*.lwp"/>
+  </mime-type>
+  <mime-type type="application/x-berkeley-db">
+    <comment>Berkeley DB file</comment>
+    <acronym>DB</acronym>
+    <expanded-acronym>DataBase</expanded-acronym>
+    <generic-icon name="x-office-document"/>
+    <alias type="application/x-dbm"/>
+    <magic>
+      <!--
+        The masked numbers are version codes. So far, no version with
+        a code greater than 0xff has been released.
+      -->
+      <!-- Hash 1.85/1.86: metadata in network byte order -->
+      <match offset="0" type="big32" value="0x00061561">
+        <match offset="8" type="big32" value="4321">
+          <match offset="4" type="big32" value="0" mask="0xffffff00"/>
+        </match>
+        <match offset="8" type="big32" value="1234">
+          <match offset="4" type="big32" value="0" mask="0xffffff00"/>
+        </match>
+      </match>
+      <!-- Btree 1.85/1.86: metadata in host byte order. -->
+      <match offset="0" type="big32" value="0x00053162">
+        <match offset="4" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="0" type="little32" value="0x00053162">
+        <match offset="4" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+      <!-- Hash 2.x and later: metadata in host byte order -->
+      <match offset="12" type="big32" value="0x00061561">
+        <match offset="16" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="12" type="little32" value="0x00061561">
+        <match offset="16" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+      <!-- Btree 2.x and later: metadata in host byte order -->
+      <match offset="12" type="big32" value="0x00053162">
+        <match offset="16" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="12" type="little32" value="0x00053162">
+        <match offset="16" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+      <!-- Queue -->
+      <match offset="12" type="big32" value="0x00042253">
+        <match offset="16" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="12" type="little32" value="0x00042253">
+        <match offset="16" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+      <!-- Log -->
+      <match offset="12" type="big32" value="0x00040988">
+        <match offset="16" type="big32" value="0" mask="0xffffff00"/>
+      </match>
+      <match offset="12" type="little32" value="0x00040988">
+        <match offset="16" type="little32" value="0" mask="0xffffff00"/>
+      </match>
+    </magic>
   </mime-type>
   <mime-type type="application/x-lmdb">
     <comment>LMDB database</comment>
@@ -1158,6 +1215,20 @@ command to generate the output files.
     <glob pattern="*.tnf"/>
     <glob pattern="winmail.dat"/>
     <alias type="application/ms-tnef"/>
+  </mime-type>
+  <mime-type type="application/vnd.ms-outlook">
+    <comment>Microsoft Outlook item</comment>
+    <generic-icon name="emblem-mail"/>
+    <sub-class-of type="application/x-ole-storage"/>
+    <magic priority="60">
+      <match type="string" value="\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" offset="0">
+        <!-- Match the MS-OXMSG property stream name and its CFB directory fields:
+             skip the 16 unused name bytes, then check length (48) and object type (stream). -->
+        <match type="string" value="_\0_\0p\0r\0o\0p\0e\0r\0t\0i\0e\0s\0_\0v\0e\0r\0s\0i\0o\0n\0\x31\0.\0\x30\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x30\0\x02" mask="0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffff" offset="512:8192"/>
+      </match>
+    </magic>
+    <glob pattern="*.oft"/>
+    <glob pattern="*.msg"/>
   </mime-type>
   <mime-type type="application/x-starcalc">
     <comment>StarCalc 3-4 spreadsheet</comment>
@@ -4537,9 +4608,7 @@ command to generate the output files.
     <glob pattern="*.scr" weight="20"/>
   </mime-type>
   <mime-type type="application/vnd.microsoft.portable-executable">
-    <comment>Windows or EFI program</comment>
-    <acronym>EFI</acronym>
-    <expanded-acronym>Extensible Firmware Interface</expanded-acronym>
+    <comment>Windows program</comment>
     <sub-class-of type="application/x-msdownload"/>
     <generic-icon name="application-x-executable"/>
     <magic priority="90">
@@ -4552,15 +4621,22 @@ command to generate the output files.
     <glob pattern="*.cpl" weight="40"/>
     <glob pattern="*.drv" weight="40"/>
     <glob pattern="*.scr" weight="40"/>
-    <glob pattern="*.efi"/>
     <glob pattern="*.ocx"/>
     <glob pattern="*.sys"/>
+  </mime-type>
+  <mime-type type="application/efi">
+    <comment>EFI program</comment>
+    <acronym>EFI</acronym>
+    <expanded-acronym>Extensible Firmware Interface</expanded-acronym>
+    <sub-class-of type="application/vnd.microsoft.portable-executable"/>
+    <generic-icon name="application-x-executable"/>
+    <glob pattern="*.efi"/>
   </mime-type>
   <mime-type type="application/x-efi-linux-kernel">
     <comment>Linux kernel with EFI stub</comment>
     <acronym>EFI</acronym>
     <expanded-acronym>Extensible Firmware Interface</expanded-acronym>
-    <sub-class-of type="application/vnd.microsoft.portable-executable"/>
+    <sub-class-of type="application/efi"/>
     <sub-class-of type="application/x-linux-kernel"/>
     <generic-icon name="application-x-executable"/>
     <magic priority="95">
@@ -5834,7 +5910,12 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-toutdoux">
     <comment>ToutDoux document</comment>
+    <sub-class-of type="application/xml"/>
     <generic-icon name="x-office-document"/>
+    <magic>
+      <match type="string" value="&lt;database xmlns:ToutDoux=" offset="0:256"/>
+    </magic>
+    <glob pattern="*.td" weight="40"/>
   </mime-type>
   <mime-type type="application/x-trash">
     <comment>Backup file</comment>
@@ -7456,8 +7537,10 @@ command to generate the output files.
     <acronym>DPX</acronym>
     <expanded-acronym>Digital Moving Picture Exchange</expanded-acronym>
     <magic>
-      <match type="big32" value="0x53445058" offset="0"/>
+      <match type="string" value="SDPX" offset="0"/><!-- big-endian -->
+      <match type="string" value="XPDS" offset="0"/><!-- little-endian -->
     </magic>
+    <glob pattern="*.dpx"/>
   </mime-type>
   <mime-type type="image/x-eps">
     <comment>EPS image</comment>
@@ -8491,6 +8574,17 @@ command to generate the output files.
     <glob pattern="*.asm"/>
     <glob pattern="*.s"/>
   </mime-type>
+  <mime-type type="text/x-tablegen">
+    <comment>TableGen source code</comment>
+    <magic priority="10">
+      <match type="string" value="/*" offset="0"/>
+      <match type="string" value="//" offset="0"/>
+      <match type="string" value="class" offset="0"/>
+      <match type="string" value="def" offset="0"/>
+      <match type="string" value="include" offset="0"/>
+    </magic>
+    <glob pattern="*.td"/>
+  </mime-type>
   <mime-type type="text/x-csharp">
     <comment>C# source code</comment>
     <magic priority="10">
@@ -8955,8 +9049,13 @@ command to generate the output files.
   <mime-type type="text/x-matlab">
     <comment>MATLAB file</comment>
     <magic priority="10">
+      <match type="string" value="function " offset="0"/>
+      <match type="string" value="%" offset="0">
+        <match type="string" value="\nfunction " offset="0:1024"/>
+      </match>
+    </magic>
+    <magic priority="5">
       <match type="string" value="%" offset="0"/>
-      <match type="string" value="function" offset="0"/>
     </magic>
     <glob pattern="*.m"/>
     <alias type="text/x-octave"/>
@@ -9267,11 +9366,11 @@ command to generate the output files.
     <glob pattern="*.dtx"/>
     <glob pattern="*.ins"/>
     <glob pattern="*.latex"/>
-    <magic priority="10">
-      <match type="string" value="%" offset="0"/>
-    </magic>
     <magic>
-      <match type="string" value="documentclass" offset="1"/>
+      <match type="string" value="\x5cdocumentclass" offset="0"/>
+      <match type="string" value="%" offset="0">
+        <match type="string" value="\n\x5cdocumentclass" offset="0:1024"/>
+      </match>
     </magic>
   </mime-type>
   <mime-type type="application/texinfo">
@@ -10442,9 +10541,10 @@ command to generate the output files.
   </mime-type>
 
   <mime-type type="application/ovf">
-    <comment>OVF disk image</comment>
+    <comment>OVF virtual appliance</comment>
     <acronym>OVF</acronym>
     <expanded-acronym>Open Virtualization Format</expanded-acronym>
+    <generic-icon name="package-x-generic"/>
     <glob pattern="*.ova"/>
     <magic priority="62">
       <match type="string" value=".ovf" offset="1:256">
