@@ -7560,6 +7560,22 @@ command to generate the output files.
     <expanded-acronym>Tagged Image File Format</expanded-acronym>
     <sub-class-of type="image/tiff"/>
   </mime-type>
+  <mime-type type="application/vnd.nitf">
+    <comment>NITF image</comment>
+    <acronym>NITF</acronym>
+    <expanded-acronym>National Imagery Transmission Format</expanded-acronym>
+    <generic-icon name="image-x-generic"/>
+    <!-- .ntf is also used by UK National Transfer Format; sniff it instead. -->
+    <glob pattern="*.nitf"/>
+    <magic>
+      <match type="string" value="NITF01.10" offset="0"/>
+      <match type="string" value="NITF02.00" offset="0"/>
+      <match type="string" value="NITF02.10" offset="0"/>
+      <match type="string" value="NSIF01.00" offset="0"/>
+    </magic>
+    <alias type="image/nitf"/>
+    <alias type="image/ntf"/>
+  </mime-type>
   <mime-type type="image/vnd.dwg">
     <comment>AutoCAD image</comment>
     <glob pattern="*.dwg"/>

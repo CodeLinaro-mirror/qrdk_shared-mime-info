@@ -104,6 +104,15 @@ test-tga-cmap-transparent-offset.tga image/x-tga
 test-tga-rgb32.tga image/x-tga ox  # clash: image/x-win-bitmap, weaker (shorter) magic
 
 test.tif image/tiff
+# NITF signature fixtures (see ../fixture-generation/nitf.md)
+nitf-1.1.ntf application/vnd.nitf x
+nitf-2.0.ntf application/vnd.nitf x
+nitf-2.1.nitf application/vnd.nitf
+nitf-no-extension application/vnd.nitf x
+nitf-invalid-header application/octet-stream
+nitf-wrong-offset application/octet-stream
+nitf-not-imagery text/plain x
+nsif-1.0.ntf application/vnd.nitf x
 test.webp image/webp
 test.xbm image/x-xbitmap ox
 test.xcf image/x-xcf
