@@ -1288,6 +1288,13 @@ test-trusted.crt application/x-x509-ca-cert x
 test.crl application/pkix-crl
 test.sav application/x-spss-sav
 test.por application/x-spss-por
+# Viewer fixtures and controls: see ../fixture-generation/spss-viewer.md.
+test.spv application/x-spss-spv x
+heading.spv application/x-spss-spv x
+spirv-compute.spv application/octet-stream
+spv-member-prefix.zip application/zip
+# A ZIP with the suffix used by SyncBack profile exports.
+syncback-profile.sps application/zip x
 core application/x-core ox
 # Copied from xcalib, http://xcalib.sourceforge.net/
 bluish.icc application/vnd.iccprofile

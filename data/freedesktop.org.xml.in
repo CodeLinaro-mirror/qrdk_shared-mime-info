@@ -2089,6 +2089,24 @@ command to generate the output files.
     <glob pattern="*.sav"/>
     <glob pattern="*.zsav"/>
   </mime-type>
+  <mime-type type="application/x-spss-spv">
+    <comment>SPSS output file</comment>
+    <acronym>SPSS</acronym>
+    <expanded-acronym>Statistical Package for the Social Sciences</expanded-acronym>
+    <sub-class-of type="application/zip"/>
+    <!-- .spv is also used by SPIR-V modules; rely on the ZIP member name. -->
+    <magic priority="70">
+      <!-- Match only the two known first ZIP member names. -->
+      <match type="string" value="PK\003\004" offset="0">
+        <match type="little16" value="26" offset="26">
+          <match type="string" value="outputViewer0000000000.xml" offset="30"/>
+        </match>
+        <match type="little16" value="34" offset="26">
+          <match type="string" value="outputViewer0000000000_heading.xml" offset="30"/>
+        </match>
+      </match>
+    </magic>
+  </mime-type>
   <mime-type type="application/x-xbel">
     <comment>XBEL bookmarks</comment>
     <acronym>XBEL</acronym>
