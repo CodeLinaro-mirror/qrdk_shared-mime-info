@@ -10995,9 +10995,20 @@ command to generate the output files.
     <comment>CBOR Data</comment>
     <acronym>CBOR</acronym>
     <expanded-acronym>Concise Binary Object Representation</expanded-acronym>
+    <sub-class-of type="application/cbor-seq"/>
     <glob pattern="*.cbor"/>
     <magic>
       <match type="string" value="\xd9\xd9\xf7" offset="0"/>
+    </magic>
+  </mime-type>
+  <mime-type type="application/cbor-seq">
+    <comment>CBOR sequence</comment>
+    <acronym>CBOR</acronym>
+    <expanded-acronym>Concise Binary Object Representation</expanded-acronym>
+    <magic>
+      <match type="string" value="\xd9\xd9\xf8\xda" offset="0">
+        <match type="string" value="CBOR" offset="8"/>
+      </match>
     </magic>
   </mime-type>
   <mime-type type="application/x-eris-link+cbor">

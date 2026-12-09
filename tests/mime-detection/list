@@ -550,6 +550,10 @@ test.ipynb application/vnd.jupyter
 test-reordered.ipynb application/vnd.jupyter ox
 har_example.har application/har+json
 empty-map.cbor application/cbor
+# RFC 9277 labeled sequence and a near miss, followed by an unlabeled sequence.
+registered-labeled-cbor-sequence application/cbor-seq x
+registered-not-labeled-cbor-sequence application/octet-stream
+registered-cbor-sequence application/octet-stream
 test.cs text/x-csharp ox
 test.dot text/vnd.graphviz x
 test.vala text/x-vala ox
