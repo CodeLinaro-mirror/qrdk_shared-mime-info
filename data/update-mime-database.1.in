@@ -5,7 +5,7 @@
 .\" This manpage is in the public domain.
 .\"
 
-.TH update-mime-database 1 "26 Jul 2002" "Filip Van Raemdonck" "X Desktop Group"
+.TH UPDATE\-MIME\-DATABASE 1 2026-11-12 @MANPAGE_LONG_PROJECT_VERSION@ "User Commands"
 
 .SH NAME
 update-mime-database \- a program to build the Shared MIME-Info database cache
