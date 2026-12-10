@@ -1515,7 +1515,7 @@ test.tres application/vnd.godot.resource.text
 test.scn model/vnd.godot.scene.binary ox
 test.tscn model/vnd.godot.scene.text
 test.escn model/vnd.godot.scene.text
-test.gdshader application/x-godot-shader ox
+test.gdshader text/vnd.godot.gdshader ox
 test.gd application/x-gdscript ox
 
 # Kotlin source code

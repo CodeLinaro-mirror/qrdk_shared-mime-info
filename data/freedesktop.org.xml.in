@@ -684,10 +684,10 @@ command to generate the output files.
     <glob pattern="*.tscn"/>
     <glob pattern="*.escn"/>
   </mime-type>
-  <mime-type type="application/x-godot-shader">
+  <mime-type type="text/vnd.godot.gdshader">
     <comment>Godot Engine shader</comment>
-    <sub-class-of type="text/plain"/>
     <glob pattern="*.gdshader"/>
+    <alias type="application/x-godot-shader"/>
   </mime-type>
   <mime-type type="application/x-gdscript">
     <comment>GDScript script</comment>
