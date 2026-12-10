@@ -1509,7 +1509,8 @@ test.dart application/vnd.dart oxo
 # Godot files
 project.binary application/vnd.godot.project.binary
 project.godot application/vnd.godot.project.text ox
-test.res application/x-godot-resource ox
+compressed.res application/vnd.godot.resource.binary
+uncompressed.res application/vnd.godot.resource.binary
 test.tres application/x-godot-resource
 test.scn application/x-godot-scene ox
 test.tscn application/x-godot-scene
