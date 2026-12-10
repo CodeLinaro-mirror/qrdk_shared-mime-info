@@ -689,11 +689,11 @@ command to generate the output files.
     <glob pattern="*.gdshader"/>
     <alias type="application/x-godot-shader"/>
   </mime-type>
-  <mime-type type="application/x-gdscript">
+  <mime-type type="text/vnd.godot.gdscript">
     <comment>GDScript script</comment>
-    <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.gd"/>
+    <alias type="application/x-gdscript"/>
   </mime-type>
   <mime-type type="application/its+xml">
     <comment>ITS translation file</comment>
