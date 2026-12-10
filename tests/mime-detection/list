@@ -1251,6 +1251,11 @@ markdown.md text/markdown oxo
 README-pandoc-flavored-markdown.md text/markdown ox
 # Manually assembled from formatting examples at https://en.wikipedia.org/wiki/ReStructuredText
 reStructuredText.rst text/prs.fallenstein.rst ox
+# Synthetic plain-text fixtures for license filenames used by Apache HTTP Server and PuTTY:
+# https://github.com/apache/httpd/blob/trunk/LICENSE
+# https://github.com/rhuijben/putty/blob/master/LICENCE
+LICENSE text/x-copying ox
+LICENCE text/x-copying ox
 text.ps application/postscript
 text.ps.gz application/x-gzpostscript ox
 text1.PS.gz application/x-gzpostscript oxo

@@ -8662,6 +8662,8 @@ command to generate the output files.
   <mime-type type="text/x-copying">
     <comment>License terms</comment>
     <glob pattern="COPYING"/>
+    <glob pattern="LICENSE"/>
+    <glob pattern="LICENCE"/>
   </mime-type>
   <mime-type type="text/x-credits">
     <comment>Author credits</comment>
