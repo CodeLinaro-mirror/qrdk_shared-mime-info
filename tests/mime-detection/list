@@ -1507,6 +1507,7 @@ test.pysu application/x-pyspread-spreadsheet
 test.dart application/vnd.dart oxo
 
 # Godot files
+project.binary application/vnd.godot.project.binary
 project.godot application/x-godot-project ox
 test.res application/x-godot-resource ox
 test.tres application/x-godot-resource
