@@ -4,12 +4,9 @@
 .\"
 .\" This manpage is in the public domain.
 .\"
-
 .TH UPDATE\-MIME\-DATABASE 1 2026-11-12 @MANPAGE_LONG_PROJECT_VERSION@ "User Commands"
-
 .SH NAME
 update\-mime\-database \- a program to build the Shared MIME-Info database cache
-
 .SH SYNOPSIS
 .B update\-mime\-database \-h
 |
@@ -20,7 +17,6 @@ update\-mime\-database \- a program to build the Shared MIME-Info database cache
 .B \-n
 ]
 .I MIME-DIR
-
 .SH DESCRIPTION
 .B update\-mime\-database
 is a program which is responsible for updating the shared mime-info cache
@@ -29,7 +25,6 @@ according to the system described in the
 Shared MIME-Info Database specification
 .UE
 from the X Desktop Group.
-
 .SH OPTIONS
 .TP 4
 \fB\-h\fR
@@ -43,16 +38,15 @@ Be verbose.
 .TP 4
 \fB\-n\fR
 Only update if \fBMIME-DIR\fR/packages/ or a file in that directory
-is newer than \fBMIME-DIR\fR/version. This is useful for package pre-
-and post-installation scripts.
-
+is newer than \fBMIME-DIR\fR/version.
+This is useful for package pre- and post-installation scripts.
 .SH ARGUMENTS
 .TP 4
 \fBMIME-DIR\fR
 This is the directory for which
 .B update\-mime\-database
-should rebuild the cache. Mandatory if none of the options is provided.
-
+should rebuild the cache.
+Mandatory if none of the options is provided.
 .SH ENVIRONMENT
 \fBupdate\-mime\-database\fR's runtime behavior is affected by the following
 environment variables:
@@ -85,16 +79,13 @@ post-installation hook or script.
 This approach ensures that the MIME database gets updated exactly once,
 after all mime-info package files have been installed for all packages.
 .RE
-
 .SH AUTHOR
 Filip Van Raemdonck (mechanix@debian.org) wrote this manpage for the
 Debian GNU/Linux project, but it may be used by others.
-
 .SH BUGS
 If you find bugs in \fBupdate\-mime\-database\fR, please report them
 via our issue tracker, at
 .RI < https://gitlab.freedesktop.org/xdg/shared-mime-info/issues >
-
 .SH SEE ALSO
 .IP \(bu 2
 .RI < https://gitlab.freedesktop.org/xdg/shared-mime-info >
@@ -108,7 +99,6 @@ implements.
 .RS 2
 The latest version of the Shared MIME-info database spec from the XDG.
 .RE
-
 .SH LICENCE
 Copyright (C) 2002 Thomas Leonard.
 .br
