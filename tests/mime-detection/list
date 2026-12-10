@@ -1512,7 +1512,7 @@ project.godot application/vnd.godot.project.text ox
 compressed.res application/vnd.godot.resource.binary
 uncompressed.res application/vnd.godot.resource.binary
 test.tres application/vnd.godot.resource.text
-test.scn application/x-godot-scene ox
+test.scn model/vnd.godot.scene.binary ox
 test.tscn application/x-godot-scene
 test.escn application/x-godot-scene
 test.gdshader application/x-godot-shader ox

@@ -667,12 +667,17 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-godot-scene">
     <comment>Godot Engine scene</comment>
-    <glob pattern="*.scn"/>
     <glob pattern="*.tscn"/>
     <glob pattern="*.escn"/>
     <magic>
       <match type="string" value="[gd_scene " offset="0"/>
     </magic>
+  </mime-type>
+  <mime-type type="model/vnd.godot.scene.binary">
+    <comment>Godot Engine binary scene</comment>
+    <sub-class-of type="application/x-godot-scene"/>
+    <sub-class-of type="application/vnd.godot.resource.binary"/>
+    <glob pattern="*.scn"/>
   </mime-type>
   <mime-type type="application/x-godot-shader">
     <comment>Godot Engine shader</comment>
