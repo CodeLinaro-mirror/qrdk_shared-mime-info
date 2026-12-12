@@ -1721,6 +1721,8 @@ unknown-shebang-binary application/octet-stream
 
 # Perf Data file
 perf.data application/x-perf-data
+# gprof data file, created with `gcc -pg helloworld.c && ./a.out`
+gmon.out application/x-profile
 
 # Blueprint (https://gitlab.gnome.org/jwestman/blueprint-compiler)
 blueprint.blp text/x-blueprint ox
