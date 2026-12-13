@@ -683,6 +683,9 @@ test.sass text/x-sass ox
 test.scm text/x-scheme ox
 test.ss  text/x-scheme ox
 test.scala text/x-scala ox
+# Lua
+hello.lua text/x-lua
+hellomod.lua text/x-lua ox
 # Sass CSS pre-processor file
 test.scss text/x-scss ox
 # https://bugs.freedesktop.org/show_bug.cgi?id=56964
