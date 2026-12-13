@@ -8669,7 +8669,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-c++hdr">
     <comment>C++ header</comment>
-    <sub-class-of type="text/x-chdr"/>
+    <sub-class-of type="text/x-c++src"/>
     <glob pattern="*.hh"/>
     <glob pattern="*.hp"/>
     <glob pattern="*.hpp"/>
@@ -8698,6 +8698,7 @@ command to generate the output files.
   <mime-type type="text/x-chdr">
     <comment>C header</comment>
     <sub-class-of type="text/x-csrc"/>
+    <sub-class-of type="text/x-c++hdr"/>
     <glob pattern="*.h"/>
   </mime-type>
   <mime-type type="text/x-cmake">
