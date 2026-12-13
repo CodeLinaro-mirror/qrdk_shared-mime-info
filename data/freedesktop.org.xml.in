@@ -5755,8 +5755,10 @@ command to generate the output files.
     <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-script"/>
     <magic>
-      <match type="string" value="/bin/env ruby" offset="2:16"/>
-      <match type="string" value="/bin/ruby" offset="2:16"/>
+      <match type="string" value="#!" offset="0">
+        <match type="string" value="/bin/env ruby" offset="2:16"/>
+        <match type="string" value="/bin/ruby" offset="2:16"/>
+      </match>
     </magic>
     <magic priority="10">
       <match type="string" value="class" offset="0"/>

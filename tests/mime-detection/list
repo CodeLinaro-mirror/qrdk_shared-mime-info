@@ -706,6 +706,8 @@ pyside.py text/x-python
 not-qml.py text/x-python ox
 # SageMath
 example_mime.sage text/x-sagemath oxo
+# Ruby
+hello.rb application/x-ruby
 # Perl
 test.pl application/x-perl
 test.pm application/x-perl
