@@ -1221,7 +1221,9 @@ test.pclm application/pclm
 test.pdf.lz application/x-lzpdf ox
 test.pdf.xz application/x-xzpdf ox
 Makefile text/x-makefile ox
+Makefile-shebang text/x-makefile x
 Makefile.gnu text/x-makefile ox
+Makefile-gnu-shebang-noext text/x-makefile x
 Dockerfile text/x-dockerfile
 test.Dockerfile text/x-dockerfile
 # Generated with Python, see ../fixture-generation/pmtiles.md

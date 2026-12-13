@@ -1,0 +1,6 @@
+#!/usr/bin/env gmake
+
+all: myprog
+
+myprog:
+	$(MAKE) -$(MAKEFLAGS) $(MAKE_FLAGS) -f Makefile.real all

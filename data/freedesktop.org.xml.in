@@ -9275,8 +9275,12 @@ command to generate the output files.
     <glob pattern="*.mak"/>
     <glob weight="10" pattern="Makefile.*"/>
     <magic>
-      <match type="string" value="#!/usr/bin/make" offset="0"/>
-      <match type="string" value="#! /usr/bin/make" offset="0"/>
+      <match type="string" value="#!" offset="0">
+        <match type="string" value="/bin/make" offset="2:16"/>
+        <match type="string" value="/bin/env make" offset="2:16"/>
+        <match type="string" value="/bin/gmake" offset="2:16"/>
+        <match type="string" value="/bin/env gmake" offset="2:16"/>
+      </match>
     </magic>
   </mime-type>
   <mime-type type="text/markdown">
