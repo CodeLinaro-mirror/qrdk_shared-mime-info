@@ -5880,7 +5880,10 @@ command to generate the output files.
     <alias type="text/x-fish"/>
     <generic-icon name="text-x-script"/>
     <magic>
-      <match type="string" value="/bin/env fish" offset="2:16"/>
+      <match type="string" value="#!" offset="0">
+        <match type="string" value="/bin/env fish" offset="2:16"/>
+        <match type="string" value="/bin/fish" offset="2:16"/>
+      </match>
     </magic>
     <glob pattern="*.fish"/>
   </mime-type>
@@ -5891,7 +5894,10 @@ command to generate the output files.
     <alias type="text/x-nushell"/>
     <generic-icon name="text-x-script"/>
     <magic>
-      <match type="string" value="/bin/env nu" offset="2:16"/>
+      <match type="string" value="#!" offset="0">
+        <match type="string" value="/bin/env nu" offset="2:16"/>
+        <match type="string" value="/bin/nu" offset="2:16"/>
+      </match>
     </magic>
     <glob pattern="*.nu"/>
   </mime-type>
