@@ -4113,16 +4113,22 @@ command to generate the output files.
     <sub-class-of type="text/jsx"/>
     <generic-icon name="text-x-script"/>
     <magic>
-      <match type="string" value="#!/bin/gjs" offset="0"/>
-      <match type="string" value="#! /bin/gjs" offset="0"/>
-      <match type="string" value='eval \"exec /bin/gjs' offset="0"/>
-      <match type="string" value="#!/usr/bin/gjs" offset="0"/>
-      <match type="string" value="#! /usr/bin/gjs" offset="0"/>
-      <match type="string" value='eval \"exec /usr/bin/gjs' offset="0"/>
-      <match type="string" value="#!/usr/local/bin/gjs" offset="0"/>
-      <match type="string" value="#! /usr/local/bin/gjs" offset="0"/>
-      <match type="string" value='eval \"exec /usr/local/bin/gjs' offset="0"/>
-      <match type="string" value='/bin/env gjs' offset="2:16"/>
+      <match type="string" value="#!" offset="0">
+        <match type="string" value="/bin/gjs" offset="2:16"/>
+        <match type="string" value="/bin/env gjs" offset="2:16"/>
+        <match type="string" value="/bin/env -S gjs" offset="2:16"/>
+        <match type="string" value="/bin/node" offset="2:16"/>
+        <match type="string" value="/bin/env node" offset="2:16"/>
+        <match type="string" value="/bin/env -S node" offset="2:16"/>
+        <match type="string" value="/bin/deno" offset="2:16"/>
+        <match type="string" value="/bin/env deno" offset="2:16"/>
+        <match type="string" value="/bin/env -S deno" offset="2:16"/>
+      </match>
+      <match type="string" value='eval \"exec ' offset="0">
+        <match type="string" value='/bin/gjs' offset="11:21"/>
+        <match type="string" value='/bin/node' offset="11:21"/>
+        <match type="string" value='/bin/deno' offset="11:21"/>
+      </match>
     </magic>
     <glob pattern="*.cjs"/>
     <glob pattern="*.js"/>
@@ -8937,13 +8943,14 @@ command to generate the output files.
     <sub-class-of type="text/plain"/>
     <sub-class-of type='application/x-executable'/>
     <generic-icon name="text-x-script"/>
+    <magic>
+      <match type="string" value="#!" offset="0">
+        <match type="string" value="/bin/vala" offset="2:16"/>
+        <match type="string" value="/bin/env vala" offset="2:16"/>
+        <match type="string" value="/bin/env -S vala" offset="2:16"/>
+      </match>
+    </magic>
     <magic priority="10">
-      <match type="string" value="#!/bin/vala" offset="0"/>
-      <match type="string" value="#!/usr/bin/vala" offset="0"/>
-      <match type="string" value="#!/usr/bin/env vala" offset="0"/>
-      <match type="string" value="#!/usr/bin/env -S vala" offset="0"/>
-      <match type="string" value="#!/bin/env vala" offset="0"/>
-      <match type="string" value="#!/bin/env -S vala" offset="0"/>
       <match type="string" value="//" offset="0"/>
       <match type="string" value="/*" offset="0"/>
       <match type="string" value="class" offset="0"/>

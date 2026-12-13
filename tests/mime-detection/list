@@ -531,6 +531,7 @@ calc.sct text/scriptlet x
 build.gradle text/x-gradle ox
 build.gradle.kts text/x-gradle-kts ox
 ico.ksy text/x-kaitai-struct ox
+hello.js text/javascript
 # Copied from http://asurvey.net/ccsfagent/media/survey.js
 survey.js text/javascript ox
 # Created with `srcenc.exe survey.js survey.exe`
@@ -569,7 +570,8 @@ registered-not-labeled-cbor-sequence application/octet-stream
 registered-cbor-sequence application/octet-stream
 test.cs text/x-csharp ox
 test.dot text/vnd.graphviz x
-test.vala text/x-vala ox
+test1.vala text/x-vala ox
+test2.vala text/x-vala
 test.ooc text/x-ooc ox
 test.mof text/x-mof ox
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=11530
