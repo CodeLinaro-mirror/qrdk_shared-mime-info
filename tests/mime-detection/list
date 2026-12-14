@@ -1260,6 +1260,21 @@ openstreetmap-change-multiline.osc application/x-openstreetmap-change+xml
 openstreetmap-not-change.xml application/xml
 # Copied from https://www.gnu.org/software/toutdoux/source/ToutDoux-1.2.7.tar.gz
 pert.td application/x-toutdoux x
+# Synthetic JOSM session and WMS fixtures; see ../fixture-generation/josm.md.
+josm-session.jos application/x-josm-session+xml
+josm-session-no-extension application/x-josm-session+xml x
+josm-session-multiline.jos application/x-josm-session+xml
+josm-session-tab application/x-josm-session+xml x
+josm-session-crlf application/x-josm-session+xml x
+josm-session-comment.jos application/x-josm-session+xml ox
+josm-comment-only application/xml x
+josm-session-nested application/xml x
+josm-session.joz application/x-josm-session+zip ox
+josm-wms.wms application/x-josm-wms x
+josm-wms-no-extension application/x-josm-wms x
+josm-not-session.xml application/xml
+josm-not-wms application/octet-stream
+josm-unrelated.wms application/xml x
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=15260
 test.gnd application/gnunet-directory
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=27441

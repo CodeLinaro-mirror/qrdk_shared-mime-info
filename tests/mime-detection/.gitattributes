@@ -1,0 +1,2 @@
+# Preserve the literal CRLF bytes in this detection fixture.
+josm-session-crlf binary

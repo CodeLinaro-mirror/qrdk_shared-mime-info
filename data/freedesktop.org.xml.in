@@ -1249,6 +1249,45 @@ command to generate the output files.
       <match type="string" value="&lt;osmChange\t" offset="0:256"/>
     </magic>
   </mime-type>
+  <mime-type type="application/x-josm-session+xml">
+    <comment>JOSM session</comment>
+    <sub-class-of type="application/xml"/>
+    <root-XML namespaceURI="" localName="josm-session"/>
+    <!-- Match the root directly or immediately after a known XML declaration. -->
+    <magic>
+      <match type="string" value="&lt;josm-session " offset="0"/>
+      <match type="string" value="&lt;josm-session&gt;" offset="0"/>
+      <match type="string" value="&lt;josm-session\n" offset="0"/>
+      <match type="string" value="&lt;josm-session\r" offset="0"/>
+      <match type="string" value="&lt;josm-session\t" offset="0"/>
+      <match type="string" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;" offset="0">
+        <match type="string" value="&lt;josm-session " offset="38:40"/>
+        <match type="string" value="&lt;josm-session&gt;" offset="38:40"/>
+        <match type="string" value="&lt;josm-session\n" offset="38:40"/>
+        <match type="string" value="&lt;josm-session\r" offset="38:40"/>
+        <match type="string" value="&lt;josm-session\t" offset="38:40"/>
+      </match>
+      <match type="string" value="&lt;?xml version=&quot;1.0&quot;?&gt;" offset="0">
+        <match type="string" value="&lt;josm-session " offset="21:23"/>
+        <match type="string" value="&lt;josm-session&gt;" offset="21:23"/>
+        <match type="string" value="&lt;josm-session\n" offset="21:23"/>
+        <match type="string" value="&lt;josm-session\r" offset="21:23"/>
+        <match type="string" value="&lt;josm-session\t" offset="21:23"/>
+      </match>
+    </magic>
+    <glob pattern="*.jos"/>
+  </mime-type>
+  <mime-type type="application/x-josm-session+zip">
+    <comment>JOSM session archive</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.joz"/>
+  </mime-type>
+  <mime-type type="application/x-josm-wms">
+    <comment>JOSM WMS layer</comment>
+    <magic>
+      <match type="string" value="\xac\xed\x00\x05\x77\x04\x00\x00\x00\x06\x73\x72\x00\x2aorg.openstreetmap.josm.data.coor.EastNorth" offset="0"/>
+    </magic>
+  </mime-type>
   <mime-type type="application/gnunet-directory">
     <comment>GNUnet search file</comment>
     <magic>
