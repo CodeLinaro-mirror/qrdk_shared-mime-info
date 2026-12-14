@@ -5534,9 +5534,14 @@ command to generate the output files.
     <generic-icon name="text-x-script"/>
     <alias type="text/x-perl"/>
     <magic>
-      <match type="string" value='eval \"exec /usr/local/bin/perl' offset="0"/>
-      <match type="string" value="/bin/perl" offset="2:16"/>
-      <match type="string" value="/bin/env perl" offset="2:16"/>
+      <match type="string" value="#!" offset="0">
+        <match type="string" value="/bin/perl" offset="2:16"/>
+        <match type="string" value="/bin/env perl" offset="2:16"/>
+      </match>
+      <match type="string" value='eval \"exec ' offset="0">
+        <match type="string" value="/bin/perl" offset="11:21"/>
+        <match type="string" value="/bin/env perl" offset="11:21"/>
+      </match>
       <match type="string" value="use Test::" offset="0:256"/>
     </magic>
     <magic priority="40">

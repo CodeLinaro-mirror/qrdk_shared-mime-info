@@ -715,6 +715,9 @@ hello.rb application/x-ruby
 test.pl application/x-perl
 test.pm application/x-perl
 test.t application/x-perl
+berkeleydb/mkdb_BerkeleyDB.pl application/x-perl
+berkeleydb/mkdb_DB_File.pl application/x-perl
+berkeleydb/mklog_BerkeleyDB.pl application/x-perl
 test.pl6 text/x-perl6 ox
 test.rakumod text/x-perl6 ox
 test.pm6 text/x-perl6 ox
