@@ -1,0 +1,9 @@
+Version 300
+Charset "Neutral"
+Delimiter ","
+Columns 1
+  id Integer
+Data
+
+Point 1 2
+    Symbol (35,0,12)

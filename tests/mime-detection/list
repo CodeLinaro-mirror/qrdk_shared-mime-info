@@ -1200,6 +1200,21 @@ pmtiles-missing-version text/plain x
 googleearth.kml application/vnd.google-earth.kml+xml ox
 # Synthetic protobuf tile with one empty layer
 registered-empty.mvt application/vnd.mapbox-vector-tile ox
+# See ../fixture-generation/mapinfo.md
+mapinfo.tab application/x-mapinfo-tab x
+mapinfo.map application/x-mapinfo-map x
+mapinfo.mif application/x-mapinfo-mif x
+mapinfo-tab-no-extension application/x-mapinfo-tab x
+mapinfo-map-no-extension application/x-mapinfo-map x
+mapinfo-mif-no-extension application/x-mapinfo-mif x
+mapinfo-uppercase-data application/x-mapinfo-mif x
+mapinfo-map-invalid-header application/octet-stream
+mapinfo-map-wrong-offset application/octet-stream
+mapinfo-data.tab text/plain x
+mapinfo-source.js.map text/plain x
+mapinfo-not-interchange text/plain x
+mapinfo-framemaker.mif application/x-mif ox
+mapinfo-no-magic.mif application/x-mif ox
 # Created using geojson.io
 test.geojson application/geo+json ox
 test.geo.json application/geo+json ox

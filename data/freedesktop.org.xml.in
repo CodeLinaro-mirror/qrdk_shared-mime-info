@@ -4744,6 +4744,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-mif">
     <comment>Adobe FrameMaker MIF document</comment>
+    <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-document"/>
     <glob pattern="*.mif"/>
   </mime-type>
@@ -10168,6 +10169,36 @@ command to generate the output files.
       <match type="string" value="&lt;OGRVRTDataSource\n" offset="0:256"/>
       <match type="string" value="&lt;OGRVRTDataSource\r" offset="0:256"/>
       <match type="string" value="&lt;OGRVRTDataSource\t" offset="0:256"/>
+    </magic>
+  </mime-type>
+  <mime-type type="application/x-mapinfo-tab">
+    <comment>MapInfo table definition</comment>
+    <sub-class-of type="text/plain"/>
+    <magic>
+      <match type="string" value="!table" offset="0">
+        <match type="string" value="!version " offset="6:32"/>
+      </match>
+    </magic>
+  </mime-type>
+  <mime-type type="application/x-mapinfo-mif">
+    <comment>MapInfo interchange data</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.mif" weight="40"/>
+    <magic>
+      <match type="string" value="Version " offset="0">
+        <match type="string" value="Columns " offset="0:1024">
+          <match type="string" value="\nData\r" offset="0:2048"/>
+          <match type="string" value="\nData\n" offset="0:2048"/>
+          <match type="string" value="\nDATA\r" offset="0:2048"/>
+          <match type="string" value="\nDATA\n" offset="0:2048"/>
+        </match>
+      </match>
+    </magic>
+  </mime-type>
+  <mime-type type="application/x-mapinfo-map">
+    <comment>MapInfo geometry data</comment>
+    <magic>
+      <match type="string" value="\262\127\207\002" offset="256"/>
     </magic>
   </mime-type>
   <mime-type type="application/vnd.google-earth.kml+xml">
