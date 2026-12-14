@@ -4129,11 +4129,6 @@ command to generate the output files.
         <match type="string" value="/bin/env deno" offset="2:16"/>
         <match type="string" value="/bin/env -S deno" offset="2:16"/>
       </match>
-      <match type="string" value='eval \"exec ' offset="0">
-        <match type="string" value='/bin/gjs' offset="11:21"/>
-        <match type="string" value='/bin/node' offset="11:21"/>
-        <match type="string" value='/bin/deno' offset="11:21"/>
-      </match>
     </magic>
     <glob pattern="*.cjs"/>
     <glob pattern="*.js"/>
@@ -5537,10 +5532,6 @@ command to generate the output files.
       <match type="string" value="#!" offset="0">
         <match type="string" value="/bin/perl" offset="2:16"/>
         <match type="string" value="/bin/env perl" offset="2:16"/>
-      </match>
-      <match type="string" value='eval \"exec ' offset="0">
-        <match type="string" value="/bin/perl" offset="11:21"/>
-        <match type="string" value="/bin/env perl" offset="11:21"/>
       </match>
       <match type="string" value="use Test::" offset="0:256"/>
     </magic>
@@ -9551,9 +9542,6 @@ command to generate the output files.
         <match type="string" value="/bin/python3" offset="2:16"/>
         <match type="string" value="/bin/env python3" offset="2:16"/>
       </match>
-      <match type="string" value='eval \"exec ' offset="0">
-        <match type="string" value="/bin/python3" offset="11:21"/>
-      </match>
     </magic>
     <glob pattern="*.py"/><!-- lower priority than in text/x-python -->
     <glob pattern="*.py3" weight="60"/>
@@ -9568,9 +9556,6 @@ command to generate the output files.
         <match type="string" value="/bin/python2" offset="2:16"/>
         <match type="string" value="/bin/env python2" offset="2:16"/>
       </match>
-      <match type="string" value='eval \"exec ' offset="0">
-        <match type="string" value="/bin/python2" offset="11:21"/>
-      </match>
     </magic>
     <glob pattern="*.py"/><!-- lower priority than in text/x-python -->
     <glob pattern="*.py2" weight="60"/>
@@ -9584,9 +9569,6 @@ command to generate the output files.
       <match type="string" value="#!" offset="0">
         <match type="string" value="/bin/python" offset="2:16"/>
         <match type="string" value="/bin/env python" offset="2:16"/>
-      </match>
-      <match type="string" value='eval \"exec ' offset="0">
-        <match type="string" value="/bin/python" offset="11:21"/>
       </match>
     </magic>
     <glob pattern="*.py" weight="60"/>
