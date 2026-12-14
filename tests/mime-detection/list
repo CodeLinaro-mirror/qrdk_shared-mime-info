@@ -1011,6 +1011,10 @@ disk.mbr application/x-mbr-diskimage x
 mbr.img application/vnd.efi.img ox
 mbr.raw application/x-mbr-diskimage x
 mbrNoExt application/x-mbr-diskimage x
+mbr-type-06.raw application/x-mbr-diskimage x
+mbr-type-0e.raw application/x-mbr-diskimage x
+mbr-type-8e.raw application/x-mbr-diskimage x
+mbr-type-ef.raw application/x-mbr-diskimage x
 mbr-high-count.raw application/x-mbr-diskimage x
 boot-signature-only application/octet-stream
 # Exercise the same invalid sector with a disk-like filename.
@@ -1018,9 +1022,9 @@ boot-signature-only.mbr application/octet-stream
 boot-signature-only.raw image/x-panasonic-rw ox
 non-table.raw image/x-panasonic-rw ox
 mbr-zero-count.raw image/x-panasonic-rw ox
-mbr-zero-start.raw image/x-panasonic-rw ox
-mbr-first-sector.mbr application/octet-stream
-mbr-4k-prefix application/octet-stream
+mbr-zero-start.raw application/x-mbr-diskimage x
+mbr-first-sector.mbr application/x-mbr-diskimage x
+mbr-4k-prefix application/x-mbr-diskimage x
 # Disk 1 of the Agony Amiga game truncated to 1Ko
 adf-test.adf application/x-amiga-disk-format
 # AppImage
