@@ -3459,7 +3459,11 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/x-font-afm">
     <comment>Adobe font metrics</comment>
+    <sub-class-of type="text/plain"/>
     <generic-icon name="font-x-generic"/>
+    <magic priority="60"><!-- higher than application/x-font-sunos-news -->
+      <match type="string" value="StartFontMetrics" offset="0"/>
+    </magic>
     <glob pattern="*.afm"/>
   </mime-type>
   <mime-type type="application/x-font-bdf">

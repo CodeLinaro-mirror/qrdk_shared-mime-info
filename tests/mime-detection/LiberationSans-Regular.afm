@@ -1,0 +1,30 @@
+StartFontMetrics 2.0
+Comment Converted at Sat Nov 28 12:04:31 2026 by ttf2afm from font file `LiberationSans-Regular.ttf'
+FontName LiberationSans
+FullName Liberation Sans
+FamilyName Liberation Sans
+Weight Normal
+ItalicAngle 0
+IsFixedPitch false
+FontBBox -543 -303 1301 979
+UnderlinePosition -32
+UnderlineThickness 73
+Version Version 2.1.5
+Notice Digitized data copyright (c) 2010 Google Corporation. \nCopyright (c) 2012 Red Hat, Inc.
+EncodingScheme FontSpecific
+Ascender 905
+Descender -211
+StartCharMetrics 2620
+C -1 ; WX 750 ; N .notdef ; B 100 0 649 687 ;
+C -1 ; WX 0 ; N .null ; B 90 0 187 687 ;
+C -1 ; WX 277 ; N CR ; B 90 0 187 687 ;
+C -1 ; WX 277 ; N space ; B 90 0 187 687 ;
+C -1 ; WX 277 ; N exclam ; B 90 0 187 687 ;
+C -1 ; WX 354 ; N quotedbl ; B 42 471 312 687 ;
+C -1 ; WX 556 ; N numbersign ; B 4 0 551 684 ;
+C -1 ; WX 556 ; N dollar ; B 10 -69 540 740 ;
+C -1 ; WX 889 ; N percent ; B 35 -5 853 693 ;
+C -1 ; WX 666 ; N ampersand ; B 35 -9 651 691 ;
+C -1 ; WX 190 ; N quotesingle ; B 50 471 140 687 ;
+C -1 ; WX 333 ; N parenleft ; B 62 -207 327 724 ;
+C -1 ; WX 333 ; N parenright ; B 5 -207 270 724 ;
