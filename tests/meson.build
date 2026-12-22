@@ -13,6 +13,18 @@ test('test-staging',
     ]
 )
 
+test('Fixture registration', find_program('sh'),
+    workdir: meson.current_source_dir() / 'mime-detection',
+    args: ['-c', '''
+        for file in * .[!.]* ..?*; do
+            case "$file" in list|tree-list|vrt-point.csv) continue ;; esac
+            [ -f "$file" ] && printf '%s\n' "$file"
+        done | awk 'FILENAME == "list" {listed[$1]=1; next}
+            !($0 in listed) {print "Unlisted fixture: " $0; failed=1}
+            END {exit failed}' list -
+    '''],
+)
+
 test('test-mime',
     find_program('test_mime.sh'),
     args: [
