@@ -450,9 +450,17 @@ test.wps application/vnd.ms-works
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=45922
 test.xlr application/vnd.ms-works ox
 # Copied from http://openxmldeveloper.org/articles/OpenXMLsamples.aspx
-sample.docx application/vnd.openxmlformats-officedocument.wordprocessingml.document oxo
-sample.xlsx application/vnd.openxmlformats-officedocument.spreadsheetml.sheet oxo
-sample.pptx application/vnd.openxmlformats-officedocument.presentationml.presentation oxo
+sample.docx application/vnd.openxmlformats-officedocument.wordprocessingml.document
+sample.xlsx application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+sample.pptx application/vnd.openxmlformats-officedocument.presentationml.presentation
+# Created with LibreOffice 26.8, which writes the files inside the ZIP in a different order
+libreoffice.docx application/vnd.openxmlformats-officedocument.wordprocessingml.document
+libreoffice.xlsx application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+libreoffice.pptx application/vnd.openxmlformats-officedocument.presentationml.presentation
+# Contains password/document.xml and password/_rels/, not to be confused with a word/ folder
+zip-password-folder application/zip x
+# ZIP of a folder called ppt/, which contains libreoffice.pptx
+zip-ppt-folder application/zip x
 # Copied and renamed sample.pptx
 sample.ppsx application/vnd.openxmlformats-officedocument.presentationml.slideshow oxo
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=20185
