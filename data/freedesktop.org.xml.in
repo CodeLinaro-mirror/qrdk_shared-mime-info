@@ -10991,6 +10991,13 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/vnd.openxmlformats-officedocument.wordprocessingml.document">
     <comment>Word 2007 document</comment>
+    <magic priority="70">
+      <match type="string" value="PK\003\004" offset="0">
+        <match type="string" value="\000word/" offset="29:16384">
+          <match type="string" value="_rels/" offset="30:16384"/>
+        </match>
+      </match>
+    </magic>
     <glob pattern="*.docx"/>
     <sub-class-of type="application/zip"/>
     <generic-icon name="x-office-document"/>
@@ -11003,6 +11010,13 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/vnd.openxmlformats-officedocument.presentationml.presentation">
     <comment>PowerPoint 2007 presentation</comment>
+    <magic priority="70">
+      <match type="string" value="PK\003\004" offset="0">
+        <match type="string" value="\000ppt/" offset="29:16384">
+          <match type="string" value="_rels/" offset="30:16384"/>
+        </match>
+      </match>
+    </magic>
     <glob pattern="*.pptx"/>
     <sub-class-of type="application/zip"/>
     <generic-icon name="x-office-presentation"/>
@@ -11027,6 +11041,13 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
     <comment>Excel 2007 spreadsheet</comment>
+    <magic priority="70">
+      <match type="string" value="PK\003\004" offset="0">
+        <match type="string" value="\000xl/" offset="29:16384">
+          <match type="string" value="_rels/" offset="30:16384"/>
+        </match>
+      </match>
+    </magic>
     <glob pattern="*.xlsx"/>
     <sub-class-of type="application/zip"/>
     <generic-icon name="x-office-spreadsheet"/>
