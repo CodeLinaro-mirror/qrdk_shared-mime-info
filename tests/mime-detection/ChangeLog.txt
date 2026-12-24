@@ -1,0 +1,3 @@
+2026-03-01  Pat Example
+
+  * reader.c: Accept an empty input file.

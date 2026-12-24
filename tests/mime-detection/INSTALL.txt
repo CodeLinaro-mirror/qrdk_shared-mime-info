@@ -1,0 +1,1 @@
+Build the example first, then copy the executable to your bin directory.

@@ -9257,6 +9257,7 @@ command to generate the output files.
   <mime-type type="text/x-authors">
     <comment>Author list</comment>
     <glob pattern="AUTHORS"/>
+    <glob pattern="AUTHORS.txt"/>
   </mime-type>
   <mime-type type="text/x-bibtex">
     <comment>BibTeX document</comment>
@@ -9301,6 +9302,9 @@ command to generate the output files.
   <mime-type type="text/x-changelog">
     <comment>ChangeLog document</comment>
     <glob pattern="ChangeLog"/>
+    <glob pattern="ChangeLog.txt"/>
+    <glob pattern="NEWS"/>
+    <glob pattern="NEWS.txt"/>
   </mime-type>
   <mime-type type="text/x-chdr">
     <comment>C header</comment>
@@ -9346,10 +9350,18 @@ command to generate the output files.
     <glob pattern="COPYING"/>
     <glob pattern="LICENSE"/>
     <glob pattern="LICENCE"/>
+    <glob pattern="COPYING.txt"/>
+    <glob pattern="LICENSE.txt"/>
+    <glob pattern="LICENCE.txt"/>
   </mime-type>
   <mime-type type="text/x-credits">
     <comment>Author credits</comment>
     <glob pattern="CREDITS"/>
+    <glob pattern="CREDITS.txt"/>
+    <glob pattern="CONTRIBUTORS"/>
+    <glob pattern="CONTRIBUTORS.txt"/>
+    <glob pattern="THANKS"/>
+    <glob pattern="THANKS.txt"/>
   </mime-type>
   <mime-type type="text/x-csrc">
     <comment>C source code</comment>
@@ -9727,6 +9739,7 @@ command to generate the output files.
   <mime-type type="text/x-install">
     <comment>Installation instructions</comment>
     <glob pattern="INSTALL"/>
+    <glob pattern="INSTALL.txt"/>
   </mime-type>
   <mime-type type="text/x-java">
     <comment>Java source code</comment>
@@ -10149,6 +10162,7 @@ command to generate the output files.
   </mime-type>
   <mime-type type="text/x-readme">
     <comment>README document</comment>
+    <glob pattern="README.txt"/>
     <glob weight="10" pattern="README*"/>
   </mime-type>
   <mime-type type="text/x-nfo">

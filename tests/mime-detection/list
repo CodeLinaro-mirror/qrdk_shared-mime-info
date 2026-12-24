@@ -1665,6 +1665,40 @@ reStructuredText.rst text/prs.fallenstein.rst ox
 # https://github.com/rhuijben/putty/blob/master/LICENCE
 LICENSE text/x-copying ox
 LICENCE text/x-copying ox
+# Conventional .txt license filenames as shipped by dos2unix, Apache Arrow and Samba.
+COPYING.txt text/x-copying ox
+COPYING.txt text/plain xox
+LICENSE.txt text/x-copying ox
+LICENSE.txt text/plain xox
+LICENCE.txt text/x-copying ox
+LICENCE.txt text/plain xox
+LICENSE.md text/markdown ox
+project-LICENSE.txt text/plain
+# Other synthetic project documents. dos2unix ships README.txt, INSTALL.txt,
+# ChangeLog.txt and NEWS.txt; the latter is its user-facing changelog.
+README.txt text/x-readme ox
+README.txt text/plain xox
+INSTALL.txt text/x-install ox
+INSTALL.txt text/plain xox
+ChangeLog.txt text/x-changelog ox
+ChangeLog.txt text/plain xox
+NEWS text/x-changelog ox
+NEWS text/plain xox
+NEWS.txt text/x-changelog ox
+NEWS.txt text/plain xox
+# Synthetic credits files, including names used by ZeroMQ, rEFInd, GoogleTest and NumPy.
+AUTHORS.txt text/x-authors ox
+AUTHORS.txt text/plain xox
+CREDITS.txt text/x-credits ox
+CREDITS.txt text/plain xox
+CONTRIBUTORS text/x-credits ox
+CONTRIBUTORS text/plain xox
+CONTRIBUTORS.txt text/x-credits ox
+CONTRIBUTORS.txt text/plain xox
+THANKS text/x-credits ox
+THANKS text/plain xox
+THANKS.txt text/x-credits ox
+THANKS.txt text/plain xox
 text.ps application/postscript
 text.ps.gz application/x-gzpostscript ox
 text1.PS.gz application/x-gzpostscript oxo

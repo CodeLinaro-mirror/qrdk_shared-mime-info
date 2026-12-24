@@ -1,0 +1,1 @@
+Thanks to Pat Example for testing the converter on Windows.
