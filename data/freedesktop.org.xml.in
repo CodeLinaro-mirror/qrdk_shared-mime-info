@@ -4337,6 +4337,8 @@ command to generate the output files.
       <match type="string" value="function" offset="0"/>
     </magic>
     <glob pattern="*.cts"/>
+    <glob pattern="*.config.mts"/>
+    <glob pattern="*.config.ts"/>
     <glob pattern="*.mts" weight="40"/>
     <glob pattern="*.ts" weight="40"/>
   </mime-type>

@@ -675,6 +675,11 @@ Info.jsx text/jsx ox
 # Copied from https://github.com/microsoft/TypeScript-Website/blob/v2/packages/documentation/copy/en/get-started/TS%20for%20JS%20Programmers.md
 UserAccount.ts application/typescript x
 UserAccount.cts application/typescript
+# Synthetic TypeScript configuration files (import also matches Dart magic).
+vite.config.mts application/typescript ox
+vite.config.mts application/vnd.dart xox
+vite.config.ts application/typescript ox
+vite.config.ts application/vnd.dart xox
 # Copied from https://github.com/microsoft/TypeScript-Website/blob/v2/packages/typescriptlang-org/src/components/index/twoslash/react.tsx
 react.tsx text/tsx ox
 react2.tsx text/tsx ox
