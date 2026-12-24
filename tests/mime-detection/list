@@ -1868,6 +1868,8 @@ empty.xll application/vnd.microsoft.portable-executable
 helloworld-win64.obj application/x-coff
 # Generated with `cd /tmp && x86_64-w64-mingw32-clang -shared -fuse-ld=lld -Wl,--pdb=empty.pdb -x c /dev/null`
 empty.pdb application/x-ms-pdb x
+# Copied from https://github.com/dotnet/runtime/blob/019ffc6a0fd2779a8199c932345566371f8777f6/src/libraries/System.Reflection.Metadata/tests/Resources/PortablePdbs/Documents.pdb
+portable.pdb application/x-ms-pdb x
 C.lnk application/x-ms-shortcut
 # WASM module https://rustwasm.github.io/wasm-bindgen/exbuild/add/53356255c2705a766855.module.wasm
 add.wasm application/wasm
