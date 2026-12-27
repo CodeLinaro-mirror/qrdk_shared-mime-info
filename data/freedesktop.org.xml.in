@@ -2256,6 +2256,12 @@ command to generate the output files.
     <glob pattern="*.abw.gz"/>
     <glob pattern="*.zabw"/>
     <root-XML namespaceURI="http://www.abisource.com/awml.dtd" localName="abiword"/>
+    <alias type="application/abiword"/>
+    <alias type="application/abiword-template"/>
+    <alias type="application/x-vnd.AbiSource.AbiWord"/>
+    <alias type="text/abiword"/>
+    <alias type="text/x-abiword"/>
+    <alias type="text/x-xml-abiword"/>
   </mime-type>
   <mime-type type="application/x-cue">
     <comment>CD image cuesheet</comment>
