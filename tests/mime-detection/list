@@ -692,6 +692,14 @@ react2.tsx text/tsx ox
 # The following two copied from RFC 4627.
 json_object.json application/json ox
 json_array.json application/json ox
+# See ../fixture-generation/source-maps.md
+source-map.js.map application/json ox
+source-map.mjs.map application/json ox
+source-map.cjs.map application/json ox
+source-map.css.map application/json ox
+source-map.d.ts.map application/json ox
+source-map.d.mts.map application/json ox
+source-map.d.cts.map application/json ox
 # Synthetic Flutter analytics settings and plugin dependencies
 .flutter application/json ox
 .flutter-plugins-dependencies application/json ox
@@ -1546,7 +1554,8 @@ mapinfo-uppercase-data application/x-mapinfo-mif x
 mapinfo-map-invalid-header application/octet-stream
 mapinfo-map-wrong-offset application/octet-stream
 mapinfo-data.tab text/plain x
-mapinfo-source.js.map text/plain x
+mapinfo-source.js.map application/json ox
+mapinfo-source.js.map text/plain xox
 mapinfo-not-interchange text/plain x
 mapinfo-framemaker.mif application/x-mif ox
 mapinfo-no-magic.mif application/x-mif ox

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../source-map-input.css"],
+  "sourcesContent": [".example { color: red; }\n"],
+  "mappings": "AAAA,CAAC,QAAU,MAAO,GAAK",
+  "names": []
+}

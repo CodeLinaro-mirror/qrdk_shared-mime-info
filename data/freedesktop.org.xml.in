@@ -4368,6 +4368,14 @@ command to generate the output files.
     <sub-class-of type="application/json5"/>
     <generic-icon name="text-x-script"/>
     <glob pattern="*.json"/>
+    <!-- JavaScript, CSS and TypeScript declaration source maps -->
+    <glob pattern="*.js.map"/>
+    <glob pattern="*.mjs.map"/>
+    <glob pattern="*.cjs.map"/>
+    <glob pattern="*.css.map"/>
+    <glob pattern="*.d.ts.map"/>
+    <glob pattern="*.d.mts.map"/>
+    <glob pattern="*.d.cts.map"/>
     <glob pattern=".flutter" case-sensitive="true"/>
     <glob pattern=".flutter-plugins-dependencies" case-sensitive="true"/>
   </mime-type>
