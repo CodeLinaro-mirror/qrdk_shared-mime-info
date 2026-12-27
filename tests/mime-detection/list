@@ -1704,7 +1704,8 @@ test.por application/x-spss-por
 # Viewer fixtures and controls: see ../fixture-generation/spss-viewer.md.
 test.spv application/x-spss-spv x
 heading.spv application/x-spss-spv x
-spirv-compute.spv application/octet-stream
+spirv-compute.spv application/octet-stream oxx
+spirv-compute.spv application/x-spirv x
 spv-member-prefix.zip application/zip
 # A ZIP with the suffix used by SyncBack profile exports.
 syncback-profile.sps application/zip x
@@ -1803,6 +1804,11 @@ empty.pdb application/x-ms-pdb x
 C.lnk application/x-ms-shortcut
 # WASM module https://rustwasm.github.io/wasm-bindgen/exbuild/add/53356255c2705a766855.module.wasm
 add.wasm application/wasm
+# Generated compute shader in both byte orders and same-suffix controls, see ../fixture-generation/spirv.md
+spirv-compute-le.spv application/x-spirv x
+spirv-compute-be.spv application/x-spirv x
+spirv-not-shader-zip.spv application/zip x
+spirv-assembly.spv text/plain x
 
 hello.xdgapp application/vnd.flatpak
 hello.flatpak application/vnd.flatpak
