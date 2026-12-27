@@ -9701,8 +9701,16 @@ command to generate the output files.
       <match type="string" value="&lt;!DOCTYPE HTML" offset="0:256"/>
       <match type="string" value="&lt;!doctype html" offset="0:256"/>
       <match type="string" value="&lt;!DOCTYPE html" offset="0:256"/>
-      <match type="string" value="&lt;HEAD" offset="0:256"/>
-      <match type="string" value="&lt;head" offset="0:256"/>
+      <match type="string" value="&lt;HEAD>" offset="0:256"/>
+      <match type="string" value="&lt;HEAD " offset="0:256"/>
+      <match type="string" value="&lt;HEAD\n" offset="0:256"/>
+      <match type="string" value="&lt;HEAD\r" offset="0:256"/>
+      <match type="string" value="&lt;HEAD\t" offset="0:256"/>
+      <match type="string" value="&lt;head>" offset="0:256"/>
+      <match type="string" value="&lt;head " offset="0:256"/>
+      <match type="string" value="&lt;head\n" offset="0:256"/>
+      <match type="string" value="&lt;head\r" offset="0:256"/>
+      <match type="string" value="&lt;head\t" offset="0:256"/>
       <match type="string" value="&lt;HTML" offset="0:256"/>
       <match type="string" value="&lt;html" offset="0:256"/>
       <match type="string" value="&lt;SCRIPT" offset="0:256"/>
@@ -10530,6 +10538,7 @@ command to generate the output files.
     <glob pattern="*.xsd"/>
     <glob pattern="*.rng"/>
     <glob pattern="*.sublime-snippet"/>
+    <glob pattern="*.xodr"/>
     <alias type="text/xml"/>
   </mime-type>
   <mime-type type="application/xml-external-parsed-entity">
