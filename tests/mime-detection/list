@@ -703,6 +703,15 @@ source-map.d.cts.map application/json ox
 # Synthetic Flutter analytics settings and plugin dependencies
 .flutter application/json ox
 .flutter-plugins-dependencies application/json ox
+# Synthetic JSON dependency lock files
+MODULE.bazel.lock application/json ox
+Package.resolved application/json ox
+Pipfile.lock application/json ox
+composer.lock application/json ox
+deno.lock application/json ox
+devbox.lock application/json ox
+devenv.lock application/json ox
+flake.lock application/json ox
 # Copy of json_array.json with comments and trailing commas
 json_array.json5 application/json5 ox
 example.sublime-project application/x-sublime-project ox

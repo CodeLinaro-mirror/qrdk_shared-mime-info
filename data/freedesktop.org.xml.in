@@ -4378,6 +4378,14 @@ command to generate the output files.
     <glob pattern="*.d.cts.map"/>
     <glob pattern=".flutter" case-sensitive="true"/>
     <glob pattern=".flutter-plugins-dependencies" case-sensitive="true"/>
+    <glob pattern="MODULE.bazel.lock" case-sensitive="true"/>
+    <glob pattern="Package.resolved" case-sensitive="true"/>
+    <glob pattern="Pipfile.lock" case-sensitive="true"/>
+    <glob pattern="composer.lock" case-sensitive="true"/>
+    <glob pattern="deno.lock" case-sensitive="true"/>
+    <glob pattern="devbox.lock" case-sensitive="true"/>
+    <glob pattern="devenv.lock" case-sensitive="true"/>
+    <glob pattern="flake.lock" case-sensitive="true"/>
   </mime-type>
   <mime-type type="application/json5">
     <comment>JSON5 document</comment>
