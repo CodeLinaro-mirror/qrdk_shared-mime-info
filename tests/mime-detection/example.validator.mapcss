@@ -1,0 +1,3 @@
+node[amenity=bench][!material] {
+    throwWarning: tr("Bench has no material tag");
+}

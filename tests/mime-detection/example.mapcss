@@ -1,0 +1,5 @@
+/* Residential roads */
+way[highway=residential] {
+    width: 3;
+    color: #808080;
+}

@@ -9079,6 +9079,10 @@ command to generate the output files.
     <expanded-acronym>Cascading Style Sheets</expanded-acronym>
     <glob pattern="*.css"/>
   </mime-type>
+  <mime-type type="text/x-mapcss">
+    <comment>MapCSS file</comment>
+    <glob pattern="*.mapcss"/>
+  </mime-type>
   <mime-type type="text/spdx">
     <comment>SPDX document</comment>
     <acronym>SPDX</acronym>

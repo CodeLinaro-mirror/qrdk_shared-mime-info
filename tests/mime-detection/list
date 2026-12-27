@@ -795,6 +795,13 @@ test.svh text/x-svhdr ox
 html4.css text/css ox
 # Copied from http://www.iecss.com/whatwg.css
 html5.css text/css ox
+# Synthetic MapCSS paint style starting with a comment, as in JOSM's
+# elemstyles.mapcss. The filename takes precedence over TypeScript sniffing.
+example.mapcss text/x-mapcss ox
+example.mapcss application/typescript xox
+# Synthetic JOSM validator rule.
+example.validator.mapcss text/x-mapcss ox
+example.validator.mapcss text/plain xox
 # Copied from http://www.w3.org/TR/html5/offline.html#manifests
 test.manifest text/cache-manifest
 registered-app.webmanifest application/manifest+json ox
