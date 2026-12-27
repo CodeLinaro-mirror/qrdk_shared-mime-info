@@ -9254,6 +9254,11 @@ command to generate the output files.
     <glob pattern="*.adb"/>
     <glob pattern="*.ads"/>
   </mime-type>
+  <mime-type type="text/x-arduino">
+    <comment>Arduino sketch</comment>
+    <sub-class-of type="text/x-c++src"/>
+    <glob pattern="*.ino"/>
+  </mime-type>
   <mime-type type="text/x-authors">
     <comment>Author list</comment>
     <glob pattern="AUTHORS"/>
