@@ -2253,8 +2253,6 @@ command to generate the output files.
     </magic>
     <glob pattern="*.abw"/>
     <glob pattern="*.abw.CRASHED"/>
-    <glob pattern="*.abw.gz"/>
-    <glob pattern="*.zabw"/>
     <root-XML namespaceURI="http://www.abisource.com/awml.dtd" localName="abiword"/>
     <alias type="application/abiword"/>
     <alias type="application/abiword-template"/>
@@ -2262,6 +2260,13 @@ command to generate the output files.
     <alias type="text/abiword"/>
     <alias type="text/x-abiword"/>
     <alias type="text/x-xml-abiword"/>
+  </mime-type>
+  <mime-type type="application/abiword-compressed">
+    <comment>Compressed AbiWord document</comment>
+    <sub-class-of type="application/gzip"/>
+    <generic-icon name="x-office-document"/>
+    <glob pattern="*.abw.gz"/>
+    <glob pattern="*.zabw"/>
   </mime-type>
   <mime-type type="application/x-cue">
     <comment>CD image cuesheet</comment>

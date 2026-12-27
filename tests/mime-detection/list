@@ -317,6 +317,10 @@ lo7.ppt application/vnd.ms-powerpoint
 # Created with LibreOffice 24.2
 lo24.odm application/vnd.oasis.opendocument.text-master
 lo24.otm application/vnd.oasis.opendocument.text-master-template
+# Created with AbiWord 3.0.8 and gzip
+blank.abw application/x-abiword
+blank.abw.gz application/abiword-compressed ox
+blank.zabw application/abiword-compressed ox
 # Created with WordPerfect 5.0
 wp50.wpd application/vnd.wordperfect
 # Created with WordPerfect 6.0
