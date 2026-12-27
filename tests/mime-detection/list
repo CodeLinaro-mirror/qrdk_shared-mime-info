@@ -791,6 +791,9 @@ flutter-metadata-embedded text/plain x
 # Copied from https://toml.io/en/
 test.toml application/toml ox
 # Synthetic TOML samples
+config.toml.example application/toml ox
+config.toml.sample application/toml ox
+config.toml.dist application/toml ox
 alire.lock application/toml ox
 Cargo.lock application/toml ox
 Cargo.toml.orig application/toml ox

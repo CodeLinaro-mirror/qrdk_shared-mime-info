@@ -743,6 +743,9 @@ command to generate the output files.
     <sub-class-of type="text/plain"/>
     <generic-icon name="text-x-generic"/>
     <glob pattern="*.toml"/>
+    <glob pattern="*.toml.example"/>
+    <glob pattern="*.toml.sample"/>
+    <glob pattern="*.toml.dist"/>
     <glob pattern="alire.lock" case-sensitive="true"/>
     <glob pattern="Cargo.lock" case-sensitive="true"/>
     <glob pattern="Cargo.toml.orig" case-sensitive="true"/>
