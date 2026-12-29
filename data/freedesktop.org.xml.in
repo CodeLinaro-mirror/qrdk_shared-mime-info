@@ -7367,6 +7367,28 @@ command to generate the output files.
     <glob pattern="*.mpv.edl"/>
     <glob pattern="*.edl" weight="20"/>
   </mime-type>
+  <mime-type type="application/vnd.mlt+xml">
+    <comment>MLT video playlist</comment>
+    <sub-class-of type="application/xml"/>
+    <generic-icon name="video-x-generic"/>
+    <magic>
+      <match type="string" value="&lt;mlt" offset="0:255"/>
+    </magic>
+    <alias type="video/mlt-playlist"/>
+    <glob pattern="*.mlt"/>
+    <glob pattern="*.westley"/>
+  </mime-type>
+  <mime-type type="application/x-kdenlive">
+    <comment>Kdenlive video project</comment>
+    <sub-class-of type="application/vnd.mlt+xml"/>
+    <generic-icon name="video-x-generic"/>
+    <magic priority="60">
+      <match type="string" value="&lt;mlt" offset="0:255">
+        <match type="string" value="&lt;property name=&quot;kdenlive:" offset="5:2048"/>
+      </match>
+    </magic>
+    <glob pattern="*.kdenlive"/>
+  </mime-type>
   <mime-type type="audio/x-psf">
     <comment>PSF audio</comment>
     <acronym>PSF</acronym>

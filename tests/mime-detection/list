@@ -603,6 +603,10 @@ test-cmx3600-cutlist-crlf.edl application/x-cmx3600-edl
 test-cmx3600-cutlist-lf-nofcm.edl application/x-cmx3600-edl
 test-cmx3600-cutlist-lf-nofcm-dropframe.edl application/x-cmx3600-edl
 test-cmx3600-patho-lf.not-edl application/x-cmx3600-edl xxx
+# Created according to https://mltframework.org/docs/mltxml/, or in named app
+mlt-minimal.mlt application/vnd.mlt+xml
+mlt-shotcut.mlt application/vnd.mlt+xml
+kdenlive-test.kdenlive application/x-kdenlive
 # Copied from http://bugs.freedesktop.org/show_bug.cgi?id=42922
 test.vsd application/vnd.visio
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=40800

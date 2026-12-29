@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="no"?>
+<mlt>
+  <multitrack>
+    <playlist>
+      <producer>
+        <property name="resource">test.avi</property>
+      </producer>
+    </playlist>
+  </multitrack>
+</mlt>
