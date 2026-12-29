@@ -180,6 +180,11 @@ example.sublime-snippet application/xml ox
 example.sublime-snippet text/plain xox
 # Copied from http://cvs.fedoraproject.org/viewvc/comps/comps-f11.xml.in?revision=1.306
 test.xml.in application/xml x
+# See ../fixture-generation/bplist.md
+binary.plist application/x-bplist x
+binary-01.plist application/x-bplist x
+xml.plist application/xml x
+openstep.plist text/plain x
 # Created with Dia 0.97.2
 compressed.dia application/x-dia-diagram ox
 uncompressed.dia application/x-dia-diagram

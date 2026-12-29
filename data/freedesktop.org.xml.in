@@ -585,6 +585,16 @@ command to generate the output files.
       </match>
     </magic>
   </mime-type>
+  <mime-type type="application/x-bplist">
+    <comment>Apple binary property list</comment>
+    <!-- The .plist extension is also used for XML and OpenStep property lists. -->
+    <!-- Match the container before lower-specificity rules can match its contents. -->
+    <magic priority="60">
+      <match type="string" value="bplist00" offset="0"/>
+      <!-- CoreFoundation also reads the 01 revision. -->
+      <match type="string" value="bplist01" offset="0"/>
+    </magic>
+  </mime-type>
   <mime-type type="application/x-apple-systemprofiler+xml">
     <comment>Apple System Profiler</comment>
     <sub-class-of type="application/xml"/>
