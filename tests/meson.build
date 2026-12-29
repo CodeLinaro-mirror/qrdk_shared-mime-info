@@ -59,7 +59,7 @@ test('Sanity check sub-class-of',
 
 test('xmllint freedesktop.org.xml',
     xmllint,
-    args: [ '--noout', '--valid', freedesktop_org_xml, ],
+    args: [ '--noout', '--valid', '--pedantic', freedesktop_org_xml, ],
 )
 
 test('Case sensitivity',
