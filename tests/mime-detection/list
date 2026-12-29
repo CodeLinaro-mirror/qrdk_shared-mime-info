@@ -1593,6 +1593,17 @@ flatgeobuf-no-extension application/vnd.fgb x
 flatgeobuf-invalid-header application/octet-stream
 flatgeobuf-wrong-offset application/octet-stream
 flatgeobuf-wrong-version application/octet-stream
+# Generated with PDAL, see ../fixture-generation/las.md
+las-legacy-header.las application/vnd.las x
+las-point.las application/vnd.las x
+laszip-point.laz application/vnd.laszip
+laszip-no-extension application/vnd.laszip x
+laszip-copc-no-extension application/vnd.laszip x
+las-well-log.las text/plain x
+las-truncated.las application/octet-stream
+las-invalid-signature.las application/octet-stream
+las-reserved-bit.las application/octet-stream
+laszip-reserved-bit application/octet-stream
 # Generated with GDAL, see ../fixture-generation/surfer-grid.md
 surfer-ascii application/x-surfer-grid x
 surfer-ascii-crlf.grd application/x-surfer-grid x

@@ -11015,6 +11015,26 @@ command to generate the output files.
       <match type="string" value="fgb\003fgb" offset="0"/>
     </magic>
   </mime-type>
+  <mime-type type="application/vnd.las">
+    <comment>LAS point cloud</comment>
+    <!-- The .las extension is also used for plain-text well logs. -->
+    <magic>
+      <match type="string" value="LASF" offset="0">
+        <!-- Byte 104 is the point data record format. Uncompressed LAS has both high bits clear. -->
+        <match type="byte" value="0" mask="0xc0" offset="104"/>
+      </match>
+    </magic>
+  </mime-type>
+  <mime-type type="application/vnd.laszip">
+    <comment>LASzip compressed point cloud</comment>
+    <glob pattern="*.laz"/>
+    <magic>
+      <match type="string" value="LASF" offset="0">
+        <!-- LASzip sets bit 7 and leaves the reserved bit 6 clear. -->
+        <match type="byte" value="0x80" mask="0xc0" offset="104"/>
+      </match>
+    </magic>
+  </mime-type>
   <mime-type type="application/gpx+xml">
     <comment>GPX geographic data</comment>
     <acronym>GPX</acronym>
