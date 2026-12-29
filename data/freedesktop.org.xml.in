@@ -153,6 +153,8 @@ command to generate the output files.
     <comment>Mathematica Notebook file</comment>
     <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-document"/>
+    <glob pattern="*.ma"/>
+    <glob pattern="*.mb"/>
     <glob pattern="*.nb" />
     <magic>
       <match value="(************** Content-type: application/mathematica"
@@ -876,6 +878,7 @@ command to generate the output files.
       <match type="string" value="*PPD-Adobe:" offset="0"/>
     </magic>
     <glob pattern="*.ppd"/>
+    <glob pattern="*.ppd.gz"/>
   </mime-type>
   <mime-type type="application/vnd.cyclonedx+json">
     <comment>CycloneDX BOM document</comment>
@@ -6821,6 +6824,7 @@ command to generate the output files.
       <match type="little32" value="0xFF1F00E8" offset="0"/> <!-- 14bits core le -->
     </magic>
     <alias type="audio/x-dts"/>
+    <glob pattern="*.cpt"/>
     <glob pattern="*.dts"/>
   </mime-type>
   <mime-type type="audio/vnd.dts.hd">
@@ -7091,6 +7095,7 @@ command to generate the output files.
       <match type="string" value="ftypf4v " offset="4"/>
     </magic>
     <glob pattern="*.mp4"/>
+    <glob pattern="*.mpg4"/>
     <glob pattern="*.m4v"/>
     <glob pattern="*.f4v"/>
     <glob pattern="*.lrv"/>
@@ -7275,6 +7280,7 @@ command to generate the output files.
         <match type="string" value="\x04\x00" offset="3"/><!-- ID3v2.4.0 -->
       </match>
     </magic>
+    <glob pattern="*.mp1"/>
     <glob pattern="*.mp3"/>
     <glob pattern="*.mpga"/>
   </mime-type>
@@ -9771,6 +9777,7 @@ command to generate the output files.
         <match type="string" value="\x0d" offset="14"/>
       </match>
     </magic>
+    <glob pattern="*.appcache"/>
     <glob pattern="*.manifest"/>
   </mime-type>
   <mime-type type="application/manifest+json">
