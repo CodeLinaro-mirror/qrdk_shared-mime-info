@@ -1207,39 +1207,54 @@ command to generate the output files.
     <alias type="application/xps"/>
   </mime-type>
   <mime-type type="application/vnd.ms-works">
-    <comment>Microsoft Works document</comment>
-    <generic-icon name="x-office-document"/>
+    <comment>Microsoft Works file</comment>
     <magic priority="60">
-      <!-- 1.0 and 2.0 word processor document -->
-      <match type="string" value="\x01\xfe" offset="0">
-        <match type="string" value="\xd0\x02" offset="20"/>
-        <match type="string" value="\xc4\x02" offset="20"/>
-      </match>
-      <!-- 2.0 spreadsheet -->
-      <match type="string" value="\x00\x00\x02\x00\x04\x04\x05\x54\x02" offset="0"/>
-      <!-- 3.0 through 5.0 spreadsheet -->
-      <match type="string" value="\xff\x00\x02\x00\x04\x04\x05\x54\x02" offset="0"/>
       <!-- 2.0 database -->
       <match type="string" value="\x20\x54\x02\x00\x00\x00\x05\x54\x02" offset="0"/>
       <match type="string" value="\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" offset="0">
-        <!-- 3.0 word processor document -->
-        <match type="string" value="\x02\x13\x02\x00\x00\x00\x00\x00\xc0\x00\x00\x00\x00\x00\x00\x46" offset="592:8192"/>
         <!-- 3.0 database -->
         <match type="string" value="\x03\x13\x02\x00\x00\x00\x00\x00\xc0\x00\x00\x00\x00\x00\x00\x46" offset="592:8192"/>
-        <!-- 4.0 and 4.5 word processor document -->
-        <match type="string" value="\xc2\xdb\xcd\x28\xe2\x0a\xce\x11\xa2\x9a\x00\xaa\x00\x4a\x1a\x72" offset="592:8192"/>
         <!-- 4.0 and later database -->
         <match type="string" value="\xc3\xdb\xcd\x28\xe2\x0a\xce\x11\xa2\x9a\x00\xaa\x00\x4a\x1a\x72" offset="592:8192"/>
-        <!-- 5.0 and later word processor document -->
-        <match type="string" value="\xb2\x5a\xa4\x0e\x0a\x9e\xd1\x11\xa4\x07\x00\xc0\x4f\xb9\x32\xba" offset="592:8192"/>
         <!-- 5.0 and later portfolio -->
         <match type="string" value="\xc0\xc7\x26\x6e\xb9\x8c\xd3\x11\xa1\xc8\x00\xc0\x4f\x61\x24\x52" offset="592:8192"/>
       </match>
     </magic>
     <glob pattern="*.wcm"/>
     <glob pattern="*.wdb"/>
-    <glob pattern="*.wks" weight="60"/>
+  </mime-type>
+  <mime-type type="application/vnd.ms-works-wp">
+    <comment>Microsoft Works document</comment>
+    <sub-class-of type="application/vnd.ms-works"/>
+    <generic-icon name="x-office-document"/>
+    <magic priority="60">
+      <!-- 1.0 and 2.0 -->
+      <match type="string" value="\x01\xfe" offset="0">
+        <match type="string" value="\xd0\x02" offset="20"/>
+        <match type="string" value="\xc4\x02" offset="20"/>
+      </match>
+      <match type="string" value="\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" offset="0">
+        <!-- 3.0 -->
+        <match type="string" value="\x02\x13\x02\x00\x00\x00\x00\x00\xc0\x00\x00\x00\x00\x00\x00\x46" offset="592:8192"/>
+        <!-- 4.0 and 4.5 -->
+        <match type="string" value="\xc2\xdb\xcd\x28\xe2\x0a\xce\x11\xa2\x9a\x00\xaa\x00\x4a\x1a\x72" offset="592:8192"/>
+        <!-- 5.0 and later -->
+        <match type="string" value="\xb2\x5a\xa4\x0e\x0a\x9e\xd1\x11\xa4\x07\x00\xc0\x4f\xb9\x32\xba" offset="592:8192"/>
+      </match>
+    </magic>
     <glob pattern="*.wps"/>
+  </mime-type>
+  <mime-type type="application/vnd.ms-works-ss">
+    <comment>Microsoft Works spreadsheet</comment>
+    <sub-class-of type="application/vnd.ms-works"/>
+    <generic-icon name="x-office-spreadsheet"/>
+    <magic>
+      <!-- 2.0 -->
+      <match type="string" value="\x00\x00\x02\x00\x04\x04\x05\x54\x02" offset="0"/>
+      <!-- 3.0 through 5.0 -->
+      <match type="string" value="\xff\x00\x02\x00\x04\x04\x05\x54\x02" offset="0"/>
+    </magic>
+    <glob pattern="*.wks" weight="60"/>
     <glob pattern="*.xlr"/>
   </mime-type>
   <mime-type type="application/vnd.visio">

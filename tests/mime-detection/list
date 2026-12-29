@@ -410,47 +410,47 @@ blank.lrf application/x-sony-bbeb x
 # Created with Windows 3.1
 blank.wri application/x-mswrite
 # Created with Microsoft Works 1.0 for DOS
-dosworks10.wps application/vnd.ms-works
+dosworks10.wps application/vnd.ms-works-wp
 # Created with Microsoft Works 2.0 for DOS
-dosworks20.wps application/vnd.ms-works
-dosworks20.wks application/vnd.ms-works
+dosworks20.wps application/vnd.ms-works-wp
+dosworks20.wks application/vnd.ms-works-ss
 dosworks20.wdb application/vnd.ms-works
 dosworks20.wcm application/vnd.ms-works ox
 # Created with Microsoft Works 2.0 for Windows
-winworks20.wps application/vnd.ms-works
-winworks20.wks application/vnd.ms-works
+winworks20.wps application/vnd.ms-works-wp
+winworks20.wks application/vnd.ms-works-ss
 winworks20.wdb application/vnd.ms-works
 # Created with Microsoft Works 3.0 for Windows, truncated to 2 KiB
-winworks30.wps application/vnd.ms-works
-winworks30.wks application/vnd.ms-works
+winworks30.wps application/vnd.ms-works-wp
+winworks30.wks application/vnd.ms-works-ss
 winworks30.wdb application/vnd.ms-works
 winworks30.wcm application/vnd.ms-works ox
 # Created with Microsoft Works 4.0 for Windows, truncated to 2 KiB
-winworks40.wps application/vnd.ms-works
-winworks40.wks application/vnd.ms-works
+winworks40.wps application/vnd.ms-works-wp
+winworks40.wks application/vnd.ms-works-ss
 winworks40.wdb application/vnd.ms-works
 winworks40.wcm application/vnd.ms-works ox
 # Created with Microsoft Works 4.5 for Windows, truncated to 2 KiB
-winworks45.wps application/vnd.ms-works
-winworks45.wks application/vnd.ms-works
+winworks45.wps application/vnd.ms-works-wp
+winworks45.wks application/vnd.ms-works-ss
 winworks45.wdb application/vnd.ms-works
 winworks45.wcm application/vnd.ms-works ox
 # Created with Microsoft Works 5.0 for Windows, truncated to 2 KiB
-winworks50.wps application/vnd.ms-works
-winworks50.wks application/vnd.ms-works
+winworks50.wps application/vnd.ms-works-wp
+winworks50.wks application/vnd.ms-works-ss
 winworks50.wdb application/vnd.ms-works
 # Created with Microsoft Works 6.0 for Windows, truncated to 2 KiB
-winworks60.wps application/vnd.ms-works
-winworks60.xlr application/vnd.ms-works ox
+winworks60.wps application/vnd.ms-works-wp
+winworks60.xlr application/vnd.ms-works-ss ox
 winworks60.wdb application/vnd.ms-works
 # Created with Microsoft Works 9.0 for Windows, truncated to 2 KiB
-winworks90.wps application/vnd.ms-works
-winworks90.xlr application/vnd.ms-works ox
+winworks90.wps application/vnd.ms-works-wp
+winworks90.xlr application/vnd.ms-works-ss ox
 winworks90.wdb application/vnd.ms-works
 # Copied from http://libwps.svn.sourceforge.net/viewvc/libwps/trunk/reference/
-test.wps application/vnd.ms-works
+test.wps application/vnd.ms-works-wp
 # Copied from https://bugs.freedesktop.org/show_bug.cgi?id=45922
-test.xlr application/vnd.ms-works ox
+test.xlr application/vnd.ms-works-ss ox
 # Copied from http://openxmldeveloper.org/articles/OpenXMLsamples.aspx
 sample.docx application/vnd.openxmlformats-officedocument.wordprocessingml.document
 sample.xlsx application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
