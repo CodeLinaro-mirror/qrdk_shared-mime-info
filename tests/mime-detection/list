@@ -1586,8 +1586,8 @@ mapinfo-data.tab text/plain x
 mapinfo-source.js.map application/json ox
 mapinfo-source.js.map text/plain xox
 mapinfo-not-interchange text/plain x
-mapinfo-framemaker.mif application/x-mif ox
-mapinfo-no-magic.mif application/x-mif ox
+mapinfo-framemaker.mif application/vnd.mif ox
+mapinfo-no-magic.mif application/vnd.mif ox
 # Created using geojson.io
 test.geojson application/geo+json ox
 test.geo.json application/geo+json ox

@@ -5108,11 +5108,12 @@ command to generate the output files.
       <match type="string" offset="60" value="BOOKMOBI" />
     </magic>
   </mime-type>
-  <mime-type type="application/x-mif">
+  <mime-type type="application/vnd.mif">
     <comment>Adobe FrameMaker MIF document</comment>
     <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-document"/>
     <glob pattern="*.mif"/>
+    <alias type="application/x-mif"/>
   </mime-type>
   <mime-type type="application/x-mozilla-bookmarks">
     <comment>Mozilla bookmarks</comment>
