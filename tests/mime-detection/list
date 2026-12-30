@@ -519,6 +519,10 @@ test.pmd application/x-pagemaker oxo
 # The same PageMaker document with the extension shared by Raku modules.
 pagemaker.pm6 application/x-pagemaker xx
 sample.vsdx application/vnd.ms-visio.drawing.main+xml oxo
+# Created with FrameMaker 4.0 and truncated to 1 KiB
+fm40.fm application/vnd.framemaker
+# Created with FrameMaker 4.0 and truncated to 50 lines
+fm40.mif application/vnd.mif
 # Created with Drawoble 0.5.0
 test.drawo application/vnd.drawoble.drawing+zip
 appleworks.cwk application/x-appleworks-document oxo
@@ -1586,7 +1590,7 @@ mapinfo-data.tab text/plain x
 mapinfo-source.js.map application/json ox
 mapinfo-source.js.map text/plain xox
 mapinfo-not-interchange text/plain x
-mapinfo-framemaker.mif application/vnd.mif ox
+mapinfo-framemaker.mif application/vnd.mif
 mapinfo-no-magic.mif application/vnd.mif ox
 # Created using geojson.io
 test.geojson application/geo+json ox

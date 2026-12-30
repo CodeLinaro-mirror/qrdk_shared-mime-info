@@ -4001,7 +4001,6 @@ command to generate the output files.
     <generic-icon name="x-office-document"/>
     <magic>
       <match type="string" value="&lt;MakerFile" offset="0"/>
-      <match type="string" value="&lt;MIFFile" offset="0"/>
       <match type="string" value="&lt;MakerDictionary" offset="0"/>
       <match type="string" value="&lt;MakerScreenFon" offset="0"/>
       <match type="string" value="&lt;MML" offset="0"/>
@@ -5112,6 +5111,9 @@ command to generate the output files.
     <comment>Adobe FrameMaker MIF document</comment>
     <sub-class-of type="text/plain"/>
     <generic-icon name="x-office-document"/>
+    <magic>
+      <match type="string" value="&lt;MIFFile" offset="0"/>
+    </magic>
     <glob pattern="*.mif"/>
     <alias type="application/x-mif"/>
   </mime-type>
