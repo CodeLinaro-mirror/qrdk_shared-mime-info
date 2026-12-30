@@ -1484,6 +1484,11 @@ static void match_value_and_mask(Match *match, xmlNode *node, GError **error)
 		match->data_length = parsed_value->len;
 		match->data = g_string_free(parsed_value, FALSE);
 		match->mask = parsed_mask;
+
+		if (mask && strcmp(type, "string") == 0 &&
+		    strlen(mask) < 2 + 2 * (size_t) match->data_length)
+			g_warning("%s:%ld: Mask '%s' is shorter than value, padding it with zeros",
+				  (const char *) node->doc->URL, xmlGetLineNo(node), mask);
 	}
 
 	if (mask)

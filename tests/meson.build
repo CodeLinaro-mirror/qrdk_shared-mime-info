@@ -71,6 +71,11 @@ if get_option('build-tools')
         update_mime_database,
         args: meson.current_source_dir() / 'mime-db-tests',
     )
+
+    test('String mask length',
+        find_program('test_string_mask.sh'),
+        args: [ update_mime_database, freedesktop_org_xml, ],
+    )
 endif
 
 its20_elements_rng = meson.source_root() / 'data/its/its20-elements.rng'
