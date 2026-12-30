@@ -1408,6 +1408,7 @@ command to generate the output files.
     <glob pattern="*.tnf"/>
     <glob pattern="winmail.dat"/>
     <alias type="application/ms-tnef"/>
+    <alias type="application/x-tnef"/>
   </mime-type>
   <mime-type type="application/vnd.ms-outlook">
     <comment>Microsoft Outlook item</comment>
