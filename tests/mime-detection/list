@@ -1241,6 +1241,17 @@ xml-in-mp3.mp3 audio/mpeg
 ct_faac-adts.aac audio/aac
 # SIDPlay metadata for external unheadered SID file. Created from scratch.
 sidplay-infofile.sid text/x-sidplay-info x
+# SIDtune headers only from https://www.hvsc.c64.org/ HVSC #86
+# (HSVC #86) Mr_Mouse/What_Lovely_Feathers_You_Got_FM.sid truncated to 14o
+sidtune-rsid-v5.sid audio/prs.sid
+# (HSVC #86) Shogoon/Do_Nothing_for_3_Minutes_3SID.sid truncated to 14o
+sidtune-psid-v4.sid audio/prs.sid
+# (HSVC #86) Proton/X-Files_Theme_Remix_2SID.sid truncated to 14o
+sidtune-psid-v3.sid audio/prs.sid
+# (HSVC #86) SounDemoN/Church_of_64.sid truncated to 14o
+sidtune-rsid-v2.sid audio/prs.sid
+# (HSVC #86) Eco/Rendez-Vous_4_v3.sid truncated to 14o
+sidtune-psid-v2.sid audio/prs.sid
 # http://www.modarchive.org/module.php?38589
 break.mtm audio/x-mtm
 # http://modarchive.org/module.php?174623

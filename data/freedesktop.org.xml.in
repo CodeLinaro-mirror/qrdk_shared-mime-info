@@ -6871,9 +6871,29 @@ command to generate the output files.
     <glob pattern="*.snd"/>
   </mime-type>
   <mime-type type="audio/prs.sid">
-    <comment>Commodore 64 audio</comment>
+    <comment>Commodore 64 SID tune</comment>
+    <acronym>SID</acronym>
+    <expanded-acronym>Sound Interface Device</expanded-acronym>
     <magic>
-      <match type="string" value="PSID" offset="0"/>
+      <!-- using:
+        0: magicID: "PSID" or "RSID"
+        4: version
+        6: dataOffset: start of c64 binary data (version-dependent)
+      -->
+      <match type="string" value="PSID" offset="0" mask="0xfdffffff">
+        <match type="big16" value="0x0076" offset="6">
+          <match type="big16" value="0x0001" offset="4"/>
+        </match>
+        <match type="big16" value="0x007c" offset="6">
+          <match type="big16" value="0x0002" offset="4"/>
+          <match type="big16" value="0x0003" offset="4"/>
+          <match type="big16" value="0x0004" offset="4"/>
+          <match type="big16" value="0x0005" offset="4"/>
+        </match>
+      </match>
+      <!-- mask notes:
+        c & 0xfd == 'P'  if c in "PR" only
+      -->
     </magic>
     <glob pattern="*.sid"/>
     <glob pattern="*.psid"/>
