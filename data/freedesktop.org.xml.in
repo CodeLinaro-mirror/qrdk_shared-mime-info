@@ -6878,6 +6878,17 @@ command to generate the output files.
     <glob pattern="*.sid"/>
     <glob pattern="*.psid"/>
   </mime-type>
+  <mime-type type="text/x-sidplay-info">
+    <comment>SIDPlay info for Commodore 64 SID tune</comment>
+    <acronym>SID</acronym>
+    <expanded-acronym>Sound Interface Device</expanded-acronym>
+    <magic>
+      <match type="string" value="SIDPLAY INFOFILE" offset="0">
+        <match type="string" value="\nADDRESS=" offset="16:255"/>
+      </match>
+    </magic>
+    <glob pattern="*.sid" weight="20"/>
+  </mime-type>
   <mime-type type="audio/x-adpcm">
     <comment>PCM audio</comment>
     <acronym>PCM</acronym>

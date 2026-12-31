@@ -1239,6 +1239,8 @@ test-noid3-v2_5-protected.mp3 audio/mpeg
 xml-in-mp3.mp3 audio/mpeg
 # http://samples.mplayerhq.hu/A-codecs/AAC/ct_faac-adts.aac
 ct_faac-adts.aac audio/aac
+# SIDPlay metadata for external unheadered SID file. Created from scratch.
+sidplay-infofile.sid text/x-sidplay-info x
 # http://www.modarchive.org/module.php?38589
 break.mtm audio/x-mtm
 # http://modarchive.org/module.php?174623
